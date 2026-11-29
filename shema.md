@@ -22,7 +22,7 @@ The English word translated as "one" is the Hebrew word אֶחָד (echad) which
 
 > "Listen, O Israel! The LORD is our God, the LORD **alone**." — Deuteronomy 6:4 (NLT)
 
-However, according to [Bible Hub&#39;s Lexical Summary](https://biblehub.com/hebrew/259.htm) it could also mean "united" or "first", however no Bible translations I could find ever translate that verse this way. The common monotheistic Jewish understanding is that there is no other God except the **one** true God, and not that God is a complex united [trinitarian](/trinity.md) God, or the first God among many other gods.
+However, according to [Bible Hub's Lexical Summary](https://biblehub.com/hebrew/259.htm) it could also mean "united" or "first", however no Bible translations I could find ever translate that verse this way. The common monotheistic Jewish understanding is that there is no other God except the **one** true God, and not that God is a complex united [trinitarian](trinity.md) God, or the first God among many other gods.
 
 ## Jesus Reinforced the Jewish Belief of a Single God
 
