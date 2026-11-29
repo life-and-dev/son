@@ -12,7 +12,7 @@ I found the answer began with a prayer that every faithful Jew has recited for t
 
 ## What the Shema Teaches
 
-> "Hear, O Israel: The [LORD](https://ofgod.info/name) our [God](https://eternal.family.net.za/god), the [LORD](https://ofgod.info/name) is **one**!" — Deuteronomy 6:4 (NKJV), Mark 12:29
+> "Hear, O Israel: The [LORD](https://ofgod.info/name) our [God](https://word.ofgod.info/terms/god), the [LORD](https://ofgod.info/name) is **one**!" — Deuteronomy 6:4 (NKJV), Mark 12:29
 
 The original Hebrew:
 
