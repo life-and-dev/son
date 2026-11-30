@@ -43,7 +43,11 @@ However, Peter preached to **an audience of unbelievers who did not know Jesus**
 
 Matthew places Jesus within Israel’s family line:
 
-> “The book of the genealogy of Jesus Christ, **the son of David, the son of Abraham**.” — Matthew 1:1 (ESV)
+> “The book of the genealogy of Jesus **Christ, the son of David, the son of Abraham**.” — Matthew 1:1 (ESV)
+
+[Christ means "anointed one"](https://kingdom.ofgod.info/christ). To be anointed, one needs a higher authority. God Almighty does submit under another god.
+
+Genealogy of "the son of David" recognizes Jesus' human ancestors. Matthew mention nothing about incarnation or divinity in Matthew 1. Instead Matthew uses words like "genesis" (beginning) to describe Jesus' birth (Matthew 1:18).
 
 Rather than explaining incarnation, Paul teaches that Jesus was born:
 
