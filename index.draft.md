@@ -28,8 +28,8 @@ The main reasons why Christians must belief that Jesus is God:
 2. Risk loosing salvation based on certain [textual variants](divine/texts.md#textual-corruptions).
 3. Denying [Jesus worship](shema/concerns/worship.md) could risk [rejection by Jesus](shema/concerns/known-by-jesus.md) himself.
 4. [Blaspheming God](shema/concerns/blasphemy.md) when He is identified as a normal human.
-5. Risk being rejected as an [antichrist](shema/concerns/antichrist.md).
-6. Required by the [mainstream tradition](shema/concerns/majority.md) of Christians for centuries.
+5. Required by the [mainstream tradition](shema/concerns/majority.md) of Christians for centuries.
+6. Risk being rejected as an [antichrist](shema/concerns/antichrist.md) by the [church](https://church.ofgod.info).
 
 ### The Problem With The Son Being God
 
@@ -50,37 +50,53 @@ If both "God the Father" and "the Son of God" are gods we end up with 2 gods con
 
 ### Solving The Contradiction
 
-Many unbiblical attempts by early Christians had failed to harmonize the apparent contradiction that both the Son and the Father are God. Some of the most common philosophies still in circulation today, but rejected by mainstream Christianity are:
+Many unbiblical attempts by early Christians had failed to harmonize the apparent contradiction that both the Son and the Father are God. Some of the most common [philosophies](trinity/development.md) still in circulation today, but rejected by mainstream Christianity are:
 
 - [Modalism](modalism.md) say God and Jesus are just different states of the same God. This fails when God and Jesus interacts with each other as separate persons.
 - [Partialism](partialism.md) say the Father, the Son and the Holy Spirit are different parts of the same God. This fails on multiple accounts:
-  - Scripture states that the Father is the whole God.
-  - Jesus mentions his own spirit distinct from the Holy Spirit which adds a fourth part to the 3 member God.
-  - The Father operates independantly from the Son.
-  - The Father forsaken the Son, which would split up God.
-  - Both the Father and the Son have their own wills (minds). The Son has to consiously submit to the Father's will.
-  - The Son died, while God is supposed to be immortal.
-  - The Son was identified as a human, which would make at least a part of God a human too.
+  - Scripture states that the LORD (YHWH) is the Father (Isaiah 64:8). The Father is not a part of the LORD.
+  - The Father and the Son glory each other (John 17:1). Glorification is not done within parts of the same person, but as separate persons.
+  - Jesus identify the Father as "the only true God" who sent him (John 17:3). The Father is not a part of the Son.
+  - Paul identifies the Father as "one God" and the Son as "one Lord" (1 Corinthians 8:6). They are separate beings.
+  - The LORD (YHWH) has His own Soul and Spirit [distinct](human/distinct.md) from His servant (Jesus) (Isaiah 42:1). The servant is not His soul (Matthew 26:38; John 12:27) or spirit (John 13:21).
+  - The God the Father and the Son have their own wills (minds) (Matthew 26:39; Luke 22:42). Nobody belief that God has a split personality disorder.
+  - God the Father acts independantly from Jesus (Galatians 1:1).
+  - The Father forsook the Son, which would split up God (Matthew 27:46).
+  - The Son died (1 Corinthians 15:3), while God alone possesses immortality (1 Timothy 6:16).
+  - The Son was identified as a human, which would make at least a part of God a human too (1 Timothy 2:5).
 - [Subordinationism](subordinationism.md) says the Father, the Son and the Spirit are all gods, but the Father is the Supreme God. This fails because it still identify multiple gods and it require Jesus to be a supernatural alien, instead of a human who died for humanity's sins.
 
 ### Mainstream Christian Solution
 
 To settle this debate, [the church formalized creeds](trinity/development.md) that declared the Father, the Son and the Spirit are distinct persons, but the same God (essence). This is known as [the Trinity doctrine](trinity.md). Both the Catholics and majority of Protestants adopted these creeds in their [churches](https://chuch.ofgod.info).
 
-However, this too fails when Jesus was identified as a human anointed by God ([Christ](https://kingdom.ofgod.info/christ)) to die for the sins of humanity.
+However, these creeds also fail when Jesus was identified as a human anointed by God ([Christ](https://kingdom.ofgod.info/christ)) to die for the sins of humanity.
 
 > [!TIP]
 > "Christ" means ["anointed one of God"](https://kingdom.ofgod.info/christ). This too shows that Christ is not God. Anointing requires a higher authority and God would have no reason to anoint Himself.
 
-Therefore, a [Christology](dual-nature.md) was developed by the Council of Chalcedon in 451 AD which declare that Jesus is both fully God (the Son of God) and fully man (the Son of Man) simultaneously (dual-nature). It [dismiss logical reasoning](https://church.ofgod.info/terms/mystery) and [rely on faith](https://word.ofgod.info/terms/faith) to accept that philosophy is true.
+Therefore, a [Christology](dual-nature.md) was developed by the Council of Chalcedon in 451 AD which declare that Jesus is both fully God (the Son of God) and fully man (the Son of Man) simultaneously (dual-nature). It [dismiss logical reasoning](https://church.ofgod.info/terms/mystery) and [rely on faith](https://word.ofgod.info/terms/faith) to accept that philosophy (theology) is true.
 
-Various forms of the Trinity philosophy exist to explain how Jesus died as a human, yet being God Himself. The most common explanation in Christian churches are that the Son person of God, [incarnated](divine/preexistance.md) to become a human while remaining [divine](divine.md). In other words, he temporary limited himself from his divine properties while being a human on Earth and once he died, his divine nature resurrected his human nature again.
+Various forms of the Trinity philosophies exist to explain how Jesus died as a human, yet being God Himself. The most common explanation in Christian churches are that the Son [incarnated](divine/preexistance.md) to become a human while remaining [divine](divine.md). In other words, he temporary limited himself from his divine properties while being a human on Earth and once he died, his divine nature resurrected his human nature again.
 
-This too has problems, because it mean Jesus' crucifixion was an act. None of us can resurrenct ourselves, which still means Jesus was an alien and not a genuine human.
+This view too has problems:
+
+- It mean Jesus' crucifixion was an act. Only his *avatar* (body) died, while he remained concious.
+- None of us can resurrenct ourselves, which still means Jesus was an *alien* human and not a genuine human.
+- Nowhere in nature does the same being have two different natures. It is a philosophical concept, not a natural one.
+- This philosophy is [very complex, difficult to understand or to explain and hard to proof](divine/texts.md).
+- Dispite [the importance of the Gospel message](https://kingdom.ofgod.info/light), this philosophy is never described anywhere in the Bible.
+- [The Holy Spirit](trinity/holy-spirit.md) is never worshipped, enthroned, glorified and always missing in visions of the Son and the Father.
+
+Evidence shows there were various attempts by the [church](https://church.ofgod.info) to [alter the bible](divine/textual-corruptions.md) eliminate these contradictions or to proof their view, for example the [Johannine Comma](trinity/proof/1-john-5-7.md).
 
 ### Simplest Solution
 
-The most simplest solution is to believe what is written in the Bible, instead of relying on later philosophies and church traditions.
+The most [simplest solution](shema/jesus-relationships.md) is to believe what is written in the original Bible, instead of relying on later philosophies and church traditions.
+
+- There is only 1 God, the LORD (YHWH) (Deuteronomy 6:4) or God the Father (Isaiah 64:8; John 17:3; 1 Corinthians 8:6).
+- There is only 1 Son, the Lord Jesus Christ (1 Corinthians 8:6).
+- The "Holy Spirit" is God's own Spirit, not a separate person (Genesis 6:3; 2 Samuel 23:2-3; Psalm 139:7-10; Isaiah 42:1, 63:11-13; Ezekiel 36:27; Joel 2:27-29; John 15:26; Acts 5:3-4; 1 Corinthians 3:16). The Holy Spirit impregnated Mary (Matthew 1:18; Luke 1:35), yet Jesus never call the "Holy Spirit" his Father. Compare for example Romans 8:11 ("the Father raised Jesus...") with Galatians 1:1 ("the Spirit raised Jesus...").
 
 #### Jesus Is A Genuine Human
 

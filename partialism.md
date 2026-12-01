@@ -35,8 +35,6 @@ Isaiah also calls the LORD Israel's Father and Creator:
 
 Isaiah 64:8 is not a technical Old Testament definition of a later doctrine. In context, the Father is Israel's Creator. Yet it gives no picture of a larger God assembled from separate divine persons. The LORD speaks and is addressed as the one God.
 
-The word **one** alone does not settle every philosophical question about composition. Singular pronouns alone do not do so either. These texts establish the scriptural starting point:
-
 [The LORD](https://ofgod.info/name#lord) is the **one God**, and **Scripture does not introduce a composite divine object** above him. A literal part-model therefore needs positive biblical evidence for its proposed parts.
 
 ### Father and Sent Christ
