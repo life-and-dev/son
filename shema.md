@@ -2,7 +2,7 @@
 description: The Shema declares God is one. Jesus and the apostles affirmed this. What does Scripture teach about the oneness of God versus the Trinity?
 keywords: Shema, Trinity, oneness of God, Deuteronomy 6:4, echad, monotheism, one God, Jesus affirms Shema
 ---
-# The Shema (1 God = 1 LORD)
+# The Shema (1 God = 1 Person)
 
 As a non-Jewish Christian, I struggled with a fundamental question: [How can the Trinity be one?](godhead.md) [I was taught that God is three persons](trinity.md) in one [Godhead](godhead.md). The Father is God, [the Son is God](title/son-as-god.md), and [the Holy Spirit is God](trinity/holy-spirit.md).
 
