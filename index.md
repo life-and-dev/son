@@ -27,7 +27,7 @@ The name, יְהוָ֖ה, is also known as the [Tetragrammaton](https://en.wikip
 
 ## Why The Son Must Be God
 
-The main reasons why [Christians](https://church.ofgod.info/terms/christian) must believe that *[Jesus is God](divine.md)*:
+The main reasons why [Christians](https://church.ofgod.info/terms/christian) *must* [believe](https://word.ofgod.info/terms/faith) that *[Jesus is God](divine.md)*:
 
 1. They believe that [only God is worthy to pay (atone) for humanity's sins](shema/concerns/price.md).
 2. They believe they risk losing salvation based on certain [textual variants](divine/texts.md#textual-corruptions).
@@ -102,18 +102,25 @@ The [simplest solution](shema/jesus-relationships.md) is to believe what is writ
 1. There is only 1 God, the LORD (YHWH) (Deuteronomy 6:4) or God the Father (Isaiah 64:8; John 17:3; 1 Corinthians 8:6):
    - God is 1 person with 1 mind.
    - The eternal uncreated almighty God interacts with His creation through His Spirit.
-   - The "Holy Spirit" is God's own Spirit, not a separate person (Genesis 6:3; 2 Samuel 23:2-3; Psalm 139:7-10; Isaiah 42:1, 63:11-13; Ezekiel 36:27; Joel 2:27-29; John 15:26; Acts 5:3-4; 1 Corinthians 3:16). The Holy Spirit impregnated Mary (Matthew 1:18; Luke 1:35), yet Jesus never calls the "Holy Spirit" his Father. Compare for example Romans 8:11 ("the Father raised Jesus...") with Galatians 1:1 ("the Spirit raised Jesus...").
+   - The "Holy Spirit" is God's own Spirit (Genesis 6:3; 2 Samuel 23:2-3; Isaiah 42:1, 63:11-13; Joel 2:27-29; Matthew 10:19-20; John 15:26; Acts 5:3-4) and not a distinct person (Psalm 139:7-10; Ezekiel 36:27; 1 Corinthians 2:10-11; 1 Corinthians 3:16). The Holy Spirit impregnated Mary (Matthew 1:18,20; Luke 1:35), yet Jesus never calls the "Holy Spirit" his Father. Compare for example:
+      - Isaiah 40:13 ("the Spirit of the LORD") quoted by Romans 11:34 ("the Mind of the LORD")
+      - Matthew 12:28 ("the Spirit of God") and Luke 11:20 ("the Finger of God")
+      - Romans 8:11 ("the Father raised Jesus...") with Galatians 1:1 ("the Spirit raised Jesus...")
 2. There is only 1 Lord Jesus Christ (1 Corinthians 8:6):
-   - [The Father is his God.](human/has-a-god.md) (John 20:17)
+   - [The Father is his God.](human/has-a-god.md) (John 20:17). [Jesus himself denies being God.](human/denies-being-god.md)
    - He was born as a human (Matthew 1:1,18-20; Galatians 4:4), died as a human and was raised as a human (1 Corinthians 15:3-4,12-14).
-   - He is a [genuine human being](human.md) (1 John 1:1-3).
-   - He was God's sacrifice (the Lamb **of** God) (John 1:29) and His sacrifice was enough even as a human (Romans 5:15-18; 1 Corinthians 15:21-22).
-   - He is [God's beloved son](title/sons-of-god.md).
-   - He is God's anointed King (Christ) (Luke 4:18-21; John 12:12-15).
-   - He represents mankind ([Son of Man](title/son-of-man.md)) before God as our human mediator (1 Timothy 2:5).
-   - He [represents his Father](shema/agency.md) as His [human servant](human/serve-god.md) who will [judge our sin](https://kingdom.ofgod.info/death/judgement) according to his Father's will (John 8:15-16; 12:47-49).
-   - He earned his glory and authority by obedience and humility (Philippians 2:8-11), not by being a dominant divine being. This view is even more honorable to Jesus than the traditional Christology view.
+   - He is a [genuine human being](human.md).
+   - He was God's sacrifice (the Lamb **of** God) (John 1:29).
+   - As God's chosen sacrifice he was enough even as a human (Romans 5:15-18; 1 Corinthians 15:21-22) to [atone for humanity's sins](shema/concerns/price.md).
+   - He is [God's beloved son](title.md).
+   - He is God's anointed King ([Christ](https://kingdom.ofgod.info/christ)) (Luke 4:18-21; John 12:12-15).
+   - He meditates for mankind (1 Timothy 2:5) as the [Son of Man](title/son-of-man.md) before God.
+   - He [represents his Father](shema/agency.md)'s [character and authority](https://word.ofgod.info/name) as His [human servant](human/serve-god.md) who reveal his Father's [will](shema/agency.md), [grace](https://kingdom.ofgod.info/life/salvation) and [judgement](https://kingdom.ofgod.info/death/judgement) (John 8:15-16; 12:47-49) of our [sins](https://kingdom.ofgod.info/darkness).
+   - He earned his [glory](https://word.ofgod.info/terms/glory) and [authority](https://kingdom.ofgod.info/christ) by obedience and humility (Philippians 2:8-11), [not by being a dominant divine being](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men). This view is even more honorable to Jesus than the traditional [Christology](dual-nature.md) view.
+3. We are also called to:
+   - To [repent](https://kingdom.ofgod.info/life/repentance) and enter the [God's Kingdom](https://kingdom.ofgod.info) as the ["sons of God"](title/sons-of-god.md).
+   - To [live](https://kingdom.ofgod.info/life) in obedience and [righteousness](https://kingdom.ofgod.info/life/righteousness) with [our Father God](https://ofgod.info) according to the standards demonstrated by [the human Jesus](human.md) (following Jesus) so that we too, may be resurrected by God's power into [eternal life](https://kingdom.ofgod.info/life).
+   - To [trust](https://word.ofgod.info/terms/faith) God until [death](https://kingdom.ofgod.info/death) like [His Son](title.md), [Jesus](name.md) [Christ](https://kingdom.ofgod.info/christ).
+   - To proclaim [the true message of salvation](https://kingdom.ofgod.info/life/salvation) according to God's spoken and written [Word](https://word.ofgod.info).
 
-The infinite, uncreated almighty God [speaks and acts through His servants](shema/agency.md) like Moses, the prophets and Jesus (Deuteronomy 18:15-19; Acts 3:22) by equipping them with His [Spirit](trinity/holy-spirit.md) to do wonders (Acts 2:22; 10:38).
-
-They are doing this so that we too may become ["sons of God"](title/son-as-angel.md) and inherit [eternal life](https://kingdom.ofgod.info/life) in [His kingdom](https://kingdom.ofgod.info) when we [repent](https://kingdom.ofgod.info/life/repentance), [trust](https://word.ofgod.info/terms/faith) and obey God's instructions ([word](title/word.md)) to live in harmony with His will ([righteousness](https://kingdom.ofgod.info/life/righteousness)).
+The infinite, uncreated almighty God [speaks and acts through His servants](shema/agency.md) like Moses, the prophets and Jesus (Deuteronomy 18:15-19; Acts 3:22) by equipping them with His [Spirit](trinity/holy-spirit.md) to do wonders (Acts 2:22; 10:38) so that His servants may be the [light](https://kingdom.ofgod.info/light) in the [darkness](https://kingdom.ofgod.info/darkness) of this world.

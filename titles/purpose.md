@@ -7,7 +7,7 @@ keywords: "mission of jesus, reconciler to god, way truth life scripture, preach
 
 Throughout history, few figures have sparked as much discussion, debate, and reflection as Jesus of Nazareth. While many recognize Him as a historical teacher or a religious leader, questions about His true purpose, life, and mission continue to be asked. By examining early historical and scriptural accounts, we can explore the multifaceted dimensions of his journey.
 
-Scripture explains that the human condition is marked by sin, which separates humanity from God and leads to death (Romans 3:23, 6:23). Yet, out of love, Christ died on the cross to bring reconciliation (Romans 5:8; Colossians 1:21-22). Because all of us have sinned, we are condemned to [death](https://kingdom.ofgod.info/death). But Jesus loved us enough to reconcile us to God at [the crucifixion](https://kingdom.ofgod.info/christ/crucifixion).
+Scripture explains that the human condition is marked by sin, which separates humanity from God and leads to death (Romans 3:23, 6:23). Yet, out of love, Christ died on the cross to bring reconciliation (Romans 5:8; Colossians 1:21-22). Because all of us have [sinned](https://kingdom.ofgod.info/darkness), we are condemned to [death](https://kingdom.ofgod.info/death). But Jesus loved us enough to reconcile us to [his God](../human/has-a-god.md) at [the crucifixion](https://kingdom.ofgod.info/christ/crucifixion).
 
 > For the [Son of Man](son-of-man.md) came to seek and to save the lost. — Luke 19:10 (ESV)
 
@@ -25,9 +25,9 @@ Therefore...
 
 ## The Way
 
-Trinitarians commonly read John 14:6 and John 14:9-11 as grounding Jesus’ unique access to the Father in the Son’s [divine identity](son-as-god.md).
+[Trinitarians](../trinity.md) commonly read John 14:6 and John 14:9-11 as grounding Jesus’ unique access to the Father in the Son’s [*divine* identity](../divine.md).
 
-In the immediate setting, however, Jesus comforts disciples before his departure, reveals the Father through his words and works, and says that the Father is greater than he is (John 14:1-11,28). John 14:6 therefore identifies Jesus as God’s unique [Messiah](https://kingdom.ofgod.info/christ).
+In the immediate setting, however, Jesus comforts disciples before his departure, reveals the Father through his words and works, and says that the Father is greater than he is (John 14:1-11,28). John 14:6 therefore identifies Jesus as God’s unique [Messiah](https://kingdom.ofgod.info/christ) (anointed one).
 
 Jesus was not intended to be the final destination, but instead he is "the way" (mediating Messiah) to God.
 

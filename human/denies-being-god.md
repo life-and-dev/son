@@ -12,8 +12,8 @@ Many people hold strong beliefs about the nature of Jesus. But what did Jesus hi
 
 > So Jesus said to them, “Truly, truly, I say to you, **the Son can do nothing of his own accord**, but only what he sees the Father doing...
 >
-> How can you believe, when you receive glory from one another and do not seek the glory that comes from **the only God**? 
-> 
+> How can you believe, when you receive glory from one another and do not seek the glory that comes from **the only God**?
+>
 > Do not think that I will accuse you to the Father.
 >
 > -- John 5:19,44-45 (ESV)
