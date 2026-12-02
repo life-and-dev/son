@@ -41,7 +41,7 @@ This means that according to both John and Jesus that the Father is actually the
 
 Likewise, Jesus encouraged his disciples to be the same to the lost who are deceived by the darkness so that they too may have eternal life.
 
-> And as Moses lifted up the serpent in the wilderness, even so must [the Son of man](../../name/son-of-man) be lifted up: That whosoever believeth in him should not perish, but have **eternal life**.
+> And as Moses lifted up the serpent in the wilderness, even so must [the Son of man](../../title/son-of-man) be lifted up: That whosoever believeth in him should not perish, but have **eternal life**.
 >
 > **For God** so loved the world, that He gave **His only begotten Son**, that whosoever **believeth in him** should not perish, but have **everlasting life**.
 > **For God** sent not **His Son** into the world to condemn the world; but that the world **through him** might [be saved](/eternal/saved).

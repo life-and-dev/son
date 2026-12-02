@@ -31,7 +31,7 @@ The apostles call Jesus [a man](../../human.md) attested by God, whom God raised
 
 ### Son of Man
 
-Jesus also calls himself [Son of Man](../../name/son-of-man.md) when describing homelessness (Matthew 8:20), [authority to forgive sins](../../divine/claims/forgave.md) (Mark 2:10), [service](../../human/serve-god.md) and giving his life as a ransom (Mark 10:45), and [heavenly honour](../benefits.md) (Mark 14:62). This is an honoured title, not an insult.
+Jesus also calls himself [Son of Man](../../title/son-of-man.md) when describing homelessness (Matthew 8:20), [authority to forgive sins](../../divine/claims/forgave.md) (Mark 2:10), [service](../../human/serve-god.md) and giving his life as a ransom (Mark 10:45), and [heavenly honour](../benefits.md) (Mark 14:62). This is an honoured title, not an insult.
 
 ### Human life and limits
 

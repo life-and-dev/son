@@ -146,7 +146,7 @@ The final angel that Jesus sent was specifically to the churches (Revelation 2).
 
 ## Aleph-Tav
 
-Some symbolic readings connect Aleph-Tav with [Alpha and Omega](#alpha-and-omega), [the Word](../name/word.md), [the crucifixion](https://kingdom.ofgod.info/christ/crucifixion) or a spiritual marker. These proposals depend on the first and last letters of [the Hebrew alphabet](https://word.ofgod.info/symbolism/hebrew-letters), aleph and tav, which together spell את. The usual pronunciation of the direct-object marker is "et".
+Some symbolic readings connect Aleph-Tav with [Alpha and Omega](#alpha-and-omega), [the Word](../title/word.md), [the crucifixion](https://kingdom.ofgod.info/christ/crucifixion) or a spiritual marker. These proposals depend on the first and last letters of [the Hebrew alphabet](https://word.ofgod.info/symbolism/hebrew-letters), aleph and tav, which together spell את. The usual pronunciation of the direct-object marker is "et".
 
 ### Aleph-Tav as Alpha and Omega
 
@@ -198,7 +198,7 @@ These examples establish that אֵת is **not inherently a divine title**. Conse
 
 ### Aleph-Tav as the Word of God
 
-Another proposal identifies Aleph-Tav with [the Word of God](../name/word.md). It reads the particle in Genesis 1:1 as a separate Word created before the heavens and the earth. Others treat the first and last letters as representing every letter between them, and therefore a complete or perfect word. These are symbolic interpretations, not the particle's grammatical meaning.
+Another proposal identifies Aleph-Tav with [the Word of God](../title/word.md). It reads the particle in Genesis 1:1 as a separate Word created before the heavens and the earth. Others treat the first and last letters as representing every letter between them, and therefore a complete or perfect word. These are symbolic interpretations, not the particle's grammatical meaning.
 
 The Hebrew text begins:
 

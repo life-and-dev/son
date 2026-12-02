@@ -35,9 +35,9 @@ Trinitarians identify the personified "Word" as a creative agency that “became
 
 **Response**
 
-Scripture already presents the Father’s word as effective self-expression. “By [the word of the LORD](../name/word.md) the heavens were made,” and “He spoke, and it came to be” (Psalm 33:6,9; compare Genesis 1). Isaiah 55:10-11 describes God’s sent word accomplishing His purpose. Such action, and masculine pronouns matching *logos*, do not independently establish another conscious person.
+Scripture already presents the Father’s word as effective self-expression. “By [the word of the LORD](../title/word.md) the heavens were made,” and “He spoke, and it came to be” (Psalm 33:6,9; compare Genesis 1). Isaiah 55:10-11 describes God’s sent word accomplishing His purpose. Such action, and masculine pronouns matching *logos*, do not independently establish another conscious person.
 
-On the birth reading, “the Word was God” means that *the Word* is not a lesser being but the Father’s own wisdom, command and disclosed purpose. Creation through the Word then agrees with [creation through God’s speech](../name/word.md#the-word-with-god).
+On the birth reading, “the Word was God” means that *the Word* is not a lesser being but the Father’s own wisdom, command and disclosed purpose. Creation through the Word then agrees with [creation through God’s speech](../title/word.md#the-word-with-god).
 
 ### Glory Before the World
 
@@ -195,7 +195,7 @@ Peter orders foreknowledge, manifestation and resurrection:
 
 > “He was **foreknown before the foundation of the world** but was **made manifest in the last times** for the sake of you who through him are believers in God, who raised him from the dead and gave him glory.” — 1 Peter 1:20-21 (ESV)
 
-Believers were chosen before the world (Ephesians 1:4). Grace was given to them before the ages and later manifested through Christ (2 Timothy 1:9-10). Eternal life was promised before the ages before God manifested his word (Titus 1:2-3). Peter calls Jesus a man delivered up by the Father’s “[definite plan and foreknowledge](../name/word.md#peter-the-word-as-gods-definite-plan)” (Acts 2:22-23).
+Believers were chosen before the world (Ephesians 1:4). Grace was given to them before the ages and later manifested through Christ (2 Timothy 1:9-10). Eternal life was promised before the ages before God manifested his word (Titus 1:2-3). Peter calls Jesus a man delivered up by the Father’s “[definite plan and foreknowledge](../title/word.md#peter-the-word-as-gods-definite-plan)” (Acts 2:22-23).
 
 **Objection**
 

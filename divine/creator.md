@@ -5,7 +5,7 @@ keywords: Jesus creator, biblical creation, Christology, Genesis 1, Colossians 1
 
 # The Creator
 
-God is Creator, and [there is only one God](../../shema.md). Therefore, [if Jesus is God](../../name/son-as-god.md), he must be the Creator. Do biblical creation texts really identify Jesus as Creator?
+God is Creator, and [there is only one God](../../shema.md). Therefore, [if Jesus is God](../../title/son-as-god.md), he must be the Creator. Do biblical creation texts really identify Jesus as Creator?
 
 ## God as Creator
 
@@ -80,7 +80,7 @@ Therefore, some interpretations are:
 
 ## John 1
 
-Some readers [identify Jesus with God in John 1 because they assume that Jesus is "the Word"](../../name/word.md). In many English translations, the references to God, the Word, and Jesus are closely connected. This can give the impression that they are the same and that Jesus is the Creator.
+Some readers [identify Jesus with God in John 1 because they assume that Jesus is "the Word"](../../title/word.md). In many English translations, the references to God, the Word, and Jesus are closely connected. This can give the impression that they are the same and that Jesus is the Creator.
 
 ## Acts 3:14-15 (Author of Life)
 
@@ -339,7 +339,7 @@ Under this interpretation, appointing the Son as “heir of all things” distin
 
 > Then I saw another **mighty angel coming down from heaven**, wrapped in a cloud, with a rainbow over his head, and **his face was like the sun**, and his legs like pillars of fire. He had a little scroll open in his hand. And he set his right foot on the sea, and his left foot on the land, and called out with a loud voice, like **a lion** roaring... And **the angel** whom I saw standing on the sea and on the land... **Who lives forever and ever, Who created heaven and what is in it, the earth and what is in it, and the sea and what is in it**, that there would be no more delay. — Revelation 10:1-3,5-6 (ESV)
 
-Some scholars connect the descriptions of this “mighty angel” with Jesus. They therefore infer that [Jesus, as “the angel of the LORD”](../../name/son-as-angel.md), created the world.
+Some scholars connect the descriptions of this “mighty angel” with Jesus. They therefore infer that [Jesus, as “the angel of the LORD”](../../title/son-as-angel.md), created the world.
 
 However, the angel “raised his right hand to heaven and swore by Him” who lives for ever. This changes the subject from the angel to God, who lives for ever. Therefore, this passage does not explicitly state that the angel created the world.
 

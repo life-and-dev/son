@@ -13,7 +13,7 @@ This shows that God the Father does not have "flesh and blood".  Therefore, many
 
 ## John 1:1-18 (The Word Becoming Flesh)
 
-Many Christians define ["the Word" in John 1 as Jesus](../../name/word.md) to proof his preexistance and participates in creation before he becames flesh. The sequence can describe one conscious subject throughout.
+Many Christians define ["the Word" in John 1 as Jesus](../../title/word.md) to proof his preexistance and participates in creation before he becames flesh. The sequence can describe one conscious subject throughout.
 
 The problem with that approach is that:
 
@@ -25,7 +25,7 @@ The problem with that approach is that:
 - It requires an explanation of why John would use riddles to testify that Jesus is God instead of just plainly say so. John said that this is supposed to be a "witness" (John 1:34) not a clever riddle.
 - The divinity of Jesus conflicts with his conclusion at then end of John's book: "these have been written so that you may believe that Jesus is the Christ, the Son of God; and that believing you may have life in His name." Neither "Christ" nor "the Son" means God. This is not a figure of speech, because it requires "that believing you may have life", implying this is a salvation issue.
 
-If we keep [the original meaning of "word"](../../name/word.md), as it is used in the rest of John and the Bible, which means "utterance, promise or plan", then the Word is God the Father’s effective utterance, promise and plan, fulfilled in Jesus. Genesis 1; Psalm 33:6,9; Isaiah 55:11 provide the background: God the Father creates and accomplishes His purposes through speech. Describing that speech personally need not make it a second conscious being.
+If we keep [the original meaning of "word"](../../title/word.md), as it is used in the rest of John and the Bible, which means "utterance, promise or plan", then the Word is God the Father’s effective utterance, promise and plan, fulfilled in Jesus. Genesis 1; Psalm 33:6,9; Isaiah 55:11 provide the background: God the Father creates and accomplishes His purposes through speech. Describing that speech personally need not make it a second conscious being.
 
 On this reading, the Word becoming flesh means that God kept His promise. In other words, what was said before, became reality (flesh). Peter explained to unbelievers:
 

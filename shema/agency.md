@@ -11,7 +11,7 @@ keywords: biblical agency, commissioned representation, angel of the LORD, Jesus
 
 **Agency** means commissioned representation. An agent speaks or acts for a sender within the sender's commission. It is not a universal rule that magically turns one person into another or transfers every personal quality between them.
 
-**Sonship** describes the relationship with God. Depending on context, this may involve belonging, family likeness, royal or covenant standing, or inheritance (Exodus 4:22-23; Hosea 11:1; Matthew 5:9,44-45; Galatians 4:4-7). [God's sons](../name/sons-of-god.md) are called to reflect the Father's character and represent him in their service and conduct (Exodus 4:22-23; Matthew 5:44-45). This calling does not guarantee faithful conduct or divine endorsement of every act. Agency describes acting on God's behalf rather than the whole meaning of sonship; a specific commission, not sonship alone, defines the scope of delegated authority.
+**Sonship** describes the relationship with God. Depending on context, this may involve belonging, family likeness, royal or covenant standing, or inheritance (Exodus 4:22-23; Hosea 11:1; Matthew 5:9,44-45; Galatians 4:4-7). [God's sons](../title/sons-of-god.md) are called to reflect the Father's character and represent him in their service and conduct (Exodus 4:22-23; Matthew 5:44-45). This calling does not guarantee faithful conduct or divine endorsement of every act. Agency describes acting on God's behalf rather than the whole meaning of sonship; a specific commission, not sonship alone, defines the scope of delegated authority.
 
 **Identity** identifies who the person is.
 
@@ -120,11 +120,11 @@ Zechariah 1:12-13 provides distinct dialogue: the angel addresses the LORD, and 
 
 > But if you prepare a burnt offering, then **offer it to the LORD**. — Judges 13:16 (ESV)
 
-These passages show why title, speech, and function require separate examination. They do not name their messenger Jesus, nor can [the angel be identified as Jesus](../name/son-as-angel.md).
+These passages show why title, speech, and function require separate examination. They do not name their messenger Jesus, nor can [the angel be identified as Jesus](../title/son-as-angel.md).
 
 ### Angels and Jesus in Matthew
 
-[The Angel of the Lord is not Jesus](../name/son-as-angel.md). He refers to Jesus as a distinct person:
+[The Angel of the Lord is not Jesus](../title/son-as-angel.md). He refers to Jesus as a distinct person:
 
 > But while he thought on these things, behold, **the angel of the Lord** appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost. And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins. — Matthew 1:20-21 (KJV)
 
@@ -191,7 +191,7 @@ Jesus explains his agency with God:
 >
 > “Truly, truly, I say to you, an hour is coming, and is now here, when the dead will hear the voice of the Son of God, and those who hear will live. For as **the Father has life** in Himself, so **He has granted the Son also to have life** in himself.
 >
-> And **He has given him** authority to execute judgment, because he is [the Son of Man](../name/son-of-man.md). Do not marvel at this, for an hour is coming when all who are in the tombs will hear his voice and come out, those who have done good to [the resurrection](https://kingdom.ofgod.info/death/resurrection) of [life](https://kingdom.ofgod.info/life), and those who have done evil to the [resurrection](https://kingdom.ofgod.info/death/resurrection) of [judgment](https://kingdom.ofgod.info/death/judgement).
+> And **He has given him** authority to execute judgment, because he is [the Son of Man](../title/son-of-man.md). Do not marvel at this, for an hour is coming when all who are in the tombs will hear his voice and come out, those who have done good to [the resurrection](https://kingdom.ofgod.info/death/resurrection) of [life](https://kingdom.ofgod.info/life), and those who have done evil to the [resurrection](https://kingdom.ofgod.info/death/resurrection) of [judgment](https://kingdom.ofgod.info/death/judgement).
 >
 > “**I can do nothing on my own**. **As I hear, I judge**, and my judgment is just, because **I seek not my own will but the will of Him who sent me**.
 >
@@ -203,7 +203,7 @@ Jesus also explained this same concept to a diferent crowd:
 >
 > They did not understand that he had been speaking to them about the Father.
 >
-> So Jesus said to them, “When you have lifted up [the Son of Man](../name/son-of-man.md), then you will know that I am he, and that **I do nothing on my own authority, but speak just as the Father taught me**. And **He who sent me is with me**. He has not left me alone, for **I always do the things that are pleasing to Him**.”
+> So Jesus said to them, “When you have lifted up [the Son of Man](../title/son-of-man.md), then you will know that I am he, and that **I do nothing on my own authority, but speak just as the Father taught me**. And **He who sent me is with me**. He has not left me alone, for **I always do the things that are pleasing to Him**.”
 >
 > — John 8:26-29 (ESV)
 

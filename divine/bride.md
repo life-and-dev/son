@@ -42,7 +42,7 @@ The New Testament also uses marriage imagery in relation to Christ and his peopl
 >
 > — 2 Corinthians 11:2 (NLT)
 
-[Some would quote this to prove that Jesus is God](../../name/son-as-god.md). However, this is a bad translation. Other translations read:
+[Some would quote this to prove that Jesus is God](../../title/son-as-god.md). However, this is a bad translation. Other translations read:
 
 > For I am jealous over you with **godly** jealousy: for I have espoused you to **one husband**, that I may present you **as a chaste virgin to Christ**.
 >

@@ -69,7 +69,7 @@ He does not just say that the Father has forgiven the man. Taken together, these
 
 #### Rebuttal: Authority Does Not Identify Its Source
 
-The objection belongs to the scribes. Mark does not expressly endorse their unstated premise that God cannot delegate this authority. Jesus proves that [the Son of Man](../../name/son-of-man) **has** authority, not that it is unreceived. A miracle authenticates the claim, but does not by itself identify Jesus as its ultimate source.
+The objection belongs to the scribes. Mark does not expressly endorse their unstated premise that God cannot delegate this authority. Jesus proves that [the Son of Man](../../title/son-of-man) **has** authority, not that it is unreceived. A miracle authenticates the claim, but does not by itself identify Jesus as its ultimate source.
 
 Acts 2:22 later describes Jesus as:
 

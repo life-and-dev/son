@@ -17,7 +17,7 @@ Throughout Scripture, when Jesus is called "the Son **of** God", it consistently
 * **[Inheritance Rights](#inheritance-rights)** — The Son inherits the Father's kingdom as THE worthy heir
 * **[Chosen Firstborn](#chosen-firstborn)** — The Son is the firstborn of all creation
 
-The term "Son of God" does not proof that he is divine otherwise [other sons of God](name/sons-of-god.md) should also be considered divine.
+The term "Son of God" does not proof that he is divine otherwise [other sons of God](title/sons-of-god.md) should also be considered divine.
 
 ## Distinct Identity
 
@@ -142,7 +142,7 @@ Paul testifies that God is Jesus' Father:
 
 and
 
-> But when the fullness of the time had come, **God sent forth His Son**, born of a woman, born under the law, to redeem those who were under the law, that [we might receive the adoption as sons](name/sons-of-god.md). — Galatians 4:4-5 (NKJV)
+> But when the fullness of the time had come, **God sent forth His Son**, born of a woman, born under the law, to redeem those who were under the law, that [we might receive the adoption as sons](title/sons-of-god.md). — Galatians 4:4-5 (NKJV)
 
 and
 

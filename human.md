@@ -57,7 +57,7 @@ Rather than explaining incarnation, Paul teaches that Jesus was born:
 
 ### Jesus Was Born Human
 
-In the passages examined here, no apostle explicitly claims that [Jesus was an angel](../name/son-as-angel.md) or a [divine being](../name/son-as-god.md). Jesus has a human genealogy in Matthew 1:1-17 and Luke 3:23-38. These genealogies present him within human descent without explaining a hybrid human nature.
+In the passages examined here, no apostle explicitly claims that [Jesus was an angel](../title/son-as-angel.md) or a [divine being](../title/son-as-god.md). Jesus has a human genealogy in Matthew 1:1-17 and Luke 3:23-38. These genealogies present him within human descent without explaining a hybrid human nature.
 
 > The book of **the genealogy of Jesus Christ, the son of David, the son of Abraham**.
 >
@@ -183,7 +183,7 @@ Again Peter did not tell anyone that Jesus became God, yet 5000 were saved.
 
 Stephen testified before his death:
 
-> And he said, “Behold, I see the heavens opened, and [the Son of **Man**](name/son-of-man.md) standing at the right hand of God.” — Acts 7:56 (ESV)
+> And he said, “Behold, I see the heavens opened, and [the Son of **Man**](title/son-of-man.md) standing at the right hand of God.” — Acts 7:56 (ESV)
 
 > Of this **man’s offspring** God has brought to Israel a Savior, Jesus, as He promised. — Acts 13:23 (ESV)
 

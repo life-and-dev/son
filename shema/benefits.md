@@ -13,7 +13,7 @@ The text emphasizes that Jesus is the "man Christ Jesus," not the "God Christ Je
 
 ## Understandable Gospel
 
-The [classical Trinitarian formulation](https://www.vatican.va/archive/ENG0015/__P17.HTM) describes *one God in three distinct persons*. Its [account of Jesus](https://www.vatican.va/archive/ENG0015/__P1J.HTM) describes *"[the Word of God](../name/word.md) united to himself according to the hypostasis"* which means one of the Trinity persons *has both divine and human natures*.
+The [classical Trinitarian formulation](https://www.vatican.va/archive/ENG0015/__P17.HTM) describes *one God in three distinct persons*. Its [account of Jesus](https://www.vatican.va/archive/ENG0015/__P1J.HTM) describes *"[the Word of God](../title/word.md) united to himself according to the hypostasis"* which means one of the Trinity persons *has both divine and human natures*.
 
 ```mermaid
 graph LR

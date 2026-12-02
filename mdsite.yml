@@ -5,12 +5,13 @@ features:
   source-edit: https://github.com/life-and-dev/son/blob/main/
 menu:
   - name:
+    - melchizedek
+  - title:
     - Misunderstandings: ===
     - word
     - son-as-angel
-    - melchizedek
     - Biblical Titles: ===
-    - son-of-god
+    - Son of God: /title
     - son-of-man
     - purpose
     - firstborn

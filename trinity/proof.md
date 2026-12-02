@@ -224,7 +224,7 @@ Based on Greek translations of these two verses it would mean:
 ## Father, Son and Spirit is God
 
 1. The Father is God (1 Corinthians 8:6; Psalm 68:5; Matthew 23:9)
-2. The Son is God (according to the Trinitarians [by a variety of reasons](name/son-as-god.md))
+2. The Son is God (according to the Trinitarians [by a variety of reasons](title/son-as-god.md))
 3. The Holy Spirit is God (implied by Peter in Acts 5:3-4)
 
 However, Trinitarian Christians practise [Monotheism](development.md#monotheism), which means there can only be 1 God. The purpose of the Trinity theology or ["Godhead"](godhead.md) is to solve this paradox.
@@ -267,7 +267,7 @@ God does not need a recipient to possess the capacity of love. Just as God had t
 
 ## The Trinity and Abraham
 
-Some Trinitarians argue that [the Trinity appeared to Abraham](proof/genesis-18.md) (Genesis 18:1-3). Yet, there is no evidence that [God appears](https://ofgod.info/appearance) as a "man" that you can invite for dinner. It was most likely 3 [angels who spoke on behalf of God](../name/son-as-angel.md) to Abraham. Abraham was speaking to the LORD through the angel. Even if it was the LORD Himself that personally appeared to Abraham, the other two "men" were identified as "angels" instead of God or Trinity members.
+Some Trinitarians argue that [the Trinity appeared to Abraham](proof/genesis-18.md) (Genesis 18:1-3). Yet, there is no evidence that [God appears](https://ofgod.info/appearance) as a "man" that you can invite for dinner. It was most likely 3 [angels who spoke on behalf of God](../title/son-as-angel.md) to Abraham. Abraham was speaking to the LORD through the angel. Even if it was the LORD Himself that personally appeared to Abraham, the other two "men" were identified as "angels" instead of God or Trinity members.
 
 ## Conclusion
 

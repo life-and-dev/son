@@ -41,7 +41,7 @@ In Genesis the same Hebrew name that is often translated as ["Adam" also means "
 
 Most Bible translations continue to use the term "the man" in Genesis 2 until Eve was created.
 
-God gave His [word](name/word.md) to Eve:
+God gave His [word](title/word.md) to Eve:
 
 > I *(God)* will put enmity between you *(the serpant)* and the woman *(Eve)*, and between your offspring and **her offspring**;  
 > **He** shall bruise your head, and you shall bruise his heel.”
@@ -50,7 +50,7 @@ God gave His [word](name/word.md) to Eve:
 
 *The serpant* is commonly understood to be the devil. The text shows that God did not tell Eve that He Himself would personally come and bruise the devil. Instead, [He promised that Eve's offspring would bruise the devil's head](https://prophecies.ofgod.info/messianic/genesis-3-15). Because this offspring could be considered the son of Adam (man) it potentially refer to what Jesus would accomplish.
 
-A possible interpretations is that this was [God's word that given in the beginning](name/word.md) of which John 1 wrote. In that context the "He" in Genesis 3:15 would refer to Jesus.
+A possible interpretations is that this was [God's word that given in the beginning](title/word.md) of which John 1 wrote. In that context the "He" in Genesis 3:15 would refer to Jesus.
 
 ### Daniel's Prophecy
 
@@ -178,6 +178,6 @@ Applied by Jesus, it is also [Daniel's royal messianic title](#daniels-prophecy)
 
 [Paul’s Adam comparison](#jesus-compared-to-adam) calls Jesus a human representative counterpart to Adam.
 
-None of these makes the title a name for God or proof of divine incarnation. [Jesus was not an angelic being](name/son-as-angel.md), [nor divine superhuman](name/son-as-god.md), but a [genuine 100% human like one of us](human.md). This is not to be confused with [his role](name/purpose.md) and [authority](#jesus-authority) which are clearly above any other human leader that ever lived.
+None of these makes the title a name for God or proof of divine incarnation. [Jesus was not an angelic being](title/son-as-angel.md), [nor divine superhuman](title/son-as-god.md), but a [genuine 100% human like one of us](human.md). This is not to be confused with [his role](title/purpose.md) and [authority](#jesus-authority) which are clearly above any other human leader that ever lived.
 
 Jesus is the [most important](https://kingdom.ofgod.info/christ#the-king) king and [he still reigns](https://kingdom.ofgod.info).

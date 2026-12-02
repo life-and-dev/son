@@ -33,7 +33,7 @@ A progressive-revelation reply holds that later scripture can disclose an identi
 
 ### The Angel of the LORD
 
-The opposing interpretation identifies [the angel of the LORD as the pre-incarnate Son](name/son-as-angel.md) because the messenger speaks in God's first person, exercises divine authority and bears God's name.
+The opposing interpretation identifies [the angel of the LORD as the pre-incarnate Son](title/son-as-angel.md) because the messenger speaks in God's first person, exercises divine authority and bears God's name.
 
 Exodus 3:2-6 introduces an angel at the bush, but then describes the Father speaking from it. Genesis 16:7-13 likewise moves from the angel's speech to Hagar's recognition that the Father has spoken to her. Neither account simply separates the speakers at every point. Nevertheless, this overlap **does not by itself establish that the messenger is specifically Jesus**. In Mark 12:26, **Jesus attributes the bush speech to God**.
 
