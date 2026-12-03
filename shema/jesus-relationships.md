@@ -214,7 +214,7 @@ Then Jesus prays to his Father:
 
 > "[Father](https://ofgod.info), the hour has come;
 >
-> * **[glorify](https://eternal.family.net.za/bible/concepts/glory) Your [Son](https://son.ofgod.info) that the Son may glorify You**,
+> * **[glorify](https://eternal.family.net.za/bible/concepts/glory) Your [Son](https://son.ofgod.info/titles/son-of-god) that the Son may glorify You**,
 >   * since **You have given him authority over all flesh**,
 >   * **to give eternal life to all whom You have given him**. And this is eternal life, that **they know You, [the only true God](../shema.md)**, and Jesus [Christ](https://kingdom.ofgod.info/christ) whom You have sent.
 >   * **I glorified You on earth**, having accomplished the work that You gave me to do.

@@ -44,7 +44,7 @@ In addition, the Jews corrected Jesus, which implies he did not know what they w
 >
 > Jesus answered them, “Many good works I have shown you from My Father. For which of those works do you stone Me?”
 > The Jews answered him, saying, “For a good work we do not stone you, but for blasphemy, and because you, being a man, make yourself God.”
-> Jesus answered them, “Is it not written in your law, *'I said, “You are gods”’*? *[Psalm 82]* If He called them gods, to whom [the word of God](https://eternal.family.net.za/bible/concepts/word) came (and the Scripture cannot be broken), do you say of him whom the Father [sanctified](https://eternal.family.net.za/bible/concepts/sanctification) and [sent](https://eternal.family.net.za/god/son/essence/not-god/serve-god) into the world, *‘You are blaspheming,’* because I said, ‘I am [the Son of God](https://son.ofgod.info)’?
+> Jesus answered them, “Is it not written in your law, *'I said, “You are gods”’*? *[Psalm 82]* If He called them gods, to whom [the word of God](https://eternal.family.net.za/bible/concepts/word) came (and the Scripture cannot be broken), do you say of him whom the Father [sanctified](https://eternal.family.net.za/bible/concepts/sanctification) and [sent](https://eternal.family.net.za/god/son/essence/not-god/serve-god) into the world, *‘You are blaspheming,’* because I said, ‘I am [the Son of God](https://son.ofgod.info/titles/son-of-god)’?
 >
 > — John 10:31-36 (NKJV)
 
@@ -185,7 +185,7 @@ Some theological frameworks attempt to reconcile Jesus's limitations with the do
 
 A popular explanation is the doctrine of the hypostatic union, which proposes that Jesus is one person with two separate natures: *one fully human and one fully divine*. In this view, his limitations are attributed to his human nature, while his divine nature remained [omniscient](#isnt-jesus-omniscient) and [omnipotent](#jesus-can-be-weak).
 
-However, the Bible does not explicitly teach a "two-nature" doctrine. Scripture presents a unified person, not one with a divided consciousness. When Jesus stated, *"the Son can do nothing of his own accord"* (John 5:19) or that the Father *"is greater than I"* (John 14:28), he spoke of himself as a single being. He never hinted at possessing a separate, all-knowing nature that he was choosing not to use. This doctrine appears to be a later theological construct to resolve a contradiction that is more simply resolved by accepting Jesus's own words: that he is [the Son **of** God](../index.md), not [the Son ***as*** God](../title/son-as-god.md) Himself.
+However, the Bible does not explicitly teach a "two-nature" doctrine. Scripture presents a unified person, not one with a divided consciousness. When Jesus stated, *"the Son can do nothing of his own accord"* (John 5:19) or that the Father *"is greater than I"* (John 14:28), he spoke of himself as a single being. He never hinted at possessing a separate, all-knowing nature that he was choosing not to use. This doctrine appears to be a later theological construct to resolve a contradiction that is more simply resolved by accepting Jesus's own words: that he is [the Son **of** God](../titles/son-of-god.md), not [the Son ***as*** God](../title/son-as-god.md) Himself.
 
 ### The Theory of Kenosis (Self-Emptying)
 

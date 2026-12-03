@@ -77,7 +77,7 @@ This was also confirmed by Paul:
 
 And the author of Hebrews:
 
-> Long ago, at many times and in many ways, God spoke to our fathers by the prophets, but **in these last days He has spoken to us by [His Son](https://son.ofgod.info)**... — Hebrews 1:1-2 (ESV)
+> Long ago, at many times and in many ways, God spoke to our fathers by the prophets, but **in these last days He has spoken to us by [His Son](https://son.ofgod.info/titles/son-of-god)**... — Hebrews 1:1-2 (ESV)
 
 ### Bear Witness to the Truth
 
@@ -135,7 +135,7 @@ Good deeds cannot save:
 
 John summarize the purpose of Jesus as follow:
 
-> Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. **The reason [the Son of God](../index.md) appeared** was to **destroy the works of the devil.** No one born of God makes a [practice of sinning](https://kingdom.ofgod.info/darkness), for God’s seed abides in him; and he **cannot keep on sinning**, because he has been [born of God](sons-of-god.md). — 1 John 3:8-9 (ESV)
+> Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. **The reason [the Son of God](../titles/son-of-god.md) appeared** was to **destroy the works of the devil.** No one born of God makes a [practice of sinning](https://kingdom.ofgod.info/darkness), for God’s seed abides in him; and he **cannot keep on sinning**, because he has been [born of God](sons-of-god.md). — 1 John 3:8-9 (ESV)
 
 ## Conclusion
 

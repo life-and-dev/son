@@ -45,7 +45,7 @@ Zechariah 1:12-14 records the angel of the LORD petitioning the Father, followed
 
 Tertullian's derivation imagery may be read as preserving a shared source and it may also be read as making the Son a subordinate extension. Origen's narrower distinction concerns recipients for different modes of address and does not by itself settle metaphysics. Both writers require interpretation on their own terms.
 
-However, the bible is clear that the Father alone is Almighty God and Jesus is [the human](human.md) [Son](index.md) and Christ, [dependent](human/has-a-god.md) on and [commissioned](human/serve-god.md) by the Father. It preserves actual subordination without converting it into a chain of lesser *deities*.
+However, the bible is clear that the Father alone is Almighty God and Jesus is [the human](human.md) [Son](index.md) and [Christ](https://kingdom.ofgod.info/christ), [dependent](human/has-a-god.md) on and [commissioned](human/serve-god.md) by the Father. It preserves actual subordination without converting it into a chain of lesser *deities*.
 
 Because “subordinationism” is a later umbrella label, it can conceal important differences. A writer may subordinate the Son in authority, derive the Son's existence from the Father, or assign the Son a lesser kind of being. Those claims do not entail one another. Historical evidence should therefore establish each claim separately instead of treating the label as a complete account of either Tertullian or Origen.
 

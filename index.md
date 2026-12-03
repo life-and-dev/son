@@ -5,7 +5,7 @@ keywords: Son of God, God the Father, Jesus Christ, Trinity doctrine, biblical m
 
 # Son of God
 
-Jesus is known as ["the Son **of** God"](title.md). The majority of Christians understand this to mean he is *"God the Son"*, due to [church creeds](trinity/development.md), but that phrase never occurs in any manuscript or literal Bible translation.
+Jesus is known as ["the Son **of** God"](titles/son-of-god.md). The majority of Christians understand this to mean he is *"God the Son"*, due to [church creeds](trinity/development.md), but that phrase never occurs in any manuscript or literal Bible translation.
 
 "Son" implies someone other than "the Father". If "the Son of God" was also "God the Father", then the Bible authors should have used different terminology to describe their relationship. This is confusing because all human languages and cultures understand that no father can be his own son and vice versa.
 
@@ -51,7 +51,7 @@ Many scriptures clearly show there is **only 1 God**, like Exodus 20:1-3; Deuter
 
 According to Dr. Dustin Smith, there are more than **20,000 singular pronouns** in the Hebrew Old Testament referring to God. The single God is never addressed as a collection of persons.
 
-If both "God the Father" and "[the Son of God](title.md)" are gods, we end up with 2 gods contradicting what both the LORD and Jesus said.
+If both "God the Father" and "[the Son of God](titles/son-of-god.md)" are gods, we end up with 2 gods contradicting what both the LORD and Jesus said.
 
 ### Solving The Contradiction
 
@@ -112,7 +112,7 @@ The [simplest solution](shema/jesus-relationships.md) is to believe what is writ
    - He is a [genuine human being](human.md).
    - He was God's sacrifice (the Lamb **of** God) (John 1:29).
    - As God's chosen sacrifice he was enough even as a human (Romans 5:15-18; 1 Corinthians 15:21-22) to [atone for humanity's sins](shema/concerns/price.md).
-   - He is [God's beloved son](title.md).
+   - He is [God's beloved son](titles/son-of-god.md).
    - He is God's anointed King ([Christ](https://kingdom.ofgod.info/christ)) (Luke 4:18-21; John 12:12-15).
    - He meditates for mankind (1 Timothy 2:5) as the [Son of Man](title/son-of-man.md) before God.
    - He [represents his Father](shema/agency.md)'s [character and authority](https://word.ofgod.info/name) as His [human servant](human/serve-god.md) who reveal his Father's [will](shema/agency.md), [grace](https://kingdom.ofgod.info/life/salvation) and [judgement](https://kingdom.ofgod.info/death/judgement) (John 8:15-16; 12:47-49) of our [sins](https://kingdom.ofgod.info/darkness).
@@ -120,7 +120,7 @@ The [simplest solution](shema/jesus-relationships.md) is to believe what is writ
 3. We are also called to:
    - To [repent](https://kingdom.ofgod.info/life/repentance) and enter the [God's Kingdom](https://kingdom.ofgod.info) as the ["sons of God"](title/sons-of-god.md).
    - To [live](https://kingdom.ofgod.info/life) in obedience and [righteousness](https://kingdom.ofgod.info/life/righteousness) with [our Father God](https://ofgod.info) according to the standards demonstrated by [the human Jesus](human.md) (following Jesus) so that we too, may be resurrected by God's power into [eternal life](https://kingdom.ofgod.info/life).
-   - To [trust](https://word.ofgod.info/terms/faith) God until [death](https://kingdom.ofgod.info/death) like [His Son](title.md), [Jesus](name.md) [Christ](https://kingdom.ofgod.info/christ).
+   - To [trust](https://word.ofgod.info/terms/faith) God until [death](https://kingdom.ofgod.info/death) like [His Son](titles/son-of-god.md), [Jesus](name.md) [Christ](https://kingdom.ofgod.info/christ).
    - To proclaim [the true message of salvation](https://kingdom.ofgod.info/life/salvation) according to God's spoken and written [Word](https://word.ofgod.info).
 
 The infinite, uncreated almighty God [speaks and acts through His servants](shema/agency.md) like Moses, the prophets and Jesus (Deuteronomy 18:15-19; Acts 3:22) by equipping them with His [Spirit](trinity/holy-spirit.md) to do wonders (Acts 2:22; 10:38) so that His servants may be the [light](https://kingdom.ofgod.info/light) in the [darkness](https://kingdom.ofgod.info/darkness) of this world.

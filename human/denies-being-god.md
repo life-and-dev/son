@@ -38,7 +38,7 @@ The Jews were not Trinitarians. The scribe did not [serve and worship Jesus](../
 
 > But concerning that day or that hour, no one knows, not even the angels in heaven, **nor the Son**, but **only the Father**. -- Mark 13:32 (ESV)
 
-[Jesus called himself "the Son"](../index.md), therefore he implied that he is not our Father God.
+[Jesus called himself "the Son"](../titles/son-of-god.md), therefore he implied that he is not our Father God.
 
 > Jesus answered, “I do not have a demon, but **I honor my Father**, and you dishonor me. Yet **I do not seek my own glory; there is One who seeks it, and He is the judge**. -- John 8:49-50 (ESV)
 

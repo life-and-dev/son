@@ -66,7 +66,7 @@ However, the Bible records:
 * Peter converted 3000 people [without telling them that Jesus is God](shema/concerns/salvation.md) (Acts 2:14-47).
 * Paul converted many people [without telling them that Jesus is God](shema/concerns/salvation.md) (Acts 13:13-44; 17:22-34).
 
-From a Unitarian viewpoint, the Trinitarians are [idolising](https://eternal.family.net.za/bible/concepts/idolatry) Jesus. Jesus never said that he *"is"* the Father, but rather that [he **represent** the Father](divine/similarities.md) as [His Son](index.md). That is why [Jesus act under the authority of God](human/serve-god.md) as our [Lord](https://eternal.family.net.za/god/son/essence/as-god/lord).
+From a Unitarian viewpoint, the Trinitarians are [idolising](https://eternal.family.net.za/bible/concepts/idolatry) Jesus. Jesus never said that he *"is"* the Father, but rather that [he **represent** the Father](divine/similarities.md) as [His Son](titles/son-of-god.md). That is why [Jesus act under the authority of God](human/serve-god.md) as our [Lord](https://eternal.family.net.za/god/son/essence/as-god/lord).
 
 ### God's glory
 
@@ -125,7 +125,7 @@ In addition, some prophets saw visions where God and Christ was positioned at di
 
 The book of Matthew starts with an ancestor registry (Matthew 1:1-17) to prove that Jesus was the expected Christ born from the prophesied family lineage. Matthew even uses the word Greek ["genesis"](https://biblehub.com/greek/1078.htm) (beginning) to describe when Jesus's life began. This is usually translated as "birth" in Matthew 1:18, but at that moment when Mary was conceived, Jesus was not born yet.
 
-Mark 1:1 introduces Jesus as ["the Son of God"](index.md) which implies [he is not God himself](human/denies-being-god.md).
+Mark 1:1 introduces Jesus as ["the Son of God"](titles/son-of-god.md) which implies [he is not God himself](human/denies-being-god.md).
 
 Luke 1:26-35 mentions a human son that Mary would give birth to. Gabriel is silent about the divinity of this son.
 
@@ -198,7 +198,7 @@ Instead:
 * Jesus said that [he has a God](https://eternal.family.net.za/god/son/essence/not-god#jesus-has-a-god) (John 20:17)
 * Jesus [prayed](https://kingdom.ofgod.info/life/prayer) to [his God](https://eternal.family.net.za/god/son/essence/not-god#jesus-has-a-god) (Matthew 5:45-6:9, 26:39, 42, 53; Luke 6:12; John 11:41, 17:1)
 
-The term ["only-begotten son"](index.md) comes from the Greek words [monos](https://biblehub.com/greek/3441.htm) (alone) and [genos](https://biblehub.com/greek/1085.htm) (offspring) which could technically mean "the only offspring of God". Jesus was not just another ["son of God"](title/sons-of-god.md) like Adam, Israel and many others. Jesus was "the only-begotten son of God" (John 1:14; 3:16 (KJV); 1 John 4:9 (KJV)) which implies he must have inherited something directly from God at his conception. This is significant because:
+The term ["only-begotten son"](titles/son-of-god.md) comes from the Greek words [monos](https://biblehub.com/greek/3441.htm) (alone) and [genos](https://biblehub.com/greek/1085.htm) (offspring) which could technically mean "the only offspring of God". Jesus was not just another ["son of God"](title/sons-of-god.md) like Adam, Israel and many others. Jesus was "the only-begotten son of God" (John 1:14; 3:16 (KJV); 1 John 4:9 (KJV)) which implies he must have inherited something directly from God at his conception. This is significant because:
 
 * It means Jesus did not inherit sin from Adam (1 Peter 2:22; Hebrews 4:15; 1 John 3:5), because his Father was God Himself.
 * It means Jesus accurately represented the Father (John 8:19,55) as His Son, unlike any prior prophet.
@@ -280,7 +280,7 @@ God has always been [holy](https://word.ofgod.info/terms/holy) (Psalm 99:3; Isai
 
 It would not be necessary for the Holy God to go through a ceremony of cleansing to fulfil righteousness to himself. Instead with this ceremony, Jesus was dedicated for God's special purpose which implies [Jesus is distinct from God](human/distinct.md) as God Himself publicly proclaimed:
 
-> "This is [My beloved Son](index.md) with whom I am well pleased." — Matthew 3:17; Luke 3:21
+> "This is [My beloved Son](titles/son-of-god.md) with whom I am well pleased." — Matthew 3:17; Luke 3:21
 
 ### Jesus' purpose
 

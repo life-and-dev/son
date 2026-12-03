@@ -10,7 +10,7 @@ The Bible depicts numerous interactions between Jesus and God, raising questions
 Jesus and God interacted with each other in various ways, for example:
 
 * [God anointed Jesus](#john-the-baptists-testimony) (Acts 10:38)
-* [God publicly declared His love for Jesus](../index.md) (Matthew 3:16-17; Mark 1:9-11; Luke 3:21)
+* [God publicly declared His love for Jesus](../titles/son-of-god.md) (Matthew 3:16-17; Mark 1:9-11; Luke 3:21)
 * [God publicly glorified Jesus](#god-publicly-glorified-jesus) (John 12:27-28)
 * [God commands Jesus](#jesus-have-less-authority-than-god) (Matthew 20:22-23; John 12:49-50)
 * [God resurrected Jesus](#god-resurrected-jesus) (Acts 2:32, 13:30, 17:30-31; Romans 10:9; 1 Corinthians 15:15)

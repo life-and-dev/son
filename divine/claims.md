@@ -35,8 +35,8 @@ Important questions to ask to proof the divinity of Jesus:
 * [Did Jesus claim to be the "I AM"?](claims/i-am.md)
 * [Did Jesus claim to be omnipresent?](claims/omnipresent.md)
 * [Did Jesus claim to have 2 natures?](../nature.md)?
-  * [The Son of God](../index.md)
-  * [The Son of Man](../title/son-of-man)
+  * [The Son of God](../titles/son-of-god.md)
+  * [The Son of Man](../titles/son-of-man.md)
 * [Did Jesus claims to be good?](claims/good.md)
 
 However, Jesus directly stated multiple times that [he is not God](../human/denies-being-god.md) (Matthew 19:17; Mark 10:18; Luke 18:19; John 5:19,44-45; 8:54; 17:1-3).

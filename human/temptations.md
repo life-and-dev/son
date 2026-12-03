@@ -4,7 +4,7 @@ keywords: Jesus, temptations, wilderness, Son of God, Matthew 4, Luke 4, devil, 
 ---
 # Jesus Was Tempted
 
-The Biblical account of Jesus's temptations in the wilderness, as recorded in Matthew 4:1-11 and Luke 4:1-12 reveal important theological insights about Jesus's identity, particularly regarding His relationship with God the Father. While the devil attacked Jesus's identity, this interaction confirmed that He was truly [the Son of God](../index.md).
+The Biblical account of Jesus's temptations in the wilderness, as recorded in Matthew 4:1-11 and Luke 4:1-12 reveal important theological insights about Jesus's identity, particularly regarding His relationship with God the Father. While the devil attacked Jesus's identity, this interaction confirmed that He was truly [the Son of God](../titles/son-of-god.md).
 
 ## The Biblical Account
 
@@ -59,7 +59,7 @@ If Jesus was God, He would have led, yet **Jesus was led** by another Spirit (Ma
 
 **God cannot be tempted** (James 1:13), this would have been a pointless exercise for the devil (Matthew 4:1; Luke 4:2; Hebrews 4:15) if Jesus was God.
 
-If Jesus was God, the devil would have requested Jesus to prove that, but instead the devil only asked Jesus to prove that He is [the Son of God](../index.md) (Luke 4:3, 9).
+If Jesus was God, the devil would have requested Jesus to prove that, but instead the devil only asked Jesus to prove that He is [the Son of God](../titles/son-of-god.md) (Luke 4:3, 9).
 
 In the same context Jesus defended Himself with Deuteronomy 8:3 which teaches that mankind should rather obey God than to satisfy hunger. Jesus applies that scripture to His own situation (Luke 4:4) which implies:
 
