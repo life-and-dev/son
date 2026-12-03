@@ -5,22 +5,22 @@ keywords: Son of God, God the Father, Jesus Christ, Trinity doctrine, biblical m
 
 # Son of God
 
-Jesus is known as ["the Son **of** God"](titles/son-of-god.md). The majority of Christians understand this to mean he is *"God the Son"*, due to [church creeds](trinity/development.md), but that phrase never occurs in any manuscript or literal Bible translation.
+[Jesus](name.md) is known as ["the Son **of** God"](titles/son-of-god.md). The majority of Christians understand this to mean he is *["God the Son"](titles/son-of-god.md#what-son-of-god-does-not-mean)*, due to [church creeds](trinity/development.md), but that phrase never occurs in any manuscript or literal [Bible](https://word.ofgod.info/downloads) [translation](https://word.ofgod.info/translations).
 
 "Son" implies someone other than "the Father". If "the Son of God" was also "God the Father", then the Bible authors should have used different terminology to describe their relationship. This is confusing because all human languages and cultures understand that no father can be his own son and vice versa.
 
 ## The Real Name of God
 
-"The LORD" is actually [God's name](https://ofgod.info/name), not His title.
+"The LORD" is actually a translation of [God's name](https://ofgod.info/name), not His title.
 
 > [!WARNING]
-> Because "the LORD" looks like Jesus' title, many people are misled to believe that *God's name is "Jesus"*.
+> Because "the LORD" sounds like "the Lord Jesus", many people are misled to believe that *God's name is "Jesus"*.
 
 The LORD God is never called [the name "Jesus"](name.md) in the Bible. Instead, Moses introduced God with the name **יְהוָֽה** in Hebrew:
 
 > Then *[men]* began to call on the name of **יְהוָֽה**. — Genesis 4:26 ([Interlinear](https://biblehub.com/interlinear/genesis/4-26.htm))
 
-The name, יְהוָ֖ה, is also known as the [Tetragrammaton](https://en.wikipedia.org/wiki/Tetragrammaton). Although the transliteration is debatable, [the most dominant academic translation](https://www.britannica.com/topic/Yahweh) to English is **YHWH**. Some Bible translations like Rotherham's Emphasized, JB, NJB, WEB and LSB, therefore render "**Y**a**hw***e**h**".
+The name, יְהוָ֖ה, is also known as the [Tetragrammaton](https://en.wikipedia.org/wiki/Tetragrammaton). Although the transliteration is debatable, [the most dominant academic translation](https://www.britannica.com/topic/Yahweh) to English is **[YHWH](https://ofgod.info/name#yhwh)**. Some Bible translations like Rotherham's Emphasized, JB, NJB, WEB and LSB, therefore render "`Y`A`H``W`E`H`".
 
 > [!TIP]
 > Most English Christians and Bibles still use the phrase "the LORD" because the exact pronunciation of YHWH is uncertain. Therefore this website will also use the familiar "the LORD" with capital letters, but do not confuse it with "the Lord Jesus".
@@ -29,7 +29,7 @@ The name, יְהוָ֖ה, is also known as the [Tetragrammaton](https://en.wikip
 
 The main reasons why [Christians](https://church.ofgod.info/terms/christian) *must* [believe](https://word.ofgod.info/terms/faith) that *[Jesus is God](divine.md)*:
 
-1. They believe that [only God is worthy to pay (atone) for humanity's sins](shema/concerns/price.md).
+1. They believe that [*only God Himself* is worthy to pay (atone) for humanity's sins](shema/concerns/price.md).
 2. They believe they risk losing salvation based on certain [textual variants](divine/texts.md#textual-corruptions).
 3. They believe denying [Jesus worship](shema/concerns/worship.md) could risk [rejection by Jesus](shema/concerns/known-by-jesus.md) himself.
 4. They believe that [God is blasphemed](shema/concerns/blasphemy.md) when He is identified as a normal human.
@@ -55,7 +55,7 @@ If both "God the Father" and "[the Son of God](titles/son-of-god.md)" are gods, 
 
 ### Solving The Contradiction
 
-Many unbiblical attempts by early Christians have failed to harmonize the apparent contradiction that both the Son and the Father are God. Some of the most common [philosophies](trinity/development.md) still in circulation today, but rejected by mainstream Christianity, are:
+Many unbiblical attempts by early Christians have failed to harmonize the apparent contradiction that *both the Son and the Father are God*. Some of the most common [philosophies](trinity/development.md) still in circulation today, but rejected by mainstream Christianity, are:
 
 - [Modalism](modalism.md) says God and Jesus are just different states of the same God. This fails when God and Jesus interact with each other as separate persons.
 - [Partialism](partialism.md) says the Father, the Son and the Holy Spirit are different parts of the same God. This fails on multiple accounts:
@@ -75,38 +75,38 @@ Many unbiblical attempts by early Christians have failed to harmonize the appare
 
 To settle this debate, [the church formalized creeds](trinity/development.md) that declared the Father, the Son and the Spirit are distinct persons, but the same God (essence). This is known as [the Trinity doctrine](trinity.md). Both the Catholics and the majority of Protestants adopted these creeds in their [churches](https://chuch.ofgod.info).
 
-However, these creeds also fail when Jesus was identified as a human anointed by God ([Christ](https://kingdom.ofgod.info/christ)) to die for the sins of humanity.
+However, these creeds also fail when Jesus was identified as a human **anointed by God** ([Christ](https://kingdom.ofgod.info/christ)) to **[die](human/limitations.md)** for the sins of humanity.
 
 > [!TIP]
 > "Christ" means ["anointed one of God"](https://kingdom.ofgod.info/christ). This too shows that Christ is not God. Anointing requires a higher authority and God would have no reason to anoint Himself.
 
 Therefore, a [Christology](dual-nature.md) was developed by the Council of Chalcedon in 451 AD which declares that Jesus is both fully God (the Son of God) and fully man (the Son of Man) simultaneously (dual-nature). It [dismisses logical reasoning](https://church.ofgod.info/terms/mystery) and [relies on faith](https://word.ofgod.info/terms/faith) to accept that philosophy (theology) is true.
 
-Various forms of the Trinity philosophies exist to explain how Jesus died as a human, yet was God Himself. The most common explanation in Christian churches is that the Son [incarnated](divine/preexistance.md) to become a human while remaining [divine](divine.md). In other words, he temporarily limited himself from his divine properties while being a human on Earth and once he died, his divine nature resurrected his human nature again.
+Various forms of the Trinity philosophies exist to explain how Jesus died as a human, yet was God Himself. The most common explanation in Christian churches is that the Son *[incarnated](divine/preexistance.md) to become a human while remaining [divine](divine.md)*. In other words, they believe *[he temporarily limited himself from his divine properties while being a human on Earth](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men) and once he died, his [divine nature](divine.md) resurrected his [human nature](human.md) again*.
 
 This view too has problems:
 
-- It means Jesus' crucifixion was an act. Only his *avatar* (body) died, while he remained conscious.
+- It means Jesus' [crucifixion](https://kingdom.ofgod.info/christ/crucifixion) was an act. Only his *avatar* (body) died, while he remained conscious.
 - None of us can resurrect ourselves, which still means Jesus was an *alien* human and not a genuine human.
 - Nowhere in nature does the same being have two different natures. It is a philosophical concept, not a natural one.
 - This philosophy is [very complex, difficult to understand or to explain and hard to prove](divine/texts.md).
 - Despite [the importance of the Gospel message](https://kingdom.ofgod.info/light), this philosophy is never described anywhere in the Bible.
 - [The Holy Spirit](trinity/holy-spirit.md) is never worshipped, enthroned, glorified and is always missing in visions of the Son and the Father.
 
-Evidence shows there were various attempts by the [church](https://church.ofgod.info) to [alter the Bible](divine/textual-corruptions.md) to eliminate these contradictions or to prove their view, for example the [Johannine Comma](trinity/proof/1-john-5-7.md).
+Evidence shows there were various attempts by the [church](https://church.ofgod.info) to [alter the Bible](divine/textual-corruptions.md) to eliminate biblical contradictions with their theology or to prove their view, for example, the [Johannine Comma](trinity/proof/1-john-5-7.md).
 
 ### Simplest Solution
 
-The [simplest solution](shema/jesus-relationships.md) is to believe what is written in the original Bible, instead of relying on later philosophies and church traditions.
+The [simplest solution](shema/jesus-relationships.md) is to believe what is written in the original [Bible](https://word.ofgod.info), instead of relying on later [philosophies](trinity/development.md) and [church](https://church.ofgod.info) traditions.
 
-1. There is only 1 God, the LORD (YHWH) (Deuteronomy 6:4) or God the Father (Isaiah 64:8; John 17:3; 1 Corinthians 8:6):
+1. There is **only 1 God**, the LORD (YHWH) (Deuteronomy 6:4) or God the Father (Isaiah 64:8; John 17:3; 1 Corinthians 8:6):
    - God is 1 person with 1 mind.
    - The eternal uncreated almighty God interacts with His creation through His Spirit.
    - The "Holy Spirit" is God's own Spirit (Genesis 6:3; 2 Samuel 23:2-3; Isaiah 42:1, 63:11-13; Joel 2:27-29; Matthew 10:19-20; John 15:26; Acts 5:3-4) and not a distinct person (Psalm 139:7-10; Ezekiel 36:27; 1 Corinthians 2:10-11; 1 Corinthians 3:16). The Holy Spirit impregnated Mary (Matthew 1:18,20; Luke 1:35), yet Jesus never calls the "Holy Spirit" his Father. Compare for example:
       - Isaiah 40:13 ("the Spirit of the LORD") quoted by Romans 11:34 ("the Mind of the LORD")
       - Matthew 12:28 ("the Spirit of God") and Luke 11:20 ("the Finger of God")
       - Romans 8:11 ("the Father raised Jesus...") with Galatians 1:1 ("the Spirit raised Jesus...")
-2. There is only 1 Lord Jesus Christ (1 Corinthians 8:6):
+2. There is **only 1 Lord** Jesus Christ (1 Corinthians 8:6):
    - [The Father is his God.](human/has-a-god.md) (John 20:17). [Jesus himself denies being God.](human/denies-being-god.md)
    - He was born as a human (Matthew 1:1,18-20; Galatians 4:4), died as a human and was raised as a human (1 Corinthians 15:3-4,12-14).
    - He is a [genuine human being](human.md).
