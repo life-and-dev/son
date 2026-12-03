@@ -4,17 +4,21 @@ features:
     - disclaimer
   source-edit: https://github.com/life-and-dev/son/blob/main/
 menu:
-  - title:
-    - Misunderstandings: ===
-    - word
+  - titles:
+    - Unbiblical Titles: ===
+    - God Incarnate: /divine/preexistance
+    - God The Son: /titles/son-of-god.md#what-son-of-god-does-not-mean
     - son-as-angel
+    - Misleading Titles: ===
+    - word
     - Biblical Titles: ===
-    - Son of God: /title
-    - son-of-man
-    - purpose
+    - Christ: https://kingdom.ofgod.info/christ
     - firstborn
     - begotten-son
+    - son-of-god
+    - son-of-man
     - The Light: https://kingdom.ofgod.info/light
+    - purpose
     - ===
     - sons-of-god
   - name:
