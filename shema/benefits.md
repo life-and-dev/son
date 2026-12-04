@@ -88,7 +88,7 @@ Regarding Jesus, Peter identifies Jesus as [a man](../human.md) attested by God,
 
 ## Restoring Humanity
 
-God creates humans in his image, entrusts them with rule over living creatures and the earth. The original commission concerns spreading God's *kingdom* (garden) over the earth (Genesis 1:26–28, 2:15).
+God creates humans in His image, entrusts them with rule over living creatures and the earth. The original commission concerns spreading God's *kingdom* (garden) over the earth (Genesis 1:26–28, 2:15).
 
 Adam’s sin reveals human failure. It does not, by itself, establish that the Creator’s design was defective. Jesus, who is also a human, reclaims the human right to rule and fulfills what Adam failed to accomplish.
 

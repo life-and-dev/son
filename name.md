@@ -1,4 +1,4 @@
-# The Name Of Jesus (Yeshua)
+# The Name of Jesus (Yeshua)
 
 The English form "Jesus" reflects a chain of translations. In [Hebrew and Aramaic, the languages spoken in first-century Judea, the name was **Yeshua** (יֵשׁוּעַ)](https://en.wikipedia.org/wiki/Yeshua).
 
@@ -69,7 +69,5 @@ The evolution of the title "Christ" is:
 2. Transliterated to the Greek title *"Christos"*
 3. Transliterated to the English title *["Christ"](https://kingdom.ofgod.info/christ)*
 
----
-
-> [!NOTE]
-> Despite the fact that ["Yeshua" is a more accurate translation](#the-correct-pronunciation) of the Son of God's name and even encouraged to use, this website had chosen to continue to use "Jesus" because it is more familiar to English audience.*
+> [!TIP]
+> Despite the fact that ["Yeshua" is a more accurate translation](#the-correct-pronunciation) of the Son of God's name and even encouraged to use, I had chosen to continue to use "Jesus" because it is more familiar to the majority of the English audience.*

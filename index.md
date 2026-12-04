@@ -57,24 +57,56 @@ If both "God the Father" and "[the Son of God](titles/son-of-god.md)" are gods, 
 
 Many unbiblical attempts by early Christians have failed to harmonize the apparent contradiction that *both the Son and the Father are God*. Some of the most common [philosophies](trinity/development.md) still in circulation today, but rejected by mainstream Christianity, are:
 
-- [Tritheism](tritheism.md) says the Father, the Son and the Spirit are 3 distinct gods. This fails because it contradicts the Bible's repeated claim that there is only 1 God.
-- [Modalism](modalism.md) says God and Jesus are just different states of the same God. This fails when God and Jesus interact with each other as separate persons.
-- [Partialism](partialism.md) says the Father, the Son and the Holy Spirit are different parts of the same God. This fails on multiple accounts:
-  - Scripture states that the LORD (YHWH) is the Father (Isaiah 64:8). The Father is not a part of the LORD.
-  - The Father and the Son glorify each other (John 17:1). Glorification is not done within parts of the same person, but as separate persons.
-  - Jesus identifies the Father as "the only true God" who sent him (John 17:3). The Father is not a part of the Son.
-  - Paul identifies the Father as "one God" and the Son as "one Lord" (1 Corinthians 8:6). They are separate beings.
-  - The LORD (YHWH) has His own Soul and Spirit [distinct](human/distinct.md) from His servant (Jesus) (Isaiah 42:1). The servant is not His soul (Matthew 26:38; John 12:27) or spirit (John 13:21).
-  - God the Father and the Son have their own wills (minds) (Matthew 26:39; Luke 22:42). Nobody believes that God has a split personality disorder.
-  - God the Father acts independently from Jesus (Galatians 1:1).
-  - The Father forsook the Son, which would split up God (Matthew 27:46).
-  - The Son died (1 Corinthians 15:3), while God alone possesses immortality (1 Timothy 6:16).
-  - The Son was identified as a human, which would make at least a part of God a human too (1 Timothy 2:5).
-- [Subordinationism](subordinationism.md) says the Father, the Son and the Spirit are all gods, but the Father is the Supreme God. This fails because it still identifies multiple gods and it requires Jesus to be a supernatural alien, instead of a human who died for humanity's sins.
+#### Tritheism
+
+![3 distinct gods](tritheism.webp)
+
+[Tritheism](tritheism.md) says the Father, the Son and the Spirit are 3 distinct gods.
+
+This fails because it contradicts the Bible's repeated claim that there is [only 1 God](shema.md).
+
+#### Modalism
+
+![1 God changing modes](modalism.webp)
+
+[Modalism](modalism.md) says God and Jesus are just different modes of the same God. For example, they would believe Jesus was literally the Tree of Life, the Angel of the LORD, the burning bush, the rock Moses hit, the lion, the lamb, etc.
+
+This fails when God and Jesus interact with each other as [distinct persons](human/distinct.md).
+
+#### Partialism
+
+![Father and Spirit are parts of Jesus](partialism.webp)
+
+[Partialism](partialism.md) says the Father, the Son and the Holy Spirit are different parts of the same God.
+
+This fails on multiple accounts:
+
+- Scripture states that the LORD (YHWH) is the Father (Isaiah 64:8). The Father is not a part of the LORD.
+- The Father and the Son glorify each other (John 17:1). Glorification is not done within parts of the same person, but as separate persons.
+- Jesus identifies the Father as "the only true God" who sent him (John 17:3). The Father is not a part of the Son.
+- Paul identifies the Father as "one God" and the Son as "one Lord" (1 Corinthians 8:6). They are separate beings.
+- The LORD (YHWH) has His own Soul and Spirit [distinct](human/distinct.md) from [His servant](human/serve-god.md) (Jesus) (Isaiah 42:1). The servant is not His soul (Matthew 26:38; John 12:27) or spirit (John 13:21).
+- God the Father and the Son have their own wills (minds) (Matthew 26:39; Luke 22:42). Nobody believes that God has a split personality disorder.
+- God the Father acts independently from Jesus (Galatians 1:1).
+- The Father forsook the Son, which would split up God (Matthew 27:46).
+- The Son died (1 Corinthians 15:3), while God alone possesses immortality (1 Timothy 6:16).
+- The Son was identified as a human, which would make at least a part of God a human too (1 Timothy 2:5).
+
+#### Subordinationism
+
+![Father as Supreme God with 2 lessor gods](subordinationism.webp)
+
+[Subordinationism](subordinationism.md) says the Father, the Son and the Spirit are all gods, but the Father is the Supreme God.
+
+This fails because it still identifies multiple gods and it requires Jesus to be a supernatural alien, instead of a human who died for humanity's sins.
 
 ### Mainstream Christian Solution
 
-To settle this debate, [the church formalized creeds](trinity/development.md) that declared the Father, the Son and the Spirit are distinct persons, but the same God (essence). This is known as [the Trinity doctrine](trinity.md). Both the Catholics and the majority of Protestants adopted these creeds in their [churches](https://chuch.ofgod.info).
+To settle this debate, [the church formalized creeds](trinity/development.md) that declared the Father, the Son and the Spirit are distinct persons, but the same God (essence).
+
+![1 God as 3 persons in the form of a man](trinity.webp)
+
+This is known as [the Trinity doctrine](trinity.md). Both the Catholics and the majority of Protestants adopted these creeds in their [churches](https://chuch.ofgod.info).
 
 However, these creeds also fail when Jesus was identified as a human **anointed by God** ([Christ](https://kingdom.ofgod.info/christ)) to **[die](human/limitations.md)** for the sins of humanity.
 
@@ -100,6 +132,8 @@ Evidence shows there were various attempts by the [church](https://church.ofgod.
 
 The [simplest solution](shema/jesus-relationships.md) is to believe what is written in the original [Bible](https://word.ofgod.info), instead of relying on later [philosophies](trinity/development.md) and [church](https://church.ofgod.info) traditions.
 
+![1 God with his anointed human king (Christ)](shema/unitarianism.webp)
+
 1. There is **only 1 God**, the LORD (YHWH) (Deuteronomy 6:4) or God the Father (Isaiah 64:8; John 17:3; 1 Corinthians 8:6):
    - God is 1 person with 1 mind.
    - The eternal uncreated almighty God interacts with His creation through His Spirit.
@@ -120,7 +154,7 @@ The [simplest solution](shema/jesus-relationships.md) is to believe what is writ
    - He earned his [glory](https://word.ofgod.info/terms/glory) and [authority](https://kingdom.ofgod.info/christ) by obedience and humility (Philippians 2:8-11), [not by being a dominant divine being](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men). This view is even more honorable to Jesus than the traditional [Christology](dual-nature.md) view.
 3. We are also called to:
    - To [repent](https://kingdom.ofgod.info/life/repentance) and enter the [God's Kingdom](https://kingdom.ofgod.info) as the ["sons of God"](title/sons-of-god.md).
-   - To [live](https://kingdom.ofgod.info/life) in obedience and [righteousness](https://kingdom.ofgod.info/life/righteousness) with [our Father God](https://ofgod.info) according to the standards demonstrated by [the human Jesus](human.md) (following Jesus) so that we too, may be resurrected by God's power into [eternal life](https://kingdom.ofgod.info/life).
+   - To [live](https://kingdom.ofgod.info/life) in obedience and [righteousness](https://kingdom.ofgod.info/life/righteousness) with [our Father God](https://ofgod.info) according to the life demonstrated by the [human Jesus](human.md) (following Jesus) so that we too, may be [resurrected](https://kingdom.ofgod.info/death/resurrection) by God's power into [eternal life](https://kingdom.ofgod.info/life).
    - To [trust](https://word.ofgod.info/terms/faith) God until [death](https://kingdom.ofgod.info/death) like [His Son](titles/son-of-god.md), [Jesus](name.md) [Christ](https://kingdom.ofgod.info/christ).
    - To proclaim [the true message of salvation](https://kingdom.ofgod.info/life/salvation) according to God's spoken and written [Word](https://word.ofgod.info).
 
@@ -128,9 +162,10 @@ The infinite, uncreated almighty God [speaks and acts through His servants](shem
 
 ## Belief
 
-The Greek word "pisteuo" means "**trust**", but instead it is translated into English as "***believe***" which is commonly interpreted in Christianity *[to accept a doctrine is true without proof](https://word.ofgod.info/terms/faith)*. This protects [church](https://church.ofgod.info) leadership from being questioned.
+The Greek word "pisteuo" means "**trust**", but instead it is translated into English as "***believe***" which is commonly interpreted in Christianity *[to accept a doctrine is true without proof](https://word.ofgod.info/terms/faith)*. This protects [church](https://church.ofgod.info) leadership from being questioned. Often apparent contradictions are explained away as *"[mysteries](https://church.ofgod.info/terms/mystery) of God beyond human comprehension"*.
 
-Often apparent contradictions are explained away as *"[mysteries](https://church.ofgod.info/terms/mystery) of God beyond human reasoning"*. For example notice the shift from "**trust in the LORD** (YHWH)" in the Old Testament changed to "**believe in Jesus**" in the New Testament. This is a subtle but important change in meaning that has been used to justify the [Trinity doctrine](trinity.md).
+> [!NOTE]
+> That there is a shift from "**trust in the LORD** (YHWH)" of the Old Testament to "**believe *in* Jesus**" of the New Testament. This is a subtle but important change in meaning that has been used to justify the [Trinity doctrine](trinity.md).
 
 - Moses and the prophets repeatedly request that people "trust in the LORD's (YHWH)" prophetic words (Deuteronomy 18:15-19), protection (Psalm 37:3-5), provision (Psalm 37:25-26), salvation (Isaiah 12:2) or that His commands are for our own benefit (Deuteronomy 10:12-13).
 - The apostles repeatedly request that people "believe in Jesus/Christ" (John 3:16; Acts 16:31, 19:4; Galatians 2:16). The surrounding context shows what this means: trust that Jesus' words (John 4:41-42) are true, that he is the Christ (John 20:31; 1 John 5:1) and that his sacrifice was sufficient (Romans 3:22-25).
