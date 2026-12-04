@@ -252,7 +252,7 @@ This theology is also not without problems:
 In 4th-century Greek philosophy, the word "ousia" (substance) was notoriously ambiguous:
 
 * **Primary substance** means a particular individual thing, such as this horse. The criticism is: *If ‘same substance’ means the same individual, the Father and the Son appear to be the same person.* This would resemble [Modalism](#modalism).
-* **Secondary substance** means a shared kind, such as being human. The criticism is: *If the Father and the Son share only a kind, they appear to be separate gods of the same divine species. This would resemble **Tritheism**, belief in three distinct gods of the same "divine species".*
+* **Secondary substance** means a shared kind, such as being human. The criticism is: *If the Father and the Son share only a kind, they appear to be separate gods of the same divine species. This would resemble **[Tritheism](../tritheism.md)**, belief in three distinct gods of the same "divine species".*
 
 ### The Problem with "Begotten, Not Made"
 

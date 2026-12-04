@@ -20,7 +20,7 @@ The LORD God is never called [the name "Jesus"](name.md) in the Bible. Instead, 
 
 > Then *[men]* began to call on the name of **יְהוָֽה**. — Genesis 4:26 ([Interlinear](https://biblehub.com/interlinear/genesis/4-26.htm))
 
-The name, יְהוָ֖ה, is also known as the [Tetragrammaton](https://en.wikipedia.org/wiki/Tetragrammaton). Although the transliteration is debatable, [the most dominant academic translation](https://www.britannica.com/topic/Yahweh) to English is **[YHWH](https://ofgod.info/name#yhwh)**. Some Bible translations like Rotherham's Emphasized, JB, NJB, WEB and LSB, therefore render "`Y`A`H``W`E`H`".
+The name, יְהוָ֖ה, is also known as the [Tetragrammaton](https://en.wikipedia.org/wiki/Tetragrammaton). Although the transliteration is debatable, [the most dominant academic translation](https://www.britannica.com/topic/Yahweh) to English is **[YHWH](https://ofgod.info/name#yhwh)**. Some Bible translations like Rotherham's Emphasized, JB, NJB, WEB and LSB, therefore render "**Y*a*HW*e*H**".
 
 > [!TIP]
 > Most English Christians and Bibles still use the phrase "the LORD" because the exact pronunciation of YHWH is uncertain. Therefore this website will also use the familiar "the LORD" with capital letters, but do not confuse it with "the Lord Jesus".
@@ -29,12 +29,12 @@ The name, יְהוָ֖ה, is also known as the [Tetragrammaton](https://en.wikip
 
 The main reasons why [Christians](https://church.ofgod.info/terms/christian) *must* [believe](https://word.ofgod.info/terms/faith) that *[Jesus is God](divine.md)*:
 
-1. They believe that [*only God Himself* is worthy to pay (atone) for humanity's sins](shema/concerns/price.md).
-2. They believe they risk losing salvation based on certain [textual variants](divine/texts.md#textual-corruptions).
-3. They believe denying [Jesus worship](shema/concerns/worship.md) could risk [rejection by Jesus](shema/concerns/known-by-jesus.md) himself.
-4. They believe that [God is blasphemed](shema/concerns/blasphemy.md) when He is identified as a normal human.
-5. This [Christology](dual-nature.md) has been required by the [mainstream tradition](shema/concerns/majority.md) of Christians for centuries.
-6. They risk rejection as "[antichrists](shema/concerns/antichrist.md)" by the [church](https://church.ofgod.info) if they deny Jesus' divinity.
+1. They ***[believe](#belief)*** that [*only God Himself* is worthy to pay (atone) for humanity's sins](shema/concerns/price.md).
+2. They ***[believe](#belief)*** they risk losing salvation based on certain [textual variants](divine/texts.md#textual-corruptions).
+3. They ***[believe](#belief)*** denying [Jesus worship](shema/concerns/worship.md) could risk [rejection by Jesus](shema/concerns/known-by-jesus.md) himself.
+4. They ***[believe](#belief)*** that [God is blasphemed](shema/concerns/blasphemy.md) when He is identified as a normal human.
+5. They ***[believe](#belief)*** they risk rejection as "[antichrists](shema/concerns/antichrist.md)" by the [church](https://church.ofgod.info) if they deny Jesus' divinity.
+6. This [Christology](dual-nature.md) has been required by the [mainstream tradition](shema/concerns/majority.md) of Christians for centuries.
 
 ### The Problem With The Son Being God
 
@@ -57,6 +57,7 @@ If both "God the Father" and "[the Son of God](titles/son-of-god.md)" are gods, 
 
 Many unbiblical attempts by early Christians have failed to harmonize the apparent contradiction that *both the Son and the Father are God*. Some of the most common [philosophies](trinity/development.md) still in circulation today, but rejected by mainstream Christianity, are:
 
+- [Tritheism](tritheism.md) says the Father, the Son and the Spirit are 3 distinct gods. This fails because it contradicts the Bible's repeated claim that there is only 1 God.
 - [Modalism](modalism.md) says God and Jesus are just different states of the same God. This fails when God and Jesus interact with each other as separate persons.
 - [Partialism](partialism.md) says the Father, the Son and the Holy Spirit are different parts of the same God. This fails on multiple accounts:
   - Scripture states that the LORD (YHWH) is the Father (Isaiah 64:8). The Father is not a part of the LORD.
@@ -124,3 +125,16 @@ The [simplest solution](shema/jesus-relationships.md) is to believe what is writ
    - To proclaim [the true message of salvation](https://kingdom.ofgod.info/life/salvation) according to God's spoken and written [Word](https://word.ofgod.info).
 
 The infinite, uncreated almighty God [speaks and acts through His servants](shema/agency.md) like Moses, the prophets and Jesus (Deuteronomy 18:15-19; Acts 3:22) by equipping them with His [Spirit](trinity/holy-spirit.md) to do wonders (Acts 2:22; 10:38) so that His servants may be the [light](https://kingdom.ofgod.info/light) in the [darkness](https://kingdom.ofgod.info/darkness) of this world.
+
+## Belief
+
+The Greek word "pisteuo" means "**trust**", but instead it is translated into English as "***believe***" which is commonly interpreted in Christianity *[to accept a doctrine is true without proof](https://word.ofgod.info/terms/faith)*. This protects [church](https://church.ofgod.info) leadership from being questioned.
+
+Often apparent contradictions are explained away as *"[mysteries](https://church.ofgod.info/terms/mystery) of God beyond human reasoning"*. For example notice the shift from "**trust in the LORD** (YHWH)" in the Old Testament changed to "**believe in Jesus**" in the New Testament. This is a subtle but important change in meaning that has been used to justify the [Trinity doctrine](trinity.md).
+
+- Moses and the prophets repeatedly request that people "trust in the LORD's (YHWH)" prophetic words (Deuteronomy 18:15-19), protection (Psalm 37:3-5), provision (Psalm 37:25-26), salvation (Isaiah 12:2) or that His commands are for our own benefit (Deuteronomy 10:12-13).
+- The apostles repeatedly request that people "believe in Jesus/Christ" (John 3:16; Acts 16:31, 19:4; Galatians 2:16). The surrounding context shows what this means: trust that Jesus' words (John 4:41-42) are true, that he is the Christ (John 20:31; 1 John 5:1) and that his sacrifice was sufficient (Romans 3:22-25).
+
+Scripture never said we must "believe Jesus *is God Almighty*", but instead:
+
+> ... that you may *believe* that Jesus is the [Christ](https://kingdom.ofgod.info/christ), the [Son of God](titles/son-of-god.md), and that by *believing* you may have [life](https://kingdom.ofgod.info/life) in [his name](name.md). — John 20:31 (ESV)
