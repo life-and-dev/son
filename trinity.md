@@ -29,7 +29,7 @@ However, different stages during the development of the Trinity Theology, *mono*
    * the Father alone is the unbegotten God
    * the pre-existent Son was created by and is subordinate to the Father
 
-There philosophies lead to the [Nicene Creed](trinity/development.md#nicene-creed) which defined *the Son is begotten, not made, is true God, and is of the same substance as the Father*.
+These philosophies lead to the [Nicene Creed](trinity/development.md#nicene-creed) which defined *the Son is begotten, not made, is true God, and is of the same substance as the Father*.
 
 Later the [Niceno-Constantinopolitan Creed](trinity/development.md#niceno-constantinopolitan-creed) expanded the doctrine to name the Spirit as *Lord and life-giver, proceeding from the Father and worshipped with the Father and the Son*.
 
@@ -50,6 +50,16 @@ The biblical accounts do not present belief in a co-equal Trinity.
 [Jesus affirmed that God is one](trinity/witnesses.md#did-jesus-believe-in-the-trinity) in Mark 12:28-34. [The Jews did not understand God as a Trinity](trinity/witnesses.md#did-the-jews-believe-in-the-trinity) when responding to Jesus in John 10:30-33. [Paul taught that the Son remains subject to God](trinity/witnesses.md#did-the-apostles-believe-in-the-trinity), even at the end, in 1 Corinthians 15:24-28.
 
 Together, these witnesses support the conclusion that Trinitarian belief is not expressed in these biblical accounts.
+
+## Mediator
+
+Paul wrote:
+
+> For there is **one God**, and **one mediator** also between God and men, the **man** Christ Jesus, — 1 Timothy 2:5 (LSB)
+
+The Paul explains this mediator is distinct from the one God:
+
+> Now a mediator is not for one person only, whereas **God is one**. — Galatians 3:20 (LSB)
 
 ## Was the Trinity Israel’s Original Belief?
 

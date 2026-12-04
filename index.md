@@ -130,7 +130,7 @@ Evidence shows there were various attempts by the [church](https://church.ofgod.
 
 ### Simplest Solution
 
-The [simplest solution](shema/jesus-relationships.md) is to believe what is written in the original [Bible](https://word.ofgod.info), instead of relying on later [philosophies](trinity/development.md) and [church](https://church.ofgod.info) traditions.
+The [simplest solution](shema/jesus-relationships.md) is to believe what is written in the original [Bible](https://word.ofgod.info), instead of relying on later [philosophies](trinity/development.md) (Psalm 19:7) and [church](https://church.ofgod.info) traditions.
 
 ![1 God with his anointed human king (Christ)](shema/unitarianism.webp)
 

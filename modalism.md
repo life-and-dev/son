@@ -25,6 +25,14 @@ Oneness believers commonly identify the Father with the one God and regard the H
 * There are many examples of **interaction** between Jesus and the Father. For example the Father send Jesus and Jesus prays the Father.
 * The Father and Jesus are considered **two** witnesses.
 
+Paul wrote:
+
+> For there is **one God**, and **one mediator** also **between God and men**, the man Christ Jesus, — 1 Timothy 2:5 (LSB)
+
+The Paul explains this mediator is distinct from the one God:
+
+> Now **a mediator is not for one person only**, whereas **God is one**. — Galatians 3:20 (LSB)
+
 These facts make no sense if they are the same personal subject.
 
 ## Historical Rejection
