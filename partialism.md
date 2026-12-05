@@ -33,7 +33,7 @@ Isaiah also calls the LORD Israel's Father and Creator:
 
 > “But now, O LORD, you are our **Father**; we are the clay, and you are our potter; we are all the work of your hand.” — Isaiah 64:8 (ESV)
 
-Isaiah 64:8 is not a technical Old Testament definition of a later doctrine. In context, the Father is Israel's Creator, the potter who made his people. On this reading, God the Father is the LORD, not merely a component of a greater LORD. The passage gives no picture of a larger God assembled from separate divine persons. The LORD speaks and is addressed as the one God.
+Isaiah 64:8 is not a technical Old Testament definition of a later doctrine. In context, the Father is Israel's Creator. Yet it gives no picture of a larger God assembled from separate divine persons. The LORD speaks and is addressed as the one God.
 
 [The LORD](https://ofgod.info/name#lord) is the **one God**, and **Scripture does not introduce a composite divine object** above him. A literal part-model therefore needs positive biblical evidence for its proposed parts.
 
@@ -43,19 +43,13 @@ Jesus addresses the Father personally in prayer:
 
 > “**Father**, the hour has come; glorify your Son that the Son may glorify you,” — John 17:1 (ESV, excerpt)
 
-Jesus asks the Father to glorify the Son so that the Son may glorify the Father. The prayer presents a relationship between the one asking and the one addressed, not an exchange described as occurring between anatomical parts.
-
 He then identifies the one addressed and distinguishes himself as the sent Christ:
 
 > “And this is eternal life, that they know **you**, the only true **God**, and Jesus Christ whom you have sent.” — John 17:3 (ESV)
 
-Jesus identifies the Father as the **“only true God”** and distinguishes Jesus Christ as the one sent by him. This supports recognising the Father as God, rather than as a part of the Son.
-
 Paul gives the same distinction:
 
 > “yet for us there is **one God, the Father**, from whom are all things and for whom we exist, and one Lord, Jesus Christ, through whom are all things and through whom we exist.” — 1 Corinthians 8:6 (ESV)
-
-Paul identifies the Father as the one God, from whom all things are, and Jesus Christ as the one Lord, through whom all things are. These distinct identifications and roles do not describe two parts of a composite God.
 
 Paul also writes:
 
@@ -111,9 +105,7 @@ John records:
 
 > “Jesus was troubled in his **spirit**,” — John 13:21 (ESV, excerpt)
 
-These descriptions distinguish the servant's inner life from the LORD's delight and Spirit in Isaiah 42:1. They do not assign Jesus exclusively to a bodily part or identify him as the Father's soul or spirit.
-
-He prays, “not as I will, but as you will” (Matthew 26:39). Luke 22:42 also presents Jesus expressing his own will while submitting to the Father's will. His prayer presents a relationship of obedience, not a description of competing personalities within one individual. These passages do not require a theory about several immaterial substances within Jesus. They do show his own human inner life.
+He prays, “not as I will, but as you will” (Matthew 26:39). These passages do not require a theory about several immaterial substances within Jesus. They do show his own human inner life.
 
 This creates a limited objection to the simple body-only version of partialism. **A claim that Jesus is merely God's bodily component fails** if it denies Jesus his human soul, spirit, and will.
 
@@ -123,27 +115,11 @@ Paul distinguishes God from the human mediator:
 
 > “For there is **one God**, and there is one **mediator** between God and men, the **man Christ Jesus**, who gave himself as a ransom for all, which is the testimony given at the proper time.” — 1 Timothy 2:5-6 (ESV)
 
-In 1 Timothy 2:5, Paul identifies the mediator between God and humanity as the **“man Christ Jesus”**. Jesus is presented as a human mediator distinct from God, not as God's bodily component or merely divine anatomy. Peter describes the same direction of action:
+The mediator is **the man Christ Jesus**, not merely divine anatomy. Peter describes the same direction of action:
 
 > “Jesus of Nazareth, a **man** attested to you by **God** with mighty works and wonders and signs that **God did through him** ...” — Acts 2:22 (ESV, excerpt)
 
 God acts through Jesus. The text does not describe Jesus as a bodily part of a composite God. This supports the Father's identity as God and Jesus' identity as God's human Messiah and mediator.
-
-## Ten Objections to Partialism
-
-The preceding sections address seven objections concerning the Father's identity, glorification, the one God and one Lord, soul and spirit, will, and mediation. The following passages add three objections concerning the Father's action, Jesus' forsakenness, and death and immortality.
-
-### The Father's Action
-
-Galatians 1:1 says that God the Father raised Jesus Christ from the dead. The Father acts upon Jesus, whom he raised; Paul does not describe one part of God acting upon another.
-
-### Jesus' Forsakenness
-
-In Matthew 27:46, Jesus cries out to God, asking why he has been forsaken. This expresses Jesus' experience of forsakenness in relation to God. The passage does not say that God was physically divided, but it does not portray Jesus and God as inseparable parts of a single body either.
-
-### Death and Immortality
-
-Paul states that Christ died for sins in 1 Corinthians 15:3. In 1 Timothy 6:16, he describes the sovereign God as alone possessing immortality. The contrast between Christ's death and God's immortality challenges identifying Christ as a constituent part of God, though neither passage describes the mechanics of a composite deity.
 
 ## Conclusion
 
