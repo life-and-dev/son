@@ -65,6 +65,10 @@ Walter Martin — Christian apologist and Christian Research Institute founder:
 
 > “**No man can fully explain the Trinity**, though in every age scholars have propounded theories and advanced hypotheses to explore this **mysterious Biblical teaching**. But despite the worthy efforts of these scholars, the Trinity is still largely **incomprehensible** to the mind of man.” — [“The Trinity (Triunity) of God.”](https://bible.org/article/trinity-triunity-god)
 
+> For God is not a God of confusion but of peace. — 1 Corinthians 14:33 (ESV)
+
+If [our salvation truly dependant on Christology](../shema/concerns/salvation.md) then Christ and the apostles would have explained this fundamental philosophy [especially to non-believers](https://kingdom.ofgod.info/life/salvation), than keeping people confused.
+
 ### Simplicity of the True Gospel
 
 Jesus affirms [the Shema’s confession](../shema.md) of **one God**:

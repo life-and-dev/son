@@ -12,7 +12,13 @@ Evidence Murray Harris use to proof the divinity of Jesus is: [John 1:1](../titl
 
 > **No author of a Synoptic Gospel explicitly ascribe the title θεὸς to Jesus. Jesus never used the term θεὸς for himself. No sermon in the book of Acts attributes the title θεὸς to Jesus** ... And possibly the biggest problem for NT Christology regarding this topic is that **textual variants exist in every potential passage where Jesus is explicitly referred to as θεὸς**. -- Brian J. Wright, "Jesus as θεὸς: A Textual Examination" in Revisiting the Corruption of the New Testament, ed. Daniel B. Wallace (Grand Rapids: Kregel, 2011), 229-31.
 
-As the above authors admitted themselves, none of the proven texts are strong arguments for the deity of Jesus. What are textually certain about Jesus are texts about his: [birth, humanity](../human.md), miracles, [teachings](../title/purpose.md), 12 disciples, [death by crucifixion](https://kingdom.ofgod.info/christ/crucifixion), [resurrections](https://kingdom.ofgod.info/life), ascension and his return. If there are so many clear and certain texts about Jesus, why is the *"fundamental truth about the deity of Christ"* so obscure?
+As the above authors admitted themselves, none of the *proven* texts are strong arguments for *the deity of Jesus*.
+
+> For God is not a God of confusion but of peace. — 1 Corinthians 14:33 (ESV)
+
+If [our salvation truly dependant on Christology](../shema/concerns/salvation.md) then Christ and the apostles would have explained this fundamental philosophy [especially to non-believers](https://kingdom.ofgod.info/life/salvation), than keeping people confused.
+
+What are textually certain about Jesus are texts about his: [birth, humanity](../human.md), miracles, [teachings](../title/purpose.md), 12 disciples, [death by crucifixion](https://kingdom.ofgod.info/christ/crucifixion), [resurrections](https://kingdom.ofgod.info/life), ascension and his return. If there are so many clear and certain texts about Jesus, why is the *"fundamental truth about the deity of Christ"* so obscure?
 
 ## Deity Interpretations
 

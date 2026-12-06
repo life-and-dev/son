@@ -59,17 +59,14 @@ Many unbiblical attempts by early Christians have failed to harmonize the appare
 
 - **[Tritheism](tritheism.md)** says the Father, the Son and the Spirit are 3 distinct gods. This fails because it contradicts the Bible's repeated claim that there is [only 1 God](shema.md).
 - **[Modalism](modalism.md)** says God and Jesus are just different modes of the same God. For example, they would believe Jesus was literally the Tree of Life, the Angel of the LORD, the burning bush, the rock Moses hit, the lion, the lamb, etc. This fails when God and Jesus interact with each other as [distinct persons](human/distinct.md).
-- **[Partialism](partialism.md)** says the Father, the Son and the Holy Spirit are different parts of the same God. This fails on multiple accounts:
-  - Scripture states that the LORD (YHWH) is the Father (Isaiah 64:8). The Father is not a part of the LORD.
-  - The Father and the Son glorify each other (John 17:1). Glorification is not done within parts of the same person, but as separate persons.
-  - Jesus identifies the Father as "the only true God" who sent him (John 17:3). The Father is not a part of the Son.
-  - Paul identifies the Father as "one God" and the Son as "one Lord" (1 Corinthians 8:6). They are separate beings.
-  - The LORD (YHWH) has His own Soul and Spirit [distinct](human/distinct.md) from [His servant](human/serve-god.md) (Jesus) (Isaiah 42:1). The servant is not His soul (Matthew 26:38; John   12:27) or spirit (John 13:21).
-  - God the Father and the Son have their own wills (minds) (Matthew 26:39; Luke 22:42). Nobody believes that God has a split personality disorder.
-  - God the Father acts independently from Jesus (Galatians 1:1).
-  - The Father forsook the Son, which would split up God (Matthew 27:46).
+- **[Partialism](partialism.md)** says the Father, the Son and the Holy Spirit are different parts of the same God. This [fails on multiple accounts](partialism.md):
+  - How the Bible describes God in both Old and New Testaments.
+  - How Jesus have a human relationship with his Father instead of an exchange between anatomical parts.
+  - The human analogy fails when Jesus' spirit and soul is identified distinct from God's spirit and soul.
+  - They act independantly and can forsake each other.
   - The Son died (1 Corinthians 15:3), while God alone possesses immortality (1 Timothy 6:16).
-  - The Son was identified as a human, which would make at least a part of God a human too (1 Timothy 2:5).
+  - [Biblical definitions of death](https://kingdom.ofgod.info/death) is fully unconciousness, yet God resurrected the Son.
+  - The Son was identified as a human (1 Timothy 2:5). If partialism was true then God would be partially human contradicting scriptures like Numbers 23:19; John 4:24.
 - **[Subordinationism](subordinationism.md)** says the Father, the Son and the Spirit are all gods, but the Father is the Supreme God. This fails because it still identifies multiple gods and it requires Jesus to be a supernatural alien, instead of a human who died for humanity's sins.
 
 ### Mainstream Christian Solution
@@ -100,7 +97,9 @@ Evidence shows there were various attempts by the [church](https://church.ofgod.
 
 ### Simplest Solution
 
-The [simplest solution](shema/jesus-relationships.md) is to believe what is written in the original [Bible](https://word.ofgod.info), instead of relying on later [philosophies](trinity/development.md) (Psalm 19:7) and [church](https://church.ofgod.info) traditions.
+> For God is not a God of confusion but of peace. — 1 Corinthians 14:33 (ESV)
+
+The [simplest solution](shema/jesus-relationships.md) is to [trust](https://word.ofgod.info/terms/faith) what is written in [the original](https://word.ofgod.info/translations/sources) [Bible](https://word.ofgod.info), instead of relying on later [philosophies](trinity/development.md) (Psalm 19:7) and [church](https://church.ofgod.info) traditions.
 
 1. There is **only 1 God**, the LORD (YHWH) (Deuteronomy 6:4) or God the Father (Isaiah 64:8; John 17:3; 1 Corinthians 8:6):
    - God is 1 person with 1 mind.
