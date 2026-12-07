@@ -42,7 +42,7 @@ In the context of 1 John 4:2-3, [a test for deception](../../shema/concerns/anti
 
 Today, we have a similar situation. Like the Docetians, the [Trinitarians](../../trinity.md) believe Jesus Christ was [divine](../../divine.md), although their Christology also acknowledges his *simultaneous [human nature](../../dual-nature.md)*. This makes them guilty of claiming that Jesus Christ was *not a genuine human*, because no other genuine human has a divine and human nature simultaneously.
 
-Out of context it seems odd that a spirit, water and blood could have anything in common or agree on anything. Yet, John wrote:
+Out of context, it seems odd that a spirit, water and blood could have anything in common or agree on anything. Yet, John wrote:
 
 > Who is it that overcomes the world except the one who **believes that Jesus is the Son of God**?
 >
@@ -60,7 +60,7 @@ Out of context it seems odd that a spirit, water and blood could have anything i
 
 The agreement is about "believing that Jesus is the Son of God" (1 John 5:5).
 
-Commonly many interpret that John was q
+Many commonly interpret that John was
 
 Although ubiquitous, 1 John 5:6 most likely refers to Jesus being born as a real human in water and blood. This would have been important for John to mention because he addressed [deceptions of Docetism](../../shema/concerns/antichrist.md) (the belief that Jesus is only divine) and he made it clear from the first verse (1 John 1:1-3) that he personally testify that Jesus was a genuine human. This is also in line with 1 John 4:2.
 
@@ -72,7 +72,7 @@ Therefore, verses 7-8 mention three witnesses in agreement about that topic:
 2. the water: when Jesus walked on the water, his disciples recognized that he was the Son of God (Matthew 14:22-33)
 3. the blood: at Jesus' crucifixion, many wonders appeared, and even the centurions recognized that Jesus is the Son of God (Matthew 27:51-54)
 
-John was present at all three of these events in the same sequence. Although he does not directly state it in his book, we could assume that his audience would have been familier with these testimonies.
+John was present at all three of these events in the same sequence. Although he does not directly state it in his book, we could assume that his audience would have been familiar with these testimonies.
 
 > [!TIP]
 > Another testimony is also the Spirit of the Father that convinced Peter that Jesus is "the Son of God" (Matthew 16:15-17)
@@ -83,4 +83,4 @@ John even concludes his book with the warning:
 
 > Little children, **guard yourselves from idols**. — 1 John 5:21 (LSB)
 
-Which implies, do not replace the true God (singular) they were already worshipping with any other person or persons.
+This implies that they should not replace the true God (singular), whom they were already worshipping, with any other person or persons.
