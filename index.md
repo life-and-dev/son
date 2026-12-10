@@ -87,7 +87,7 @@ Various forms of the Trinity philosophies exist to explain how Jesus died as a h
 This view too has problems:
 
 - It means Jesus' [crucifixion](https://kingdom.ofgod.info/christ/crucifixion) was an act. Only his *avatar* (body) died, while he remained conscious.
-- None of us can resurrect ourselves, which still means Jesus was an *alien* human and not a genuine human.
+- None of us can [resurrect ourselves](divine/resurrection-of-jesus.md), which still means Jesus was an *alien* human and not a genuine human.
 - Nowhere in nature does the same being have two different natures. It is a philosophical concept, not a natural one.
 - This philosophy is [very complex, difficult to understand or to explain and hard to prove](divine/texts.md).
 - Despite [the importance of the Gospel message](https://kingdom.ofgod.info/light), this philosophy is never described anywhere in the Bible.

@@ -269,7 +269,7 @@ In order for a divine Christ to die, all sorts complex theologies had to be defi
 
 - *[Death](https://kingdom.ofgod.info/death) is not really death*, based on Greek mythology which each person has an [immortal soul](https://kingdom.ofgod.info/death/immortal).
 - *Jesus had [2 natures](https://church.ofgod.info/evolution/451-chalcedon)*, only 1 nature died so that he was not fully dead.
-- *Jesus is almighty, therefore he could resurrect himself from the dead*. This is a [mystery](https://word.ofgod.info/terms/mystery) we should just blindly [believe](https://word.ofgod.info/terms/faith).
+- *Jesus is almighty, therefore he could [resurrect himself](../divine/resurrection-of-jesus.md) from the dead*. This is a [mystery](https://word.ofgod.info/terms/mystery) we should just blindly [believe](https://word.ofgod.info/terms/faith).
 
 Christ did not faked his death, nor did only a part of him died. A **real human Christ with real human blood** was necessary to pay the wages of **humanity**.
 
@@ -310,7 +310,7 @@ Paul applies the resurrection act of God to believers’ future: “And God rais
 
 In the biblical metaphor of "firstfruits," the first sample of a harvest represents the nature and quality of the entire crop. If the firstfruits are human, the harvest is human. If Jesus were a demi-god, his rising would not prove that humans will rise. By rising as a man, he became the pioneer of a new, resurrected humanity.
 
-Jesus’s resurrection is not an isolated display of power. That fact that God showed that He can and is willing to resurrect humans from the dead gives **hope to humanity**.
+[Jesus’s resurrection](../divine/resurrection-of-jesus.md) is not an isolated display of power. That fact that God showed that He can and is willing to resurrect humans from the dead gives **hope to humanity**.
 
 > But our citizenship is in [heaven](https://word.ofgod.info/terms/heaven), and from it we await a Savior, the Lord Jesus Christ, who will **transform our lowly body to be like his glorious body**, by the power that enables him even to subject all things to himself. — Philippians 3:20-21 (ESV)
 
