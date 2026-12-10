@@ -42,13 +42,19 @@ Longer version:
 
 > No one has ascended to heaven but He who came down from heaven, that is, the Son of Man *who is in heaven*. — John 3:13 (NKJV)
 
-This is a textual variation. The longer reading of John 3:13 includes “who is in heaven,” but several early Greek manuscripts, including P66 and P75, omit this clause, as documented in the [NET Bible’s textual note](https://www.biblegateway.com/passage/?search=John%203%3A13&version=NET). The clause also appears in the [Latin text of Novatian’s On the Trinity, chapter 13](https://www.thelatinlibrary.com/novatian.html), a work [dated to the third century](https://ccel.org/ccel/schaff/anf05/anf05.vi.ii.html) on which Jerome based his Vulgate which was used to translate the KJV and NKJV translations.
+This is a textual variation. The longer reading of John 3:13 includes “who is in heaven,” but several early Greek manuscripts, including P66, P75, א, B, L, T, Wˢ, 083, 086, 33, 1241, and co, omit this clause, as documented in the [NET Bible’s textual note](https://www.biblegateway.com/passage/?search=John%203%3A13&version=NET). The clause also appears in the [Latin text of Novatian’s On the Trinity, chapter 13](https://www.thelatinlibrary.com/novatian.html), a work [dated to the third century](https://ccel.org/ccel/schaff/anf05/anf05.vi.ii.html) on which Jerome based his Vulgate which was used to translate the KJV and NKJV translations.
 
 While it is true that the disciples witnessed Jesus been taken up in heaven (Acts 1:9), it significantly changes the meaning of the first occurrence of "heaven" in the same sentence.
 
 If the longer reading is correct, then it means the first occurrence of "heaven" should have the same meaning because John did not qualify that they have different meanings. Therefore, if the last instace of "heaven" means a physical location, then the first instance should also mean a physical location. Since there is no record that Jesus had been in heaven at that point in his life, the logical explanation is that he *must have preexisted in a literal "heavenly realm"*.
 
-However, if the shorter reading is correct, then "coming down from heaven" is most likely an [idiom which means "send by God"](https://word.ofgod.info/terms/heaven#idiomatic-usage) and do not support the preexistance claim. Jesus said multiple times directly that he was [send by God](../human/serve-god.md), but nowhere in Scripture does Jesus say directly that he preexisted or that he literally came down from heaven.
+However, if the shorter reading is correct, then "coming down from heaven" is most likely an [idiom which means "send by God"](https://word.ofgod.info/idioms/from-heaven) and do not support the preexistance claim which John commonly used. For example just a few verses later in the same chapter John answered:
+
+> "A person cannot receive even one thing **unless it is given him from heaven**." — John 3:27 (ESV)
+
+Nobody was under the impression that we first need find a way to go literally to the heavenly realms before we could receive anything from God.
+
+Jesus said multiple times directly that he was [send by God](../human/serve-god.md), but nowhere in Scripture does Jesus say directly that he preexisted or that he literally came down from heaven.
 
 The context is Nicodemus, a Pharisee, asking questions to Jesus about the Kingdom of God. From the conversation we can see that Nicodemus did not understand the concept of being "born again in the Spirit". Jesus replied that if Nicodemus does not even accept their plain (earthly) testimonies, it would be useless to explain of how spiritual (heavenly) things work. Then **the narrator**, not Jesus, adds a comment "No one has ascended into heaven except he who descended from heaven" which qualifies Jesus as someone who would have been able to answer Nicodemus. Jesus did not avoid the answer because he was uncertain.
 

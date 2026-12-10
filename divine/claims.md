@@ -17,7 +17,8 @@ Jesus never directly claimed to be God himself. The divinity of Jesus needs to b
 * [Jesus claims to be the Good Shepherd](claims/shepherd.md)
 * [Jesus claims the throne](claims/throne.md)
 * [Jesus claims to his yoke is easy](claims/yoke.md)
-* [Jesus claims to come from God](https://eternal.family.net.za/god/son/essence/as-god/claims/come-from-god)
+* [Jesus claims to come from God](https://word.ofgod.info/idioms/of-god)
+* [Jesus claims to come from Heaven](preexistance.md#john-638-62-come-down-from-heaven)
 
 Some would object to say that Jesus could not make direct claims, *because he knew the people would not be able to handle this new revelation that a god could become a man*. However in the Greco-Roman world it was common belief that gods like Apollo could take the form of a human being. Likewise the idea that a human could become a god was also common. When Paul healed someone, the Greeks thought that Paul and Barnabas were pagan gods who descended to them (​Acts 14:11–13).
 
