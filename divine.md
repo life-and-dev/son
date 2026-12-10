@@ -257,7 +257,7 @@ The apostolic preaching follows this pattern.
 * God exalted Jesus as Leader and Saviour (Acts 5:31).
 * God highly exalted Jesus so that every confession of Jesus as Lord is “to the glory of God the Father” (Philippians 2:9–11).
 * Jesus says that all authority in heaven and earth “has been given to me” (Matthew 28:18).
-* After the resurrection of Jesus, he still speaks of “my God and your God” (John 20:17).
+* After the [resurrection of Jesus](divine/resurrection-of-jesus.md), he still speaks of “my God and your God” (John 20:17).
 
 Receiving authority is not identical with possessing every possible capability. These texts establish Jesus' authority and God-given status, but do not independently prove omniscience or omnipresence. Romans 8:34 presents the risen Christ as interceding for believers. Luke 24:30 occurs after resurrection but before ascension. Jesus' blessing of bread may reasonably be understood as prayer.
 
@@ -320,6 +320,28 @@ Psalm 2:7–11 presents the Messiah as receiving an inheritance from God. Romans
 > The Spirit himself bears witness with our spirit that we are children of God, and if children, then heirs — heirs of God and **fellow heirs with Christ**, provided we suffer with him in order that we may also be glorified with him. — Romans 8:17 (ESV)
 
 ### Resurrection and Human Likeness
+
+Jesus did not resurrected himself. God the Father resurrected Jesus after his [death](https://kingdom.ofgod.info/death):
+
+* “God raised him up” (Acts 2:24; see also Acts 2:32)
+* “God raised from the dead” the one whom they put to death (Acts 3:15)
+* Jesus Christ, “whom God raised from the dead” (Acts 4:10)
+* “The God of our fathers raised Jesus” (Acts 5:30)
+* “God raised him on the third day” (Acts 10:40)
+* “God raised him from the dead” (Acts 13:30; see also Acts 13:34, 37)
+* God gave assurance by raising His appointed judge from the dead (Acts 17:31)
+* God “raised from the dead Jesus our Lord” (Romans 4:24)
+* Jesus was “raised from the dead by the glory of the Father” (Romans 6:4)
+* God is the one “who raised Jesus from the dead” (Romans 8:11)
+* “God raised him from the dead” (Romans 10:9)
+* “God raised the Lord” (1 Corinthians 6:14)
+* The apostles testified that God “raised Christ” (1 Corinthians 15:15)
+* God “raised the Lord Jesus” and will also raise believers (2 Corinthians 4:14)
+* “God the Father” is the one “who raised him from the dead” (Galatians 1:1)
+* God worked His power in Christ “when he raised him from the dead” (Ephesians 1:19–20)
+* God is the one “who raised him from the dead” (Colossians 2:12)
+* God raised His Son from the dead (1 Thessalonians 1:10)
+* God “raised him from the dead and gave him glory” (1 Peter 1:21)
 
 Resurrection does not require Jesus to stop being human. Romans 6:9 says that the risen Christ will never die again. 1 Corinthians 15:20–23 calls him the firstfruits of resurrection, establishing an order: Christ is raised first, and those who belong to him follow at his coming.
 

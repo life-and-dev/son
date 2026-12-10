@@ -1,8 +1,3 @@
----
-description: "Path: god / son / essence / as-god / lord"
-keywords: "god, son, essence, as-god, lord"
----
-
 # Psalm 47
 
 > Shout to God with the voice of triumph! For the LORD Most High is awesome; **He is a great King** over all the earth. 
@@ -74,7 +69,7 @@ and
 
 Some would reason that because God gave everything to Jesus, that it proof that Jesus is our "new" God.
 
-[Out of context](/bible/interpretations/rebuttals.md#context), it seems like Jesus says that God handed over all his authority to him so that he could become the "new" God.
+Out of context, it seems like Jesus says that God handed over all his authority to him so that he could become the "new" God.
 
 The fact that Jesus authority was given by a greater God and did not come from himself, proofs that [Jesus is not the Almighty God](/god/son/essence/not-god.md).
 
