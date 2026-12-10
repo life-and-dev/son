@@ -29,7 +29,7 @@ What are textually certain about Jesus are texts about his: [birth, humanity](..
 > | Category          | Meaning                                                                                                                |
 > | ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
 > | Claim Attribution | Readers differ over whose claim or perspective a statement represents, and whether the author endorses it.             |
-> | Concept Confusion | Readers interpret abstract concepts like plans, promises, representations as literal states or events.                 |
+> | Concept Confusion | Readers interpret abstract concepts like plans, promises, representations, agency as literal states or events.         |
 > | Grammar & Scope   | Readers differ over grammatical relationships, clause attachments, or the scope of qualifiers, negation, or modifiers. |
 > | Referent ID       | Readers identify different people, things, or events through a pronoun, title, or description.                         |
 > | Symbolism         | Readers interpret symbolic images or messages as literal descriptions.                                                 |
@@ -37,17 +37,25 @@ What are textually certain about Jesus are texts about his: [birth, humanity](..
 > | Translation       | Misleading translation that does not follow the manuscript.                                      |
 > | Word Meaning      | Readers assign different senses to the same word or title.                                                             |
 
-| Scripture        | Divine Jesus Interpretation                                    | Rebuttal                                                                                                           |
-| ---------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Isaiah 9:6       | "for to us a child is born ... he shall be called "Mighty God" | [Word Meaning](https://prophecies.ofgod.info/trinitarian/isaiah-9-6): "Mighty God" could also mean "mighty leader" |
-| John 5:18        | "making himself coequal with God"                              | [Claim Attribution: Charge reflects opponents’ conclusion, not claim of Jesus.](../trinity/proof/john-5-18.md)     |
-| John 20:28       | Thomas answered him, “My Lord and my God!”                     | [Word Meaning: Here "God" means Christ.](texts/john-20-28.md)                                                      |
-| Romans 9:5       | "the Christ who is God"                                        | [Grammar & Scope: Grammar and punctuation make it unclear "who" is God](texts/romans-9-5.md)                       |
-| Galatians 1:1    | "nor through man, but through Jesus Christ"                    | [Topic: about authority, not humanity.](texts/galatians-1-1.md)                                                    |
-| Titus 2:13       | "our great God and Savior Jesus Christ"                        | [Grammar & Scope: Jesus = "the glory of our great God..."](texts/titus-2-13.md)                                    |
-| Hebrews 1:3      | "the exact imprint of His nature"                              | [Translation: "person" was changed to "nature"](https://word.ofgod.info/books/hebrews#hebrews-13)                  |
-| 1 John 5:20      | "... His Son Jesus Christ. He is our true God."                | [Referent ID: Unclear who "the true God" is](texts/1-john-5-20.md)                                                 |
-| Revelation 22:13 | "I am the Alpha and the Omega, the first and last"             | [Word Meaning: "Alpha and Omega", "first and last" not unique to God alone.](first-and-last.md)                    |
+| Scripture        | Divine Jesus Interpretation                                        | Rebuttal                                                                                                                                               |
+| ---------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Psalm 24         | Links Jesus triumphal entry with with Psalm 24 which is about God  | [Topic: Jesus triumphal entry only partially match Psalm 24. Not prophetic fulfillment.](https://prophecies.ofgod.info/trinitarian/psalm-47)           |
+| Psalm 47         | "God has gone up with a shout"                                     | [Symbolism: No proof that "God has gone up" means literal ascention of Jesus](https://prophecies.ofgod.info/trinitarian/psalm-47)                      |
+| Isaiah 7:14      | "the virgin shall ... call his name "Immanuel"                     | [Topic: "Immanuel" means "God with us". Does mean Jesus is God or God's support us with Jesus?](https://prophecies.ofgod.info/trinitarian/isaiah-7-14) |
+| Isaiah 9:6       | "for to us a child is born ... he shall be called "Mighty God"     | [Word Meaning: "Mighty God" could also mean "mighty leader"](https://prophecies.ofgod.info/trinitarian/isaiah-9-6)                                     |
+| Isaiah 54:13     | "your children shall be taught by the LORD", then Jesus teaches    | [Concept Confusion: The LORD teaches through prophets including Jesus.](https://prophecies.ofgod.info/trinitarian/isaiah-54-13)                        |
+| John 5:18        | "making himself coequal with God"                                  | [Claim Attribution: Charge reflects opponents’ conclusion, not claim of Jesus.](../trinity/proof/john-5-18.md)                                         |
+| John 20:28       | Thomas answered him, “My Lord and my God!”                         | [Word Meaning: Here "God" means Christ.](texts/john-20-28.md)                                                                                          |
+| Romans 9:5       | "the Christ who is God"                                            | [Grammar & Scope: Grammar and punctuation make it unclear "who" is God](texts/romans-9-5.md)                                                           |
+| Galatians 1:1    | "nor through man, but through Jesus Christ"                        | [Topic: about authority, not humanity.](texts/galatians-1-1.md)                                                                                        |
+| Titus 2:13       | "our great God and Savior Jesus Christ"                            | [Grammar & Scope: Jesus = "the glory of our great God..."](texts/titus-2-13.md)                                                                        |
+| Hebrews 1:3      | "the exact imprint of His nature"                                  | [Translation: "person" was changed to "nature"](https://word.ofgod.info/books/hebrews#hebrews-13)                                                      |
+| Hebrews 1:6      | Psalm 97:7 refers to God, but Hebrews author applies it to Jesus   | [Referent ID: Unclear if quoted scripture was intended to point God or Jesus](https://prophecies.ofgod.info/trinitarian/psalm-97-7)                    |
+| Hebrews 1:8      | "Your throne, O God, is forever" refering to anointed one (Jesus?) | [Topic: Psalm 45 likely refers to King David, because the description does NOT match Jesus](https://prophecies.ofgod.info/trinitarian/45-6)            |
+| Hebrews 1:8      | Psalm 102:25 refers to God, but Hebrews author applies it to Jesus | [Referent ID: Unclear if quoted scripture was intended to point God or Jesus](https://prophecies.ofgod.info/trinitarian/psalm-102-25)                  |
+| 1 John 5:20      | "... His Son Jesus Christ. He is our true God."                    | [Referent ID: Unclear who "the true God" is](texts/1-john-5-20.md)                                                                                     |
+| Revelation 5:13  | "to the Lamb be blessing and honour and glory"                     | [Topic: Worshiping the Lamb *as God* vs honouring the Lamb with highest respect](https://prophecies.ofgod.info/trinitarian/revelation-5-13)            |
+| Revelation 22:13 | "I am the Alpha and the Omega, the first and last"                 | [Word Meaning: "Alpha and Omega", "first and last" not unique to God alone.](first-and-last.md)                                                        |
 
 ### Preexistance Interpretations
 
