@@ -1,9 +1,3 @@
----
-description: "God does not have flesh and blood — Path: god / son / essence /
-  not-god / blood"
-keywords: God does not have flesh and blood, god, son, essence, not-god, blood
----
-
 # God Does Not Have Flesh and Blood
 
 Scripture ordinarily distinguishes God, who is spirit and immortal, from mortal “flesh and blood.” This supports a human-Messiah reading of Jesus, but the argument must answer the classical claim that the eternal Son truly assumed human nature without turning the divine nature into flesh.

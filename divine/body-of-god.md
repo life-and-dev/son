@@ -5,11 +5,15 @@
 > So they said, "Some say John the Baptist, some Elijah, and others Jeremiah or one of the prophets."  
 > He said to them, "But who do you say that I am?"  
 > Simon Peter answered and said, "You are [the Christ](https://kingdom.ofgod.info/christ), the Son of the living God."  
-> Jesus answered and said to him, "Blessed are you, Simon Bar-Jonah, for **flesh and blood has not revealed this to you, but my Father who is in heaven**. And I also say to you that you are Peter, and on this rock I will build My church, and the gates of Hades shall not prevail against it. And I will give you the keys of the kingdom of heaven, and whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.
+> Jesus answered and said to him, "Blessed are you, Simon Bar-Jonah, for **flesh and blood has not revealed this to you, but my Father Who is in heaven**. And I also say to you that you are Peter, and on this rock I will build My church, and the gates of Hades shall not prevail against it. And I will give you the keys of the kingdom of heaven, and whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.
 >
 > — Matthew 16:13-19 (NKJV)
 
-This shows that God the Father does not have "flesh and blood".  Therefore, many view Jesus as God's "flesh and blood".
+Jesus contrasts human revelation with revelation from God the Father. Some view Jesus as God's "flesh and blood", but Matthew witnessed that Jesus refered to the his "Father Who is in heaven" as another person.
+
+Jesus himself also says, “God is **spirit**” (John 4:24). By contrast, the risen Jesus told his disciples: “a spirit does not have **flesh and bones** as you see that I have” (Luke 24:39).
+
+However, Christology refers to Christ's human nature as God's body or flesh. But is that what the bible teaches?
 
 ## John 1:1-18 (The Word Becoming Flesh)
 
@@ -261,4 +265,4 @@ Now, in the context of 1 John 4:2-3, to ensure that the preacher was not another
 
 The [Word becoming flesh](#john-11-18-the-word-becoming-flesh) describes God’s promise fulfilled in Jesus, not God becoming a human avatar. In [Colossians 2:9](#colossians-29-god-in-a-human-body), the [word “in”](#addressing-the-word-in), [“deity”](#adressing-the-word-god), and the [surrounding context](#context-is-not-about-incarnation) do not say that the Father inhabits a human body. The [textual evidence for 1 Timothy 3:16](#1-timothy-316-god-manifested-in-flesh) does not establish that God became flesh, and the letter calls Jesus “the man Christ Jesus.” John’s confession that [Jesus truly came in flesh](#1-john-42-christ-has-come-in-flesh) affirms his real humanity, not that he was God’s body. Scripture therefore [distinguishes](../human/distinct.md) [the one LORD](../shema.md) from his [human Christ](../human.md): God is present and active in his Son, but Jesus is not God’s physical human body.
 
-Blood belongs to mortal embodied life: “the life of the flesh is in the blood” (Leviticus 17:11). Scripture says that God is spirit (John 4:24), is immortal (1 Timothy 1:17), and is not a man (Numbers 23:19). Jesus, by contrast, says after his resurrection that a spirit does not have flesh and bones as he has (Luke 24:39). The ordinary scriptural answer is therefore no: God Almighty does not have blood, while the genuinely [human Jesus](../human.md) did.
+Blood belongs to mortal embodied life: “the life of the flesh is in the blood” (Leviticus 17:11). Scripture says that God is spirit (John 4:24), is immortal (1 Timothy 1:17), and is not a man (Numbers 23:19). Jesus, by contrast, says after his resurrection that a spirit does not have flesh and bones as he has (Luke 24:39). The [ordinary scriptural answer](#god-the-father-and-human-jesus) is therefore no: God Almighty does not have blood, while the genuinely [human Jesus](../human.md) did.
