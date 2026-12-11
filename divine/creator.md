@@ -227,6 +227,8 @@ Some argue that the Father acted as architect and enabled Jesus to do the work. 
 >
 > — Colossians 1:13-20 (NKJV)
 
+### Translation and Structure
+
 The Textus Receptive from which the KJV and NKJV were translated contain multiple corruptions:
 
 * Colossians 1:14 [does not contain the phrase "redemption through his blood".](body-of-god.md#colossians-114-through-his-blood) No other manuscript contains this addition.
@@ -236,11 +238,26 @@ The Textus Receptive from which the KJV and NKJV were translated contain multipl
 
 The choice of where to end sentences and begin new paragraphs lies with the English translator. Ancient Greek runs all the text continuously. There are not many word or paragraph seperators. When they do occur, it is significant. As seen in the screenshot of the Colossians 1 manuscript below, the outdents highlighted with red arrows indicate the beginning of the 2 strophes of Colossians 1:15-20. Visit [Codex Sinaiticus](https://codexsinaiticus.org/en/manuscript.aspx?__VIEWSTATEGENERATOR=01FB804F&book=43&chapter=1&lid=en&side=r&verse=16&zoomSlider=0) to see the ancient manuscripts in more detail.
 
+### Parallels with Ephesians
+
+[Ephesians and Colossians share wording and themes](https://bible.org/book/export/html/20113). The clearest parallels here are Christ’s resurrection, his place above every authority and his role as head of the church.
+
+| Colossians 1:15-19 (ESV)                                                                                                                               | Ephesians 1:20-23 (ESV)                                                                                                          |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| **1:16:** For by him all things were created, in heaven and on earth, visible and invisible, whether **thrones or dominions or rulers or authorities** | **1:21:** far above **all rule and authority and power and dominion**                                                            |
+| **1:16-17:** **all things** were created through him and for him. And he is before all things, and in him all things hold together.                    | **1:22:** And he put **all things** under his feet                                                                               |
+| **1:18:** He is the beginning, the firstborn **from the dead**, that in everything he might be preeminent.                                             | **1:20:** that he worked in Christ when he raised him **from the dead** and seated him at his right hand in the heavenly places, |
+| **1:18:** And he is the **head** of the **body**, the **church**.                                                                                      | **1:22-23:** and gave him as **head** over all things to the **church**, which is his **body**,                                  |
+
+Ephesians tells when God gave Jesus this authority: when God the Father raised him, he seated him at his right hand and gave him to the church as its head (Ephesians 1:20-23). God also made believers alive with Christ and created them “in Christ Jesus for good works” (Ephesians 2:4-10). This comparison supports the new-creation reading of Colossians by showing what God did for Jesus and his people after the resurrection. Ephesians dates Christ’s exaltation; it does not give a separate date for the creation in Colossians 1:16.
+
+### Evaluating the Manuscript of Colossians
+
 ![Manuscript of Colossians 1](creator.manuscript.webp)
 
-A very literal translation of Colossians 1:15-20 by [Sean Finnegan](https://youtu.be/bAv10XKLA2I?si=aa5CUsdCgmsJST7I) divided into 2 strophes reads:
+A literal translation by [Sean Finnegan](https://youtu.be/bAv10XKLA2I?si=aa5CUsdCgmsJST7I) divides Colossians 1:15-20 into two strophes, or groups of lines:
 
-| Verse | Strophe 1: Colossian 1:15-18a                         | Verse | Strope 2: Colossians 1:18b-20                   |
+| Verse | Strophe 1: Colossians 1:15-18a                        | Verse | Strophe 2: Colossians 1:18b-20                  |
 | ----- | ----------------------------------------------------- | ----- | ----------------------------------------------- |
 | 15a   | WHO IS [THE] IMAGE OF THE INVISIBLE GOD,              | 18b   | WHO IS [THE] BEGINNING,                         |
 | 15b   | FIRSTBORN OF ALL CREATION                             | 18c   | FIRSTBORN FROM THE DEAD,                        |
@@ -254,13 +271,13 @@ A very literal translation of Colossians 1:15-20 by [Sean Finnegan](https://yout
 | 17b   | AND ALL THINGS HOLD TOGETHER IN HIM                   | 20c   | WHETHER THE THINGS UPON THE EARTH               |
 | 18a   | AND HE IS THE HEAD OF THE BODY OF THE CHURCH          | 20d   | OR THE THINGS IN THE HEAVENS                    |
 
-Sean explains that although the strophes are not a perfect symmetry of each other, they do align a lot. The gaps were possibly caused by elaborations.
-
-We should not let our theology drive the structure, as in the case of most English bible translations. We should rather let the structure of the text drive the theology.
+The two groups do not match line for line. Even so, both speak of Christ as **firstborn**, and both speak of **all things** in heaven and on earth. The first ends with Christ as head of the church. The second explains his first place in terms of his resurrection and speaks of God reconciling all things through him. These shared phrases give reason to read the two groups together.
 
 If Strophe 1 was about the creation of the universe, it makes little sense to end the strophe with the church. The church only came into existance after Christ.
 
-Verse 17a-18a serves as a summary of what "all things" means and serve as a conclusion to Strophe 1.
+Verse 17a-18a serves as a summary of [what "all things" means](#scope-of-all-things) and serve as a conclusion to Strophe 1.
+
+Paul introduces this passage by saying that God the Father rescued believers from darkness and brought them into His son's kingdom, where they receive forgiveness (Colossians 1:13-14). He calls Jesus the head of the church and the firstborn from the dead, so that Jesus might have first place in everything (Colossians 1:18). Paul then tells his readers that God reconciled them through Christ's death (Colossians 1:20-22).
 
 ### Problems with Creation Readings of Colossians 1:16
 
@@ -272,22 +289,26 @@ Verse 17a-18a serves as a summary of what "all things" means and serve as a conc
 6. Paul mentions at verse 18 that Christ is the "head of the body of the Church". If this was about Creation it meant *the Church was the entire universe*.
 7. **Second Creator** contradicts clear exclusive statements (Isaiah 44:24). The same "all things" phrase are used in both passages.
 
-James D.G. Dunn argues:
+#### New Creation Language
 
-> If then Christ is what God's power/wisdom came to be recognized as, of Christ is can be said what was first of wisdom - that 'in him (the divine wisdom now embodied in Christ) were created all things.' In other words the language may be used here to indicate the continuity between God's creative power and Christ without the implication being intended that Christ himself was active in creation. -- Christology in the Making, 2nd ed. (Grand Rapids, MI: Eerdmans, 1996), 191.
+Jesus cannot be the Creator because himself said:
 
-1. Shared Jewish vocabularly **does not mean dependence** between the passages. Paul never used the word "wisdom". Wisdom is also often personified as a female, not a male Christ.
-2. Still implies preexistance. If you replace "wisdom" with "Christ" it means you need to proof that Paul meant Christ pre-existed as Wisdom pre-existed.
-3. Analogy works one-way. If one say "Wisdom has found her home in Christ" is not mean one could give Christ the credit for what Wisdom did before it became incarnated in Christ. It would be like punishing Nazi decendants for something their anchestors did.
+> "Have you not read that He Who created them from the beginning made them male and female?" — Matthew 19:4 (ESV)
 
-### New Creation Language
+He did not say "I" or referred to himself, but instead he referred to "He Who created".
 
-What it means:
+How [Sean Finnegan](https://youtu.be/bAv10XKLA2I?si=aa5CUsdCgmsJST7I) explaining Colossians terminology:
 
-1. "Image of God" implies rulership of a new humanity. Christ is the new Adam in the "new Creation".
+1. "Image of God" implies rulership of a new humanity. Christ is the *new Adam* in the *new Creation*.
 2. "Firstborn of all creation" is already taken with respect to the original creation, but from the new creation perspective dovetails nicely with "firstborn from the dead" (resurrected) in verse 18c.
 3. "Head of the body, the church" in verse 18a implies new creation since the church didn't exist before Christ came.
 4. New creation better fits the contextual frame of Colossians 1:13-14 and Colossians 1:21-22.
+
+The **new creation** is what God brings about through the risen Christ: God brings forgiven and reconciled people into his Son's kingdom and forms them into one body, the church. The church is the people of that new order, and the risen Christ is their head.
+
+The passages as a whole do not follow the Genesis creation account. Genesis tells how God brought the world into being. Colossians tells how God reconciles people through Christ’s death and gathers them under the risen Christ. That context gives “creation” in Colossians its meaning:
+
+***The formation of a new people under Christ.***
 
 #### Scope of “All Things”
 
@@ -310,12 +331,6 @@ Colossians 1:15-20 parallels Ephesians 1:20-23. Both speaks of "all things", "fr
 What was created? Church structures, positions like apostles, prophets, etc.
 
 Colossians 1:16 is talking about a new creation. "In Christ" God has brough about a whole new reality with new authority structures. These authorities are both visible and invisible both in heaven and upon the earth. These power structures manage the new realm where Christ is Lord.
-
-### Jesus' Reference to the Creator
-
-This interpretation also notes that Jesus refers to the Creator as someone else:
-
-> He *(Jesus)* answered, "Have you not read that He Who created them from the beginning made them male and female?" — Matthew 19:4 (ESV)
 
 ## Hebrews 1
 
@@ -345,7 +360,7 @@ However, the angel “raised his right hand to heaven and swore by Him” who li
 
 ## Conclusion
 
-The passages considered here identify God as Creator and can be read as distinguishing him from Jesus. The discussion of [Genesis 1](#genesis-1), [Acts 3](#acts-3), [Colossians 1](#colossians-1), [Hebrews 1](#hebrews-1), and [1 Corinthians 8:6](#co-operative-creators) presents this interpretation in detail.
+The Old Testament identifies [God the Father as the one Creator](#god-as-creator). The New Testament distinguishes Jesus from the God who [raised him from the dead](#acts-314-15-author-of-life) and describes the [new creation](#new-creation-language) God brings about through him: a reconciled people under the risen Christ.
 
 Jesus refers to God as Creator rather than claiming that role for himself:
 
