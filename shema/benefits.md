@@ -387,6 +387,12 @@ If Jesus and God the Father were the same God, this would count one witness twic
 
 Jesus names himself as one witness and the Father who sent him as the other. The passage presents both Jesus’s own testimony and the Father’s testimony about him.
 
+## Jesus Shamed the Spiritual Authorities
+
+> And you, who were dead in your trespasses and the uncircumcision of your flesh, **God made alive together with him**, having forgiven us all our trespasses, by canceling the record of debt that stood against us with its legal demands. This he set aside, nailing it to [the cross](https://kingdom.ofgod.info/christ/crucifixion). He disarmed the rulers and authorities and **put them to open shame**, by triumphing over them in him. — Colossians 2:13-15 (ESV)
+
+The Almighty God cannot shame rules and authorities with His almighty power. It is expected that He would triump over them. However, a human Christ does the unexpected, that is shame to them and glory to him.
+
 ## God Remains Trustworthy and Unchanged
 
 Jesus experiences anguish and truly dies, while the Father raises him (Mark 14:33–36; 1 Peter 3:18; Acts 2:24, 32).
