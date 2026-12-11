@@ -240,15 +240,31 @@ In Paul's letter to Corinthians he wrote:
 
 Paul confirms this understanding by calling [the Father](https://ofgod.info) "God" and [Christ Jesus](https://eternal.family.net.za/god/son) "man":
 
+> There is
+>
+> * one body and one spirit ⁠— just as you were called to the one hope that belongs to your call ⁠—
+> * **one Lord**,
+> * one faith,
+> * one baptism,
+> * **one [God and Father](trinity/proof/ephesians-4-6.md)** of all, who is over all and through all and in all.
+>
+> — Ephesians 4:4-6 (ESV)
+
+Paul lists the "one Lord" is listed separately from "one God and Father". [Trinitarians](trinity.md) would argue that the "one spirit" refers to the [Holy Spirit](trinity/holy-spirit.md), the third person of the [Godhead](trinity/godhead.md). However, Paul himself immediately explain which spirit he is referring to "just as you were called to the one hope that belongs to your call". In other words, he does not define "one spirit" as a distinct person, but instead the collective spirit of the "one body and one spirit".
+
+Paul wrote to Timothy:
+
+> To the King of the ages, immortal, invisible, **the only God**, be honor and glory forever and ever. — 1 Timothy 1:17 (ESV)
+
+Which aligns with:
+
 > For there is **[one](https://biblehub.com/greek/1520.htm) God**, and there is **[one](https://biblehub.com/greek/1520.htm) mediator** between God and men, the man Christ Jesus... — 1 Timothy 2:5 (NKJV)
 
-Why would "one God" in the same sentence mean a union of multiple persons, while "one mediator" means a single individual?
+"One mediator" means a single individual mediator. The "one God" in the same sentence would not mean a union of multiple persons, while in the same sentence Paul also mention the "one mediator" which cannot be a union of multiple persons.
 
 The Greek word translated as "one" in these verses is the word εἷς (heis) which also means the number one according to [Bible Hub's Lexical Summary](https://biblehub.com/greek/1520.htm). There is no indication that it means a compound unity.
 
-This is also what Paul wrote in the previous chapter:
-
-> To the King of the ages, immortal, invisible, **the only God**, be honor and glory forever and ever. — 1 Timothy 1:17 (ESV)
+Jesus was not immortal. [He died.](human/limitations.md) Jesus was also not invisible. He was seen (1 John 1:1-3). The only option that remains is that [Jesus is not "the only God"](human/has-a-god.md).
 
 Paul explains it in his letter to Corinthians as:
 
@@ -272,6 +288,26 @@ Even, in the future, the book of Revelation reveals:
 > And I heard the altar saying, "Yes, Lord God the Almighty, true and just are your judgments!"
 >
 > — Revelation 16:5-7 (ESV)
+
+### God According to Paul
+
+Paul opened almost every letter (Romans 1:7; 1 Corinthians 1:3; 2 Corinthians 1:2; Galatians 1:3; Ephesians 1:2; Philipians 1:2; 2 Thessalonians 1:2; Philemon 1:3) with the words:
+
+> "Grace to you and peace from **[God the Father](https://ofgod.info)** and **the Lord [Jesus](name.md) [Christ](https://kingdom.ofgod.info/christ)**."
+
+In addition Paul taught that ["the Father" is "the God of our Lord Jesus Christ"](human/has-a-god.md).
+
+Paul introduces Jesus as the anointed one (Christ), a human descended from David's lineage, that was "declared to be the Son of God".
+
+> Paul, a servant of [Christ](https://kingdom.ofgod.info/christ) Jesus, called to be an apostle, set apart for the gospel of God, which He promised beforehand [through His prophets](../shema/agency.md) in the holy Scriptures, concerning [His son](../index.md), who was [descended from David according to the flesh](../human.md) and was **declared** to be [the Son of God](../titles/son-of-god.md) in power according to the Spirit of holiness by [his resurrection from the dead](../divine/resurrection-of-jesus.md), Jesus **Christ** our Lord, — Romans 1:1-4 (ESV)
+
+This shows Jesus did not independantly had divine authority by nature. In addition Paul also introduces Jesus as "the Son" who was "resurrected from the dead" by "the Spirit of holiness". This sets Jesus distinct from the Father and the Spirit as a human that was anointed by God. Paul wrote these words after Jesus exaltation and does not mention *[a second divine nature](../dual-nature.md)*.
+
+Paul teaches:
+
+> For they themselves report concerning us the kind of reception we had among you, and how you [turned to God](https://kingdom.ofgod.info/life/repentance) from [idols](https://word.ofgod.info/terms/idolatry) to [serve](https://word.ofgod.info/terms/worship) the living and **true God**, and to **wait for [His Son](index.md)** [from heaven](https://word.ofgod.info/idioms/from-heaven), [whom He raised from the dead](divine/resurrection-of-jesus.md), Jesus who delivers us from the wrath to come. — 1 Thessalonians 1:9-10 (ESV)
+
+Again Paul [differenciate](human/distinct.md) between the "true God" and His Son" whom we had to "wait for". In addition Paul also reminds that ["His Son" died](human/limitations.md) which shows he was not God. Also [God "raised him from the dead"](divine/resurrection-of-jesus.md) which again differenciate between the "true God" and "His Son".
 
 ## What This Means for You
 

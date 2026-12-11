@@ -97,6 +97,14 @@ Hebrews 4:15 confirms that Jesus was tempted as humans are, yet without sin. It 
 
 These features together serve as evidence of Jesus' real human dependence and faithful obedience to the Father, rather than merely a religious example. This agrees with his prayer in Mark 14:36. Fasting is part of the portrayal of Jesus' faithful human obedience.
 
+## Apostolic Witnesses
+
+[The Apostles themselves testified that Jesus depends and received his authority from God.](../trinity/witnesses.md). For example Paul wrote:
+
+> But I want you to understand that the head of every man is Christ, the head of a wife is her husband, and **the head of Christ is God**. — 1 Corinthians 11:3 (ESV)
+
 ## Conclusion
 
 The passages considered here portray Jesus as [subject to God](#jesus-submits-to-god), [called God's servant](#jesus-is-called-gods-servant), and teaching exclusive [service to God](#jesus-teaches-service-to-god). His [fasting and temptation](#jesus-fasted) are also central to the discussion.
+
+[The head of Christ is God](#apostolic-witnesses).

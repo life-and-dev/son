@@ -51,7 +51,37 @@ If the Jews did believe in the Trinity, they would have considered that Jesus co
 
 ## Did the Apostles Believe in the Trinity?
 
-The Trinity theology requires that all Trinity members are co-equal.
+The Trinity theology requires that all Trinity members are co-equal. The bible teaches [the Son](../titles/son-of-god.md) was not *coequal* with [the Father](https://ofgod.info) by different accounts:
+
+### Peter
+
+Peter says:
+
+> This Jesus God raised up, and of that we all are witnesses. Being therefore **exalted** at the right hand of God, and having **received from the Father** the promise of the Holy Spirit, he has poured out this that you yourselves are seeing and hearing. — Acts 2:32-33 (ESV)
+
+Then Peter connects this exaltation with Psalm 110:1, which he applies to Jesus (Acts 2:34–35).
+
+> [Yahweh](https://ofgod.info/name#yhwh) says to my Lord: “Sit at My right hand until I put Your enemies as a footstool for Your feet.”
+>
+> **Yahweh will stretch forth Your strong scepter** from Zion, saying, “**Have dominion** in the midst of Your enemies.”
+>
+> — Psalm 110:1-2 (LSB)
+
+Peter's lord is not Yahweh (the LORD God). Yahweh gives authority (scepter / dominion) to Peter's Lord.
+
+Peter then concludes:
+
+> Let all the house of Israel therefore know for certain that God has **made him** both Lord and **[Christ](https://kingdom.ofgod.info/christ)**, this [Jesus](../name.md) whom you [crucified](https://kingdom.ofgod.info/christ/crucifixion).” — Acts 2:36 (ESV)
+
+This presents Jesus’ authority as granted by God, Who raised and exalted him which shows that in Jesus nature by himself without God, he had less authority and is not equal to [God the Father](https://ofgod.info).
+
+"Lord and Christ" are 2 distinct titles of Jesus. It is not [his names](../name.md). "Lord" should not be confused with "the LORD" which is a [replacement of the Almighty God YHWH's name](https://ofgod.info/name). ["Christ" means "anointed one"](https://kingdom.ofgod.info/christ). This too shows that in order to be "anointed" he had to receive his anointing from a greater authority.
+
+### Paul
+
+Paul wrote in 1 Corinthians 11:3
+
+> But I want you to understand that the head of every man is Christ, the head of a wife is her husband, and **[the head of Christ is God](../human/serve-god.md)**. — 1 Corinthians 11:3 (ESV)
 
 Most arguments about the Father having more power and authority than Jesus are dismissed because the reasoning is that the scripture only applies when Jesus was incarnate (limited) as a human being.
 
@@ -61,13 +91,13 @@ However, Paul wrote about the end times:
 >
 > For he *[the Son]* must reign until he *[the Son]* has put all his *[the Son]* enemies under his *[the Son]* feet. The last enemy to be destroyed is death. For
 >
->> “**God** has put all things in subjection under his [the Son] feet.”
+>> “**God** *[the Father]* has put all things in subjection under his *[the Son]* feet.”
 >
 > But when it says, “all things are put in subjection,” it is plain that He *[the Father]* is excepted Who put all things in subjection under him *[the Son]*. When all things are subjected to him *[the Son]*, then the Son himself will also be subjected to Him *[the Father]* Who put all things in subjection under him *[the Son]*, that **God** *[the Father]* may be all in all.
 >
 > -- 1 Corinthians 15:24-28 (ESV)
 
-According to Paul, **the Father and the Son are not equal** in power and authority, even at the end times.
+This shows that Jesus depend on God to put things under subjection to him. In addition, Paul states that God Himself is excepted from being subjected to Jesus. Jesus is not coequal to God the Father, even at the end times.
 
 ## Conclusion
 

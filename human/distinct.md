@@ -241,6 +241,18 @@ The language Paul uses shows that the son is the same person as God. In addition
 
 Some would argue, that these texts refers to Jesus human form in his *pre-incarnation state*. However, these texts were written after Jesus was rised, exalted and ascended.
 
+Paul closes the letter to Timothy with:
+
+> To the King of the ages, **immortal, invisible, the only God**, be honor and glory forever and ever. Amen. — 1 Timothy 1:17 (ESV)
+
+Jesus was not immortal. [He died.](limitations.md) Jesus was also not invisible. He was seen (1 John 1:1-3). The only option that remains is that [Jesus is not "the only God"](has-a-god.md).
+
+Paul teaches:
+
+> For they themselves report concerning us the kind of reception we had among you, and how you [turned to God](https://kingdom.ofgod.info/life/repentance) from [idols](https://word.ofgod.info/terms/idolatry) to [serve](https://word.ofgod.info/terms/worship) the living and **true God**, and to **wait for [His Son](index.md)** [from heaven](https://word.ofgod.info/idioms/from-heaven), [whom He raised from the dead](divine/resurrection-of-jesus.md), Jesus who delivers us from the wrath to come. — 1 Thessalonians 1:9-10 (ESV)
+
+Again Paul [differenciate](distinct.md) between the "true God" and His Son" whom we had to "wait for". In addition Paul also reminds that ["His Son" died](limitations.md) which shows he was not God. Also [God "raised him from the dead"](divine/resurrection-of-jesus.md) which again differenciate between the "true God" and "His Son".
+
 ### The Author of Hebrews on Jesus's Priesthood
 
 The author of Hebrews refers to Jesus as the "Apostle and High Priest" who was faithful to the one who appointed him.
