@@ -244,35 +244,7 @@ Paul confirms this understanding by calling [the Father](https://ofgod.info) "Go
 
 Why would "one God" in the same sentence mean a union of multiple persons, while "one mediator" means a single individual?
 
-The Greek word translated as "one" in these verses is the word εἷς (heis) which also means the number one according to [Bible Hub&#39;s Lexical Summary](https://biblehub.com/greek/1520.htm). There is no indication that it means a compound unity.
-
-The following verse is badly translated and causes confusion:
-
-> There is One God *and* Father of all. — Ephesians 4:6 (ESV)
-
-For an English reader, it seems like Paul is contradicting himself. How can two entities be one? But the original Greek:
-
-> εἷς Θεὸς **καὶ** Πατὴρ πάντων
-
-translates to:
-
-> one God **also** Father of all — [BibleHub](https://biblehub.com/interlinear/ephesians/4-6.htm)
-
-because the [Strong&#39;s Concordance](https://biblehub.com/greek/2532.htm) states:
-
-| Property          | Value                    |
-| ----------------- | ------------------------ |
-| kai               | and, even, also          |
-| Original Word     | καί                      |
-| Part of Speech    | Conjunction              |
-| Transliteration   | kai                      |
-| Phonetic Spelling | (kahee)                  |
-| Definition        | and, even, also          |
-| Usage             | and, even, also, namely. |
-
-So what Paul more likely meant was:
-
-*"There is one God, Who is also known as the Father of all."*
+The Greek word translated as "one" in these verses is the word εἷς (heis) which also means the number one according to [Bible Hub's Lexical Summary](https://biblehub.com/greek/1520.htm). There is no indication that it means a compound unity.
 
 This is also what Paul wrote in the previous chapter:
 

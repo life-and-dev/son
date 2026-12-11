@@ -185,7 +185,7 @@ Isaiah 6 places the plural within a throne-room vision attended by seraphim (Isa
 
 > This was why the Jews were seeking all the more to kill him, because not only was he breaking the Sabbath, but he was even calling God his own Father, making himself equal with God. — John 5:18 (ESV)
 
-Out of context, it seems like this verse support the [Trinitarian] formula that defines *the Son is equal with the Father*. However, Jesus' own response in verses John 5:19–29 is [a systematic, point-by-point denial of independent divine authority](proof/john-5-18.md). Every claim Jesus makes is explicitly grounded in [delegation from the Father](../shema/agency.md).
+Out of context, it seems like this verse support the [Trinitarian](../trinity.md) formula that defines *the Son is equal with the Father*. However, Jesus' own response in verses John 5:19–29 is [a systematic, point-by-point denial of independent divine authority](proof/john-5-18.md). Every claim Jesus makes is explicitly grounded in [delegation from the Father](../shema/agency.md).
 
 ## Greek Lexicon
 
