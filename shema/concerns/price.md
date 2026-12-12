@@ -14,6 +14,10 @@ The concern is based on the following assumptions:
 
 ## Worthiness
 
+Paul calls Jesus “the Last Adam” (1 Corinthians 15:45), “Son of David” (Romans 1:3), “mediator” (1 Timothy 2:5), and “intercessor” (Romans 8:34) which are all honorable titles of someone other than God.
+
+Jesus was not a *[perfect sinless divine being](../../divine.md)* which pretending to suffer and die. As a [genuine human](../../human.md), like one of us, without any [divine fallback nature](../../dual-nature.md), it is **more worthy and honorable** for Jesus to be glorified for his **obedience to God**, without sinning, despite [temptations](../../human/temptations.md), up to the point of death such that God Himself would exalt him above every name.
+
 ### No Bargaining with Devil
 
 Jesus was not trading with the devil. The context of Matthew 4:8-10 shows that [Jesus was tempted](../../human/temptations.md), not bargaining. Even the LORD God, does not need to trade anything from anyone, because:
@@ -168,8 +172,6 @@ John did not witness that God will sacrifice Himself. God **gave** the sacrifice
 > [!NOTE]
 > Jesus is the Sacrifice (Lamb) **of** God.
 
-### The New Adam
-
 Paul compares Adam and Jesus as men whose actions affect others. They belong to the same class as human representatives, though their character and the outcomes of their actions differ. Romans 5:15–19 (ESV) sets their actions and consequences side by side:
 
 | Verse | Adam                                                     | Jesus                                                                                                                      |
@@ -181,6 +183,18 @@ Paul compares Adam and Jesus as men whose actions affect others. They belong to 
 | 19    | by the one man’s disobedience the many were made sinners | by the one man’s obedience the many will be made righteous                                                                 |
 
 Comparing Adam with Almighty God would miss Paul's man-to-man contrast. Paul places Jesus opposite Adam as the obedient man whose action answers Adam's disobedience.
+
+### Mediating
+
+> Christ Jesus is the one who died ⁠ — more than that, who was raised⁠ — **who is at the right hand of God, who indeed is interceding for us**. — Romans 8:34 (ESV)
+
+As a mediator, Christ Jesus is not God Himself, but at "the right hand of God" where he "is interceding for us". Both these concepts requires a separate person with less authority than God.
+
+Paul also explain what our mediator is:
+
+> For there is **one God**, and there is **one mediator** between God and men, the **man** Christ Jesus... — 1 Timothy 2:5 (ESV)
+
+Mediation does not require Christ Jesus to be divine ontologically. Instead Paul wrote that Christ Jesus is a man. Therefore **Christ Jesus can represent mankind** through intercession to God.
 
 ## Faith
 
@@ -232,11 +246,11 @@ If Christ had an unfair advantage, then this comparison and teaching of Paul wou
 
 If Christ is the "firstfruits", then it means more fruit needs to follow. Nobody expects more divine Christs to reincarnate. Paul explain what he means by this in 1 Corinthians 15:23, namely that "those who belong to Christ" will "also be made alive ... at his coming".
 
-Then Paul continue to make it clear that Jesus was a human and [compares him again with Adam](#the-new-adam):
+Then Paul continue to make it clear that Jesus was a human and [compares him again with Adam](#how-human-sacrifice-is-sufficent):
 
 > For as by a man came death, by **a man** has come also the resurrection of the dead. For as in Adam all die, so **also** in Christ shall all be made alive. But each in his own order: **Christ the firstfruits, then at his coming those who belong to Christ**. Then comes the end, when he delivers the kingdom to God the Father after destroying every rule and every authority and power. For he must reign until he has put all his enemies under his feet. — 1 Corinthians 15:21-25 (ESV)
 
-Then Paul continue to explain what kind of body believers can expect when being resurrected (1 Corinthians 15:26-47).
+Then Paul continue to explain what kind of body believers can expect when being resurrected (1 Corinthians 15:26-47; Romans 8:29).
 
 Now some would argue that 1 Corinthians 15:48 says that Christ is "the man of heaven" which they would imply he incarned from being divine. ["Of heaven" is an idiom which means a good gift from God.](https://word.ofgod.info/idioms/from-heaven).
 
@@ -249,7 +263,7 @@ Paul applies the concept "of heaven" to both Christ and those who belong to him.
 
 ## Conclusion
 
-Paul's atonement or redemption concepts are [anchored in Adam](#the-new-adam), instead of divinity. Paul describes Jesus as a victorious champion where Adam failed. No bible author appealed to "infinite worth", "penal exchange" or "divine nature" for salvation.
+Paul's atonement or redemption concepts are [anchored in Adam](#how-human-sacrifice-is-sufficent), instead of divinity. Paul describes Jesus as a victorious champion where Adam failed. No bible author appealed to "infinite worth", "penal exchange" or "divine nature" for salvation.
 
 Jesus was God the Father's anointed [human servant](#human-servant) to give his life for others. He was [God's sacrifice](#how-human-sacrifice-is-sufficent), not God sacrificing Himself. God the Father made the [new covenant](#new-covenant) with [Jesus' blood](#blood-requirement) and promised forgiveness.
 
