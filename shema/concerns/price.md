@@ -168,6 +168,20 @@ John did not witness that God will sacrifice Himself. God **gave** the sacrifice
 > [!NOTE]
 > Jesus is the Sacrifice (Lamb) **of** God.
 
+### The New Adam
+
+Paul compares Adam and Jesus as men whose actions affect others. They belong to the same class as human representatives, though their character and the outcomes of their actions differ. Romans 5:15–19 (ESV) sets their actions and consequences side by side:
+
+| Verse | Adam                                                     | Jesus                                                                                                                      |
+| ----- | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| 15    | many died through one man’s trespass                     | the grace of God and the free gift by the grace of that one man Jesus Christ abounded for many                             |
+| 16    | the judgment following one trespass brought condemnation | the free gift following many trespasses brought justification                                                              |
+| 17    | death reigned through that one man                       | those who receive the abundance of grace and the free gift of righteousness reign in life through the one man Jesus Christ |
+| 18    | one trespass led to condemnation for all men             | one act of righteousness leads to justification and life for all men                                                       |
+| 19    | by the one man’s disobedience the many were made sinners | by the one man’s obedience the many will be made righteous                                                                 |
+
+Comparing Adam with Almighty God would miss Paul's man-to-man contrast. Paul places Jesus opposite Adam as the obedient man whose action answers Adam's disobedience.
+
 ## Faith
 
 Both John and Paul says we need to "believe in Jesus Christ to be saved". The [church](https://church.ofgod.info) redefined what that "believe" means. According to the [Nicene Creed](https://www.fourthcentury.com/urkunde-24/) it means:
@@ -191,7 +205,7 @@ Paul expand this gospel message futher:
 > Now I would remind you, brothers, of the gospel I preached to you, which you received, in which you stand, and **by which you are being saved**, if you hold fast to the word I preached to you⁠ — unless you **believed in vain**. For I delivered to you as of first importance what I also received:
 >
 > 1. that Christ **died for our sins** in accordance with the Scriptures, that he was buried,
-> 2. that he was **[raised](../../divine/resurrection-of-jesus.md)** on the third day in accordance with the Scriptures,
+> 2. that he was **[raised](#resurrection-of-jesus-christ)** on the third day in accordance with the Scriptures,
 >
 > and that he appeared to Cephas, then to the twelve. Then he appeared to more than five hundred brothers at one time, most of whom are still alive, though some have fallen asleep. Then he appeared to James, then to all the apostles. Last of all, as to one untimely born, he appeared also to me.
 >
@@ -204,9 +218,38 @@ Paul expand this gospel message futher:
 
 The [Nicene Creed](https://www.fourthcentury.com/urkunde-24/) was [only written 300 years after Jesus Christ](../../trinity/development.md). A fair God would not expect [monotheistic people](../../shema.md) to believe in a [philosophy](../../trinity/development.md) written many centuries later to be saved.
 
+### Resurrection of Jesus Christ
+
+Paul also compares the resurrection of Jesus Christ with our own resurrection:
+
+> Now if Christ is proclaimed as raised from the dead, how can some of you say that there is no resurrection of the dead?
+>
+> But if there is no resurrection of the dead, **then not even Christ has been raised**. And if Christ has not been raised, then our preaching is in vain and **your faith is in vain**. We are even found to be misrepresenting God, because **we testified about God that he raised Christ**, whom he did not raise if it is true that the dead are not raised. For **if the dead are not raised, not even Christ has been raised**. And if Christ has not been raised, **your faith is futile** and you are still in your sins. Then those also who have fallen asleep in Christ have perished. If in Christ we have hope in this life only, we are of all people most to be pitied. But in fact Christ has been raised from the dead, **the firstfruits of those who have fallen asleep**.
+>
+> — 1 Corinthians 15:12-20 (ESV)
+
+If Christ had an unfair advantage, then this comparison and teaching of Paul would make no sense. This shows that Paul believed that Jesus are made of the same substance as us and had no divine advantage. **"Faith" actually requires to believe that Jesus was resurrected as a human**, instead of raising himself or only being partially dead in one of his multiple natures.
+
+If Christ is the "firstfruits", then it means more fruit needs to follow. Nobody expects more divine Christs to reincarnate. Paul explain what he means by this in 1 Corinthians 15:23, namely that "those who belong to Christ" will "also be made alive ... at his coming".
+
+Then Paul continue to make it clear that Jesus was a human and [compares him again with Adam](#the-new-adam):
+
+> For as by a man came death, by **a man** has come also the resurrection of the dead. For as in Adam all die, so **also** in Christ shall all be made alive. But each in his own order: **Christ the firstfruits, then at his coming those who belong to Christ**. Then comes the end, when he delivers the kingdom to God the Father after destroying every rule and every authority and power. For he must reign until he has put all his enemies under his feet. — 1 Corinthians 15:21-25 (ESV)
+
+Then Paul continue to explain what kind of body believers can expect when being resurrected (1 Corinthians 15:26-47).
+
+Now some would argue that 1 Corinthians 15:48 says that Christ is "the man of heaven" which they would imply he incarned from being divine. ["Of heaven" is an idiom which means a good gift from God.](https://word.ofgod.info/idioms/from-heaven).
+
+> As was the man of dust, so also are those who are of the dust, and  
+> as is **the man of heaven**, so **also are those who are of heaven**. Just as we have borne the image of the man of dust, **we shall also bear the image of the man of heaven**.
+>
+> — 1 Corinthians 15:48-49 (ESV)
+
+Paul applies the concept "of heaven" to both Christ and those who belong to him. It is not an explicit characteristic of Christ alone.
+
 ## Conclusion
 
-Paul's atonement or redemption concepts are anchored in Adam, instead of divinity. Paul describes Jesus as a victorious champion where Adam failed. No bible author appealed to "infinite worth", "penal exchange" or "divine nature" for salvation.
+Paul's atonement or redemption concepts are [anchored in Adam](#the-new-adam), instead of divinity. Paul describes Jesus as a victorious champion where Adam failed. No bible author appealed to "infinite worth", "penal exchange" or "divine nature" for salvation.
 
 Jesus was God the Father's anointed [human servant](#human-servant) to give his life for others. He was [God's sacrifice](#how-human-sacrifice-is-sufficent), not God sacrificing Himself. God the Father made the [new covenant](#new-covenant) with [Jesus' blood](#blood-requirement) and promised forgiveness.
 
