@@ -46,3 +46,6 @@ Paul even closes his book with the words:
 > to **the only wise God** be glory forevermore **through** Jesus Christ! Amen. — Romans 16:27 (ESV)
 
 Paul did not belief that Jesus was a *second* god, nor that Jesus was the God, because God worked "through" Jesus Christ, which also shows distinction.
+
+> [!TIP]
+> Technically Paul could use the Greek word theos (God) to refer to Jesus, because [theos also means "highest leader"](https://word.ofgod.info/terms/god). However, Paul is consistent through his writing and deliberately reserve theos (God) for God the Father. If there are a few exceptions, then those exceptions should be addressed individually, intead of the exception overriding the whole pattern of all the other cases where theos is not Jesus.

@@ -73,7 +73,7 @@ These are not merely statements that Jesus differs from the Father. Mainstream T
 
 Other New Testament writers speak more explicitly. God put Christ forward “as a propitiation by his blood” (Romans 3:25, ESV). Christ “offered himself without blemish to God” (Hebrews 9:14, ESV). In Revelation the slain Lamb’s blood ransoms people “for God” (Revelation 5:9, ESV). The blood belongs to Christ; the saving plan, acceptance, and redeemed people belong to God.
 
-## Philippians 2:6-8 (Form Of God, Likeness of Men)
+ ## Philippians 2:6-8 (Form Of God, Likeness of Men)
 
 > who, ***though*** he ***was*** in the ***form*** of God, did not count equality with God a thing to be grasped, but emptied himself, ***by*** taking the ***form*** of a servant, ***being born*** in the likeness of men. And being found in human ***form***, he humbled himself by becoming obedient to the point of death, even death on a cross. — Philippians 2:6-8 (ESV)
 
@@ -151,6 +151,10 @@ That is, Jesus is **a man in composition** and not just in appearance, but the *
 A [literal translation of Philippians 2:6-8](https://preexistenceofchrist.com/understanding-philippians-2/) show that this passage does not teach incarnation but rather refutes it and [Trinitarian theology](../trinity.md). This is possibly why the church found it necessary to change the text to protect the Trinitarian doctrine.
 
 What is said in no uncertain terms is that Jesus was exalted and given the authority he has because of his obedience until death on a cross.  Rather than describing incarnation, this passage confirms [the Unitarian understanding of God](../shema.md).
+
+### Still Refuting the Trinitarian Christology
+
+Whichever, way you choose to interpret Philippians 2:6-8, it still shows that "did **not count equality** with God" and "**God highly exalted him**" both goes against [the Nicaean formulation of 325 AD that *the Father and the Son are equal*](../trinity.md).
 
 ## Colossians 1:14 (Through His Blood)
 
