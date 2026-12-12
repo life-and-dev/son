@@ -9,7 +9,7 @@ keywords: biblical agency, commissioned representation, angel of the LORD, Jesus
 
 **Angel** is a title identifying a messenger, not a personal name. A repeated title does not establish that every occurrence concerns the same individual. Each account needs its own contextual reading. Angels do not have to be divine. It could be humans, a donkey, a bush, etc.
 
-**Agency** means commissioned representation. An agent speaks or acts for a sender within the sender's commission. It is not a universal rule that magically turns one person into another or transfers every personal quality between them.
+**Agency** means commissioned representation. An agent speaks or acts for a sender within the sender's commission. It is not a universal rule that magically turns one person into another or transfers every personal quality between them. The word "agency" is not used by bible authors. Instead they use phrases like "from God who through Christ" (2 Corintians 5:18; Romans 5:1-2, 16:27) or "God send" (Matthew 22:16; Luke 1:19,26; Galatians 4:4; John 1:6; Acts 3:26, 7:35)
 
 **Sonship** describes the relationship with God. Depending on context, this may involve belonging, family likeness, royal or covenant standing, or inheritance (Exodus 4:22-23; Hosea 11:1; Matthew 5:9,44-45; Galatians 4:4-7). [God's sons](../title/sons-of-god.md) are called to reflect the Father's character and represent him in their service and conduct (Exodus 4:22-23; Matthew 5:44-45). This calling does not guarantee faithful conduct or divine endorsement of every act. Agency describes acting on God's behalf rather than the whole meaning of sonship; a specific commission, not sonship alone, defines the scope of delegated authority.
 
