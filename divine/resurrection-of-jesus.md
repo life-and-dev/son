@@ -18,23 +18,21 @@ Trinitarians rightly give full weight to John 10:18: Jesus claims authority over
 
 > In saying, “He ascended,” what does it mean but that he had also **descended into the lower regions, the earth?** — Ephesians 4:9 (ESV)
 
-> This refers to Jesus’ [death](https://kingdom.ofgod.info/death) and burial.
->
-> There is much discussion about what it means that Jesus descended into the earth, but orthodox theology has caused much of the confusion. Some orthodox theologians think that “he descended” refers to [Christ leaving heaven and coming to earth as a human in the incarnation](preexistance.md).
->
-> Other orthodox Christians believe that Ephesians 4:9 refers to [Christ as a spirit being](../divine.md) going down to [Tartarus](https://word.ofgod.info/terms/hell/tartarus) between his death and resurrection to preach to the spirits in prison. Some believe that these “spirits” were [dead](https://kingdom.ofgod.info/death) Old Testament believers whom Jesus then led to [heaven](https://word.ofgod.info/terms/heaven). This is not correct. The belief that Jesus went to Tartarus between his death and resurrection comes from [the orthodox teaching that dead people are alive in a “spirit” form](https://kingdom.ofgod.info/death/immortal), which is also incorrect. The Apostles’ Creed places the phrase *“descended into the lower parts”* between Christ’s death and resurrection:
-> 
->> (Jesus) was crucified, died, and buried, descended into the lower parts, on the third day rose from the dead.
->
-> Because *“descended”* follows *“died,”* this wording implies that Jesus went to Tartarus to preach while his body was dead. It suggests that his descent into the earth was not his death and burial, but an event after his body died. If a person’s spirit continues to live without a body after death, as orthodox teaching holds, then Jesus’ spirit could perhaps have continued to live and preached to the spirits in prison between his death and resurrection. However, Scripture teaches that [when a person dies, they are dead in every way and are not alive in any form](https://kingdom.ofgod.info/death). The context of Ephesians 4:9 does not state when Christ “descended into the lower parts of the earth”; believers must look elsewhere in Scripture for the timing. Since Scripture teaches that a dead person is dead in every way, and in light of Scripture as a whole, Jesus’ descent into the lower part of the earth describes his death and burial, not a separate event after his death. Ephesians 4:9 indicates that his death for our sins and burial were part of what qualified him to ascend into heaven as [King of kings and Lord of lords](https://eternal.family.net.za/god/son/essence/as-god/lord).
->
-> The meaning of First Peter 3:18–20 is disputed. A common Trinitarian reading understands “made alive in the spirit” to mean that Christ remained consciously alive apart from his body and proclaimed victory to imprisoned fallen angels between his death and resurrection. Another reading understands the proclamation as Christ speaking through Noah before the Flood. Both differ from the view that the proclamation occurred after Jesus’ resurrection.
->
-> First Peter 3:18–20 reads,
->
->> For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death **in the flesh** but made alive **in the spirit**, in which he went and proclaimed to the spirits in prison, because they formerly did not obey, when God’s patience waited in the days of Noah, while the ark was being prepared. — First Peter 3:18–20 (ESV)
->
-> One Unitarian reading understands “made alive in the spirit” as referring to Jesus’ resurrection. It therefore places his proclamation to the spirits in prison after God the Father raised him from the dead. In this reading, the spirits are demons connected with the time of Noah’s Flood. The passage itself does not settle the timing beyond dispute, so it should not be used to establish that Jesus was consciously alive without a body between his death and resurrection. Jesus died on the cross, was buried, was raised from the dead, and ascended into heaven after forty days.
+The phrase “descended into the lower regions, the earth” describes Jesus’ [death](https://kingdom.ofgod.info/death) and burial. He went down to the grave, not to another realm as a living spirit.
+
+Christians interpret this descent in different ways:
+
+Some understand it as *[Christ coming from heaven to earth in the incarnation](preexistance.md)*. Others say that, between his death and resurrection, *[Christ as a spirit being](../divine.md) went to [Tartarus](https://word.ofgod.info/terms/hell/tartarus) and preached to the spirits in prison*. Some identify those spirits as [dead](https://kingdom.ofgod.info/death) Old Testament believers whom Jesus then led to [heaven](https://word.ofgod.info/terms/heaven). This second view depends on the belief that [the dead remain alive in a spirit form](https://kingdom.ofgod.info/death/immortal). The Apostles’ Creed places the phrase *“descended into the lower parts”* between Christ’s death and resurrection:
+ 
+> (Jesus) was crucified, died, and buried, descended into the lower parts, on the third day rose from the dead.
+
+The Creed’s sequence can sound as though Jesus first died and was buried, then descended somewhere else before rising. But Ephesians 4:9 does not say that the descent happened after his death, nor does it mention Tartarus or a preaching mission. Read in light of the Bible’s teaching that the dead are not conscious in another form, the **descent is best understood as Jesus’ death and burial**, not a separate journey after death. His descent to the grave and subsequent resurrection belong to the path by which he was exalted to rule as [King of kings and Lord of lords](https://eternal.family.net.za/god/son/essence/as-god/lord).
+
+The meaning and timing of the proclamation in 1 Peter 3:18–20 are disputed. One common Trinitarian reading takes “made alive in the spirit” to mean that *Christ continued consciously alive apart from his body and proclaimed victory to imprisoned fallen angels between his death and resurrection*. Another view is that *Christ preached through Noah to people who are now spirits in prison*. A further reading places the proclamation after Jesus’ resurrection. The passage is therefore often used to explain who the “spirits in prison” are and when Christ addressed them, but those conclusions depend on how its wording is understood.
+
+> For Christ also suffered once for sins, the righteous for the unrighteous, that he might bring us to God, being put to death **in the flesh** but made alive **in the spirit**, in which he went and proclaimed to the spirits in prison, because they formerly did not obey, when God’s patience waited in the days of Noah, while the ark was being prepared. — 1 Peter 3:18–20 (ESV)
+
+“Made alive in the spirit” refers to Jesus’ resurrection. Jesus was put to death in the flesh and then made alive when God the Father raised him. The proclamation consequently took place **after** the resurrection. The “spirits in prison” are understood as demons associated with the time of Noah’s Flood. This reading takes the passage as describing the risen Jesus proclaiming to them, not a disembodied Jesus preaching between death and resurrection.
 
 ## Jesus’ resurrection
 
