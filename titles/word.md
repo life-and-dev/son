@@ -797,43 +797,9 @@ When we read "the word" as "God's plan/promise":
 - **Aligns with John's purpose** (testify that Jesus is the Christ, the Son of God)
 - **"Word became flesh"** = God's promise materialized when Jesus was born
 
-### 4. Revelation 19
+### 4. Revelation 19:13
 
-- Jesus acts **BY** the Word of God (God's authority/command)
-- NOT **AS** the Word of God (not claiming to be God)
-
-## Common Objections
-
-### "What About Colossians 1 and Hebrews 1?"
-
-Some cite Colossians 1:15-17 and Hebrews 1:2-3 as [proof that Jesus created all things](../divine/creator.md), arguing this supports the view that "the Word" in John 1 is Jesus himself as a pre-existent divine creator.
-
-However, both passages use language indicating Jesus as God's [**agent** or **instrument**](../shema/agency.md), not as the independent creator:
-
-- Colossians 1:16: "all things were created **through him** and **for him**"
-- Hebrews 1:2: "**through whom** also he created the world"
-
-The Greek preposition "dia" (through) indicates **agency**, not direct action. God created through Jesus in the sense that all creation serves God's plan, which centers on Jesus. All things were made according to God's plan (the Word), which was fulfilled in Jesus.
-
-Additionally, these passages must be read in their full context. Colossians 1 describes Jesus as "the image of the invisible God" and "the firstborn of all creation." An image is not the same as the origin. Adam was also created in God's image, yet Adam was not the creator.
-
-### "What About 'Before Abraham Was, I Am'?"
-
-John 8:58 is frequently cited as proof of Jesus's pre-existence and deity:
-
-> "Truly, truly, I say to you, before Abraham was, I am." — John 8:58 (ESV)
-
-At first glance, this seems to claim Jesus existed before Abraham. However, several factors challenge this interpretation:
-
-**Context matters**: The conversation is about Abraham seeing Jesus's day and rejoicing (John 8:56). Jesus is speaking about his **role** and **position** in God's plan, not his literal pre-existence. God's plan for the Messiah existed before Abraham. Jesus, as the fulfillment of that eternal plan, can speak about existing in God's purpose before Abraham lived.
-
-**Greek grammar**: "I am" (Greek: "ego eimi") is a common phrase meaning "I am he" or "it is I." The blind man in John 9:9 uses the exact same Greek phrase ("ego eimi") to identify himself. He wasn't claiming to be God.
-
-**Connection to Exodus 3:14**: While some connect "I am" to God's self-identification in Exodus 3:14, the Greek Septuagint uses a different construction there ("ego eimi ho on" = I am the being one), not simply "ego eimi."
-
-**Consistency with John's Gospel**: Throughout John's Gospel, "the Word" refers to God's plan and message, not to Jesus as a pre-existent divine person. John 8:58 must be interpreted consistently with this pattern.
-
-For detailed analysis of this passage and its context, see [Did Jesus Claim to Be "I AM"?](../divine/claims/i-am.md)
+In Revelation 19:13, Jesus is called "the word of God" when God's armies follows God's command (word). This means Jesus acts **BY** the Word of God (God's authority/command), instead of **AS** the Word of God itself.
 
 ## What This Means for You
 

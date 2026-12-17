@@ -56,6 +56,7 @@ What are textually certain about Jesus are texts about his: [birth, humanity](..
 | Hebrews 1:8      | Psalm 102:25 refers to God, but Hebrews author applies it to Jesus | [Referent ID: Unclear if quoted scripture was intended to point God or Jesus](https://prophecies.ofgod.info/trinitarian/psalm-102-25)                     |
 | 1 John 5:20      | "... His Son Jesus Christ. He is our true God."                    | [Referent ID: Unclear who "the true God" is](texts/1-john-5-20.md)                                                                                        |
 | Revelation 5:13  | "to the Lamb be blessing and honour and glory"                     | [Topic: Worshiping the Lamb *as God* vs honouring the Lamb with highest respect](https://prophecies.ofgod.info/trinitarian/revelation-5-13)               |
+| Revelation 19:16 | "King of Kings; Lord of Lords"                                     | [Concept Confusion: Meaning is debatable; Acting as a delegate of God](texts/revelation-19.md)                                                            |
 | Revelation 22:13 | "I am the Alpha and the Omega, the first and last"                 | [Word Meaning: "Alpha and Omega", "first and last" not unique to God alone.](first-and-last.md)                                                           |
 
 ### Preexistance Interpretations
@@ -91,12 +92,13 @@ What are textually certain about Jesus are texts about his: [birth, humanity](..
 
 ### Body of God Interpretations
 
-| Scripture         | Divine Jesus Interpretation    | Rebuttal                                                                                                                                  |
-| ----------------- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| John 1:1-18       | "The Word became flesh"        | [Concept Confusion: "Word" never means Christ literally.](../title/word.md)                                                               |
-| Philippians 2:6-8 | "Form Of God, Likeness of Men" | [Translation: multiple errors: changing tense, adding words, changing words](body-of-god.md#philippians-26-8-form-of-god-likeness-of-men) |
-| Colossians 2:9    | "God in a human body"          | [Translation: "whole fullness of deity dwells" referring to truth not essence](body-of-god.md#colossians-29-god-in-a-human-body)          |
-| 1 John 4:2        | "Christ has come in flesh"     | [Topic: Adressing Docetism, not affirming preexistance](body-of-god.md#1-john-42-christ-has-come-in-flesh)                                |
+| Scripture         | Divine Jesus Interpretation                | Rebuttal                                                                                                                                  |
+| ----------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| John 1:1-18       | "The Word became flesh"                    | [Concept Confusion: "Word" never means Christ literally.](../title/word.md)                                                               |
+| Philippians 2:6-8 | "Form Of God, Likeness of Men"             | [Translation: multiple errors: changing tense, adding words, changing words](body-of-god.md#philippians-26-8-form-of-god-likeness-of-men) |
+| Colossians 2:9    | "God in a human body"                      | [Translation: "whole fullness of deity dwells" referring to truth not essence](body-of-god.md#colossians-29-god-in-a-human-body)          |
+| 1 John 4:2        | "Christ has come in flesh"                 | [Topic: Adressing Docetism, not affirming preexistance](body-of-god.md#1-john-42-christ-has-come-in-flesh)                                |
+| Revelation 19:13  | "his name has been called the Word of God" | [Concept Confusion: called a "name" means to act according to the command (word) of a superior](texts/revelation-19.md)                   |
 
 ## Textual Corruptions
 

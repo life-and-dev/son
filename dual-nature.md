@@ -1,6 +1,6 @@
 ---
 description: A biblical critique of Chalcedon's one-person, two-natures account of Jesus Christ.
-keywords: Chalcedon 451, two natures, Jesus humanity, Christology, one person
+keywords: Chalcedon 451, two natures, Jesus humanity, Christology, one person, philosophy
 ---
 
 # Is Jesus Both God & Human?

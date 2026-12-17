@@ -73,7 +73,7 @@ These are not merely statements that Jesus differs from the Father. Mainstream T
 
 Other New Testament writers speak more explicitly. God put Christ forward “as a propitiation by his blood” (Romans 3:25, ESV). Christ “offered himself without blemish to God” (Hebrews 9:14, ESV). In Revelation the slain Lamb’s blood ransoms people “for God” (Revelation 5:9, ESV). The blood belongs to Christ; the saving plan, acceptance, and redeemed people belong to God.
 
- ## Philippians 2:6-8 (Form Of God, Likeness of Men)
+## Philippians 2:6-8 (Form Of God, Likeness of Men)
 
 > who, ***though*** he ***was*** in the ***form*** of God, did not count equality with God a thing to be grasped, but emptied himself, ***by*** taking the ***form*** of a servant, ***being born*** in the likeness of men. And being found in human ***form***, he humbled himself by becoming obedient to the point of death, even death on a cross. — Philippians 2:6-8 (ESV)
 
