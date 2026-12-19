@@ -27,7 +27,7 @@ Peter describes Jesus’ conduct without claiming that a human being is incapabl
 
 > “He committed **no sin**, neither was deceit found in his mouth.” — 1 Peter 2:22 (ESV)
 
-Paul calls the mediator between God and humanity “the **man** Christ Jesus” (1 Timothy 2:5, ESV). Together, these passages support the claim that Jesus lived without sin as a human. Hebrews 4:15 confirms that he was tempted yet remained without sin. Temptation itself is not the same as committing sin.
+Paul calls the mediator between God and humanity “the **man** Christ Jesus” (1 Timothy 2:5). Together, these passages support the claim that Jesus lived without sin as a human. Hebrews 4:15 confirms that he was tempted yet remained without sin. Temptation itself is not the same as committing sin.
 
 A record of never sinning is distinct from a claim about whether sin was possible. These passages establish Jesus’ actual sinlessness, but the question of metaphysical inability to sin requires further argument.
 
@@ -47,7 +47,7 @@ Romans 5:12-19 links sin and death to Adam and righteousness and life to Jesus C
 
 Romans 5:12 connects Adam’s sin with death spreading to all and says that all sinned. Psalm 51:5 speaks of sin in relation to the psalmist’s conception and birth. Christians differ over how these passages relate to inherited guilt, a condition inclined towards sin, and the consequences of Adam’s act. Inherited consequences are not identical to a personal act of wrongdoing. Neither passage requires the assertion that every infant has personally committed a sin.
 
-Paul says that Jesus was “**born of woman**” (Galatians 4:4, ESV) and that God sent his Son “in the **likeness of sinful flesh**” (Romans 8:3, ESV). Matthew 1:18-25 describes Mary’s conception as being from the Holy Spirit. Luke 1:35 confirms the Spirit’s role and calls the child holy. These texts do not specify a biological mechanism by which sin is transmitted or explain an exemption from such a mechanism.
+Paul says that Jesus was “**born of woman**” (Galatians 4:4) and that God sent his Son “in the **likeness of sinful flesh**” (Romans 8:3). Matthew 1:18-25 describes Mary’s conception as being from the Holy Spirit. Luke 1:35 confirms the Spirit’s role and calls the child holy. These texts do not specify a biological mechanism by which sin is transmitted or explain an exemption from such a mechanism.
 
 ## Testing and Help
 

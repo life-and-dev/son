@@ -4,9 +4,9 @@ John 17:5 places Jesus’ requested glory before the world existed. The verse de
 
 ### The LORD’s Glory and His Messiah
 
-The Old Testament identifies the LORD as the one God whose purpose cannot fail. He declares “the end from the beginning” and says, “My counsel shall stand” (Isaiah 46:9-10, ESV). His word accomplishes the purpose for which he sends it (Isaiah 55:10-11). *These passages show that what God has settled can be spoken of with certainty; they do not by themselves describe a person’s personal life before birth.*
+The Old Testament identifies the LORD as the one God whose purpose cannot fail. He declares “the end from the beginning” and says, “My counsel shall stand” (Isaiah 46:9-10). His word accomplishes the purpose for which he sends it (Isaiah 55:10-11). *These passages show that what God has settled can be spoken of with certainty; they do not by themselves describe a person’s personal life before birth.*
 
-The LORD also gives honour and rule to his appointed servant without making that servant the LORD. Isaiah introduces the LORD’s chosen servant, upheld by the LORD and endowed with his Spirit (Isaiah 42:1). In the same context the LORD says, “my glory I give to no other” (Isaiah 42:8, ESV). Daniel then sees “one like a son of man” receive dominion, glory, and a kingdom from the Ancient of Days (Daniel 7:13-14, ESV). The giver and recipient remain distinct.
+The LORD also gives honour and rule to his appointed servant without making that servant the LORD. Isaiah introduces the LORD’s chosen servant, upheld by the LORD and endowed with his Spirit (Isaiah 42:1). In the same context the LORD says, “my glory I give to no other” (Isaiah 42:8). Daniel then sees “one like a son of man” receive dominion, glory, and a kingdom from the Ancient of Days (Daniel 7:13-14). The giver and recipient remain distinct.
 
 This pattern matters for John 17. Scripture can call glory God’s own while also portraying God as giving glory, authority, and kingdom to his Messiah. *A bestowed share in glory is therefore not, by itself, an identity claim that the recipient is God Almighty.*
 
@@ -18,9 +18,9 @@ The most direct reading takes Jesus’ words as personal pre-existence. On that 
 
 That reading still does not identify Jesus as God Almighty or as the Father. The glory is requested from the Father, and Jesus is **with** the Father. Trinitarian theology itself recognises that this personal distinction does not disprove deity. The question is therefore narrower: does shared pre-world glory establish that Jesus is the one God whom Scripture identifies as the Father? John’s prayer answers that question by distinguishing them.
 
-At its opening Jesus addresses the Father as “the **only true God**” and identifies himself as the one whom the Father sent (John 17:3, ESV). He asks the Father to glorify him (John 17:1,5). Later he calls the glory his Father **gave** him and says that this gift rests on the Father’s love before the foundation of the world (John 17:24). These statements present the Father as giver, sender, and only true God, and Jesus as the one sent and glorified.
+At its opening Jesus addresses the Father as “the **only true God**” and identifies himself as the one whom the Father sent (John 17:3). He asks the Father to glorify him (John 17:1,5). Later he calls the glory his Father **gave** him and says that this gift rests on the Father’s love before the foundation of the world (John 17:24). These statements present the Father as giver, sender, and only true God, and Jesus as the one sent and glorified.
 
-The same prayer also speaks of bestowed glory: “The **glory that you have given me I have given to them**” (John 17:22, ESV). The disciples do not become God Almighty by receiving glory. *The prayer therefore establishes that glory can be shared by God’s gift without erasing the distinction between God and those he glorifies.*
+The same prayer also speaks of bestowed glory: “The **glory that you have given me I have given to them**” (John 17:22). The disciples do not become God Almighty by receiving glory. *The prayer therefore establishes that glory can be shared by God’s gift without erasing the distinction between God and those he glorifies.*
 
 ### What Foreordination Can and Cannot Explain
 
@@ -32,11 +32,11 @@ It is not a lexical rule that makes **“I had with you”** mean only “you pl
 
 ### The Father and the Exalted Son
 
-The positive biblical case rests on the identities and relationships Scripture states. The LORD is the unique God, Creator, and Saviour (Isaiah 43:10-11; 44:24; 45:5-6). In Jesus’ prayer, the Father is “the **only true God**,” while Jesus is the Christ sent by that God (John 17:3, ESV). After his resurrection Jesus still says, “I am ascending to my Father and your Father, to **my God** and your God” (John 20:17, ESV). This is not merely a difference of persons. It identifies the Father as Jesus’ God.
+The positive biblical case rests on the identities and relationships Scripture states. The LORD is the unique God, Creator, and Saviour (Isaiah 43:10-11; 44:24; 45:5-6). In Jesus’ prayer, the Father is “the **only true God**,” while Jesus is the Christ sent by that God (John 17:3). After his resurrection Jesus still says, “I am ascending to my Father and your Father, to **my God** and your God” (John 20:17). This is not merely a difference of persons. It identifies the Father as Jesus’ God.
 
-Jesus is the Messiah whom God authorises and exalts. He says that the Father gave him authority (John 5:26-27; 17:2), and Peter proclaims that “God has made him both Lord and Christ” (Acts 2:36, ESV). The Father has already given him glory, authority, and a place at his right hand. *These are affirmations of Jesus’ unique, exalted status, not reductions of him to an ordinary man.* Yet their repeated direction is clear: God acts toward and through his Messiah.
+Jesus is the Messiah whom God authorises and exalts. He says that the Father gave him authority (John 5:26-27; 17:2), and Peter proclaims that “God has made him both Lord and Christ” (Acts 2:36). The Father has already given him glory, authority, and a place at his right hand. *These are affirmations of Jesus’ unique, exalted status, not reductions of him to an ordinary man.* Yet their repeated direction is clear: God acts toward and through his Messiah.
 
-Revelation confirms this distinction by speaking of “the Lord God the Almighty” and “the Lamb” together, and by calling the Lamb’s Father “his God” (Revelation 21:22; 3:12, ESV). The confirmatory language fits the earlier witness of Isaiah, Daniel, John, and Acts. Jesus’ glory is real, and Scripture presents it as glory given by the Father. Scripture gives God Almighty’s identity to the Father, the God Jesus calls “my God.”
+Revelation confirms this distinction by speaking of “the Lord God the Almighty” and “the Lamb” together, and by calling the Lamb’s Father “his God” (Revelation 21:22; 3:12). The confirmatory language fits the earlier witness of Isaiah, Daniel, John, and Acts. Jesus’ glory is real, and Scripture presents it as glory given by the Father. Scripture gives God Almighty’s identity to the Father, the God Jesus calls “my God.”
 
 ### Conclusion
 

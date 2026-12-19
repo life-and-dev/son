@@ -46,7 +46,7 @@ The foundations are obedience to the words of Jesus. To understand which words J
 
 The Greek verb [γινώσκω](https://www.blueletterbible.org/lexicon/g1097/esv/tr/0-1/) can mean to learn, know, understand, or become acquainted with someone. The Aramaic [יְדַע](https://biblehub.com/hebrew/3046.htm) also means “know”.
 
-Scripture uses *know* in distinct ways. Jesus speaks of understanding when he says, “if you had **known** what this means” (Matthew 12:7, ESV). The LORD speaks of a particular relationship with Israel: “You only have I **known** of all the families of the earth; therefore I will punish you for all your **iniquities**” (Amos 3:2, ESV). The Lord describes mutual recognition between shepherd and sheep: “I **know** my own and my own **know** me” (John 10:14). In Amos, that relationship does not excuse wrongdoing.
+Scripture uses *know* in distinct ways. Jesus speaks of understanding when he says, “if you had **known** what this means” (Matthew 12:7). The LORD speaks of a particular relationship with Israel: “You only have I **known** of all the families of the earth; therefore I will punish you for all your **iniquities**” (Amos 3:2). The Lord describes mutual recognition between shepherd and sheep: “I **know** my own and my own **know** me” (John 10:14). In Amos, that relationship does not excuse wrongdoing.
 
 Jesus does not say “I never **knew** you” because he lacks information (Matthew 7:23), but because he does not recognize them as followers who do his Father’s will (Matthew 7:21).
 
@@ -55,7 +55,7 @@ Jesus does not say “I never **knew** you” because he lacks information (Matt
 
 ## Knowing and Being Known by Jesus
 
-Jesus describes more than knowledge *about* an absent teacher. “My sheep **hear** my voice, and I **know** them, and they **follow** me” (John 10:27, ESV). He says that his own know him, that he gives his sheep eternal life, and that the Father has given them to him (John 10:14, 27–29). Their relationship with Jesus is real and mutual, under the Father’s authority.
+Jesus describes more than knowledge *about* an absent teacher. “My sheep **hear** my voice, and I **know** them, and they **follow** me” (John 10:27). He says that his own know him, that he gives his sheep eternal life, and that the Father has given them to him (John 10:14, 27–29). Their relationship with Jesus is real and mutual, under the Father’s authority.
 
 People questioning Jesus **heard him speak in person, yet he said they did not believe** (John 10:24–26). In the description of his sheep, hearing, being known, and following belong together. The point is not that the sound of his voice, by itself, makes someone his follower.
 

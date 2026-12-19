@@ -9,9 +9,9 @@ Christians sometimes hear **Son of God** as if it could mean only “God the Son
 
 ## Sonship in Israel’s Scriptures
 
-The Old Testament prepares readers to understand divine sonship as a relationship established by God. God calls Israel “my firstborn son” (Exodus 4:22). He promises David concerning the coming royal heir, “I will be to him a father, and he shall be to me a son” (2 Samuel 7:14, ESV). Psalm 2 addresses God’s anointed king: “You are my Son; today I have begotten you” (Psalm 2:7, ESV). In each setting, **son** communicates election, covenant, resemblance, inheritance, and royal authority. It does not make the son identical to the God who appoints him.
+The Old Testament prepares readers to understand divine sonship as a relationship established by God. God calls Israel “my firstborn son” (Exodus 4:22). He promises David concerning the coming royal heir, “I will be to him a father, and he shall be to me a son” (2 Samuel 7:14). Psalm 2 addresses God’s anointed king: “You are my Son; today I have begotten you” (Psalm 2:7). In each setting, **son** communicates election, covenant, resemblance, inheritance, and royal authority. It does not make the son identical to the God who appoints him.
 
-This background matters because Gabriel presents Jesus as that promised Davidic king. Mary will bear a son who “will be great and will be called the Son of the Most High,” and God will give him “the throne of his father David” (Luke 1:31–33, ESV). The Most High is God; Jesus is the Son who receives David’s throne from him.
+This background matters because Gabriel presents Jesus as that promised Davidic king. Mary will bear a son who “will be great and will be called the Son of the Most High,” and God will give him “the throne of his father David” (Luke 1:31–33). The Most High is God; Jesus is the Son who receives David’s throne from him.
 
 ## Luke’s explanation of Jesus’ sonship
 
@@ -23,7 +23,7 @@ The word **therefore** gives Luke’s stated reason for the title in this scene.
 
 Luke 1:35 establishes birth-related sonship. It does not, by itself, say whether Jesus had a personal existence before conception. Trinitarian theology may read the verse as the eternal Son’s human conception; a Unitarian reading takes the stated conception as the basis of Sonship in Luke’s narrative. The verse itself settles neither wider pre-existence question.
 
-This reading does not reduce Jesus to an ordinary man. He is uniquely conceived, holy from birth, David’s promised heir, and the Saviour whom God provides. He is truly Mary’s son, descended from David “according to the flesh” (Romans 1:3, ESV), and truly God’s Son by divine origin and appointment. Conception, anointing, kingship, and resurrection together identify the human Messiah as God’s unique Son.
+This reading does not reduce Jesus to an ordinary man. He is uniquely conceived, holy from birth, David’s promised heir, and the Saviour whom God provides. He is truly Mary’s son, descended from David “according to the flesh” (Romans 1:3), and truly God’s Son by divine origin and appointment. Conception, anointing, kingship, and resurrection together identify the human Messiah as God’s unique Son.
 
 ## What “only Son” does—and does not—mean
 

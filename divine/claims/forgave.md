@@ -13,7 +13,7 @@ The LORD identifies himself as the ultimate source of pardon:
 >
 > “For **I will forgive their iniquity**, and **I will remember their sin no more**.” — Jeremiah 31:34 (ESV)
 
-Authorised servants nevertheless participate in distinct ways. After David confesses, Nathan says, “The LORD also has **put away your sin**” (2 Samuel 12:13, ESV). Under Torah, “the priest shall make **atonement** for him … and **he shall be forgiven**” (Leviticus 4:35; compare Leviticus 4:20,26,31). The LORD prescribes the sacrifice, the priest performs the rite, and the text states forgiveness as its result.
+Authorised servants nevertheless participate in distinct ways. After David confesses, Nathan says, “The LORD also has **put away your sin**” (2 Samuel 12:13). Under Torah, “the priest shall make **atonement** for him … and **he shall be forgiven**” (Leviticus 4:35; compare Leviticus 4:20,26,31). The LORD prescribes the sacrifice, the priest performs the rite, and the text states forgiveness as its result.
 
 The pattern preserves both source and agency.
 
@@ -101,7 +101,7 @@ This is relevant because Mark 2:10 names “the Son of Man”.
 
 John 5 supplies explicit source language. Jesus says that the Son “can **do nothing of his own accord**” (John 5:19), that the Father “has **given all judgment to the Son**” (John 5:22), “has **granted the Son also to have life in himself**” (John 5:26), and “has **given him authority to execute judgment**” (John 5:27). Jesus repeats, “I **can do nothing on my own**” (John 5:30).
 
-Acts confirms the pattern. God performs signs through Jesus (Acts 2:22). After raising him, God “**exalted him at his right hand as Leader and Savior, to give repentance to Israel and forgiveness of sins**” (Acts 5:30-31, ESV).
+Acts confirms the pattern. God performs signs through Jesus (Acts 2:22). After raising him, God “**exalted him at his right hand as Leader and Savior, to give repentance to Israel and forgiveness of sins**” (Acts 5:30-31).
 
 Daniel 7 gives a received-authority background to the title used in Mark 2. John 5 then explicitly identifies the Father as the source of the Son’s life-giving and judicial authority. Acts 2 identifies God as the source of Jesus’ works, while Acts 5 gives the exalted Jesus a God-given role in repentance and forgiveness. Together these passages provide stronger explicit support for received authority than Mark 2 provides for underived authority.
 

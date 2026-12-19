@@ -56,7 +56,7 @@ The New Testament calls Jesus “the first fruits” of those who have died (1 C
 
 ### Exalted Lord and Ruler
 
-After the resurrection, God exalted Jesus and granted him authority. Jesus says, “**All authority** has been given to me in heaven and on earth” (Matthew 28:18, ESV). Acts says, “God has made him both **Lord and Christ**, this Jesus whom you crucified” (Acts 2:36, WEB). He is head of the church (Ephesians 1:22; Colossians 1:18).
+After the resurrection, God exalted Jesus and granted him authority. Jesus says, “**All authority** has been given to me in heaven and on earth” (Matthew 28:18). Acts says, “God has made him both **Lord and Christ**, this Jesus whom you crucified” (Acts 2:36, WEB). He is head of the church (Ephesians 1:22; Colossians 1:18).
 
 The title *kyrios* can mean lord, master, or Lord; in the Greek Old Testament it also commonly renders the divine name YHWH. That range prevents a lexical shortcut in either direction. Calling Jesus *Lord* does not automatically deny divinity, nor does it automatically identify him as YHWH. Context must decide.
 
@@ -78,23 +78,23 @@ Daniel 7:13-14 supplies Old Testament background for the Son of Man receiving au
 
 Revelation 19:11-16 and 20:1-6 portray the returning Christ as warrior-king, the defeat of his enemies, Satan’s restraint, and a thousand-year reign. Christians differ over whether the thousand years is a future chronological period or symbolic apocalyptic imagery. The passage itself should not be made to settle that debate.
 
-John calls Jesus “the **Lamb of God**, who takes away the sin of the world” (John 1:29, ESV). His sacrificial role and royal role belong together in Christian proclamation. Revelation confirms the wider biblical hope of God’s victory; Daniel 7:13-14 and Psalm 110:1 provide earlier foundations for a human figure receiving rule at God’s right hand.
+John calls Jesus “the **Lamb of God**, who takes away the sin of the world” (John 1:29). His sacrificial role and royal role belong together in Christian proclamation. Revelation confirms the wider biblical hope of God’s victory; Daniel 7:13-14 and Psalm 110:1 provide earlier foundations for a human figure receiving rule at God’s right hand.
 
 ### Appointed Judge
 
-Jesus says that the Father “has given him authority to execute judgment, because he is **the Son of Man**” (John 5:27, ESV). Acts 17:31 says that God appointed a day to judge the world by a man whom he appointed, giving assurance by raising him from the dead. Acts 10:42 and 2 Corinthians 5:10 likewise identify Christ as judge of living and dead.
+Jesus says that the Father “has given him authority to execute judgment, because he is **the Son of Man**” (John 5:27). Acts 17:31 says that God appointed a day to judge the world by a man whom he appointed, giving assurance by raising him from the dead. Acts 10:42 and 2 Corinthians 5:10 likewise identify Christ as judge of living and dead.
 
 A Trinitarian may connect universal judgment with divine prerogative. The strongest counterpoint is that the Father expressly gives judgment to the Son. Delegated authority is compatible with a high Christology and so is not, by itself, proof of non-divinity. For the Unitarian reading, the appointment of the Son of Man is positive evidence that God judges through his Messiah.
 
 ### Renewed Creation
 
-Genesis opens with Eden, and humanity’s rebellion brings alienation and death (Genesis 2:15-17; 3:17-19). Psalm 110:1 provides the Old Testament pattern of the LORD placing the Messiah at his right hand. Paul describes the end when Christ delivers the kingdom to God the Father, “that God may be **all in all**” (1 Corinthians 15:24-28, ESV).
+Genesis opens with Eden, and humanity’s rebellion brings alienation and death (Genesis 2:15-17; 3:17-19). Psalm 110:1 provides the Old Testament pattern of the LORD placing the Messiah at his right hand. Paul describes the end when Christ delivers the kingdom to God the Father, “that God may be **all in all**” (1 Corinthians 15:24-28).
 
 Revelation 21:1-4 confirms the hope of renewed creation, where God dwells with his people and death is no more. The texts present Christ’s victorious service within God’s final purpose. They do not require the conclusion that Christ is identical with the God who receives the kingdom.
 
 ### Jesus and the One God
 
-Israel’s confession begins, “Hear, Israel: **Yahweh** is our God. Yahweh is one” (Deuteronomy 6:4, WEB). Jesus cites this confession as the foremost command (Mark 12:29). In John 17:3, Jesus calls the Father “the only true God” and identifies himself as the one sent by him. After his resurrection he says, “I am ascending to my Father and your Father, to my God and your God” (John 20:17, ESV).
+Israel’s confession begins, “Hear, Israel: **Yahweh** is our God. Yahweh is one” (Deuteronomy 6:4, WEB). Jesus cites this confession as the foremost command (Mark 12:29). In John 17:3, Jesus calls the Father “the only true God” and identifies himself as the one sent by him. After his resurrection he says, “I am ascending to my Father and your Father, to my God and your God” (John 20:17).
 
 Paul writes, “to us there is **one God, the Father** … and one Lord, Jesus Christ” (1 Corinthians 8:6, WEB). Unitarians, who are Christians, read these recurring distinctions as cumulative positive evidence that the one God is the Father and Jesus is God’s human Messiah. See [one God](shema/unitarianism.md#one-god) and [the Son of God and God the Son](index.md#son-of-god-vs-god-the-son).
 

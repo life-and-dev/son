@@ -98,7 +98,7 @@ Paul presents Christ’s death as God’s loving action for sinners and the Son�
 
 Scripture records God forgiving before the crucifixion (Isaiah 43:25; Daniel 9:19; Mark 2:5-12), and the New Testament presents the cross as God’s reconciling action in Christ (Romans 5:6-11; 2 Corinthians 5:18-19).
 
-In Romans 5, Paul says that **“Christ died for the ungodly”** and that believers were **“reconciled to God by the death of his Son”** (Romans 5:6,10, ESV). In 2 Corinthians 5, God is the reconciling agent: **“God was in Christ reconciling the world to himself”** (2 Corinthians 5:19). These statements establish divine initiative, Christ’s self-giving death, forgiveness, and restored relation.
+In Romans 5, Paul says that **“Christ died for the ungodly”** and that believers were **“reconciled to God by the death of his Son”** (Romans 5:6,10). In 2 Corinthians 5, God is the reconciling agent: **“God was in Christ reconciling the world to himself”** (2 Corinthians 5:19). These statements establish divine initiative, Christ’s self-giving death, forgiveness, and restored relation.
 
 Classical Trinitarians may understand reconciliation as the incarnate Son’s voluntary self-offering, preserving both God’s justice and mercy. Unitarians may understand it as God’s saving work through His obedient human Messiah. Both readings must account for the texts’ shared sequence: God acts in love, Christ dies and gives himself, believers receive reconciliation, and God raises Christ (Romans 5:8-11; Acts 2:22-24).
 
@@ -108,7 +108,7 @@ Reconciliation includes forgiveness but is broader than acquittal. It is restore
 
 Paul compares Adam’s disobedience and Christ’s obedience. Through Adam’s trespass, sin and death spread; through Christ, God’s grace and gift lead toward righteousness and life (Romans 5:12-19). The comparison identifies Christ as the obedient human representative through whom God’s grace addresses the consequences of sin.
 
-Romans 6 describes the believer’s participation in Christ’s death and life. Christ “died to sin, once for all,” and now “lives to God” (Romans 6:10, ESV). Believers are to consider themselves dead to sin and alive to God in Christ (Romans 6:11).
+Romans 6 describes the believer’s participation in Christ’s death and life. Christ “died to sin, once for all,” and now “lives to God” (Romans 6:10). Believers are to consider themselves dead to sin and alive to God in Christ (Romans 6:11).
 
 These passages establish the contrast between sin and death, Christ’s obedience and life, and God’s gracious gift of righteousness. They should be read with the covenant sayings, which identify Jesus’ blood with the new covenant and forgiveness (Matthew 26:28; Luke 22:20).
 
@@ -158,7 +158,7 @@ Other New Testament passages state the result in complementary terms. Believers 
 
 ## The aspects of the redemption
 
-The New Testament uses ransom and redemption language to describe liberation through Christ’s death. Peter says believers were ransomed from futile ways **“with the precious blood of Christ”** (1 Peter 1:18-19, ESV). John calls Christ the propitiation for sins and says God sent His Son so that believers might live through him (1 John 2:2; 4:9-10).
+The New Testament uses ransom and redemption language to describe liberation through Christ’s death. Peter says believers were ransomed from futile ways **“with the precious blood of Christ”** (1 Peter 1:18-19). John calls Christ the propitiation for sins and says God sent His Son so that believers might live through him (1 John 2:2; 4:9-10).
 
 These passages identify God’s love, the Son’s sending and self-giving, Christ’s blood, forgiveness, and the liberation of believers. Their imagery belongs alongside reconciliation, covenant, cleansing, victory over sin, and adoption.
 
@@ -176,9 +176,9 @@ Classical Trinitarians can understand the Son’s voluntary self-offering as div
 
 ### Adoption by God
 
-God adopts believers as His children and makes them heirs of His promise. Paul says that God sent His Son, “born of woman, born under the law, to redeem those who were under the law, so that we might receive adoption as sons” (Galatians 4:4-5, ESV). He also says that believers have “redemption, the forgiveness of sins” in the beloved Son (Colossians 1:13-14).
+God adopts believers as His children and makes them heirs of His promise. Paul says that God sent His Son, “born of woman, born under the law, to redeem those who were under the law, so that we might receive adoption as sons” (Galatians 4:4-5). He also says that believers have “redemption, the forgiveness of sins” in the beloved Son (Colossians 1:13-14).
 
-Ephesians joins redemption and forgiveness to Christ’s blood: “In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace” (Ephesians 1:7, ESV). These texts establish God’s grace, Christ’s redemptive death, forgiveness, and adoption.
+Ephesians joins redemption and forgiveness to Christ’s blood: “In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace” (Ephesians 1:7). These texts establish God’s grace, Christ’s redemptive death, forgiveness, and adoption.
 
 The result is restored belonging: God sends His Son, forgives sins through Christ, and gives believers the Spirit of His Son as children and heirs (Galatians 4:4-7).
 

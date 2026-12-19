@@ -8,13 +8,13 @@ This article argues a Unitarian case. Daniel 3 does not identify the fourth figu
 
 Before the furnace is heated, Shadrach, Meshach, and Abednego confess that their God is able to deliver them. They also refuse to make their obedience conditional on rescue: “But if not,” they will not serve Nebuchadnezzar’s gods or worship his image (Daniel 3:16-18). The story therefore centres on the God of Israel, the servants’ faithfulness, and God’s power to save.
 
-After the men are thrown in, Nebuchadnezzar sees four men walking unharmed. He says, “the appearance of the fourth is like **a son of the gods**” (Daniel 3:25, ESV). Daniel 2:4b-7:28 is written in Aramaic. The phrase *lebar-’elahin* means “like a son of the gods” or “like a divine being” in this pagan king’s speech, not “the Son of God” as a narrator’s Christian identification. The [Daniel 3:25 interlinear](https://biblehub.com/interlinear/daniel/3-25.htm) displays the wording. It names neither Jesus nor Messiah.
+After the men are thrown in, Nebuchadnezzar sees four men walking unharmed. He says, “the appearance of the fourth is like **a son of the gods**” (Daniel 3:25). Daniel 2:4b-7:28 is written in Aramaic. The phrase *lebar-’elahin* means “like a son of the gods” or “like a divine being” in this pagan king’s speech, not “the Son of God” as a narrator’s Christian identification. The [Daniel 3:25 interlinear](https://biblehub.com/interlinear/daniel/3-25.htm) displays the wording. It names neither Jesus nor Messiah.
 
 Nebuchadnezzar is the only speaker who describes the fourth figure. His comparison reflects Babylonian religious language and should not be made to say more than the king says.
 
 ## The Chapter’s Identification
 
-Nebuchadnezzar later says that God “sent his **angel** and delivered his servants” (Daniel 3:28, ESV). This is again the king’s speech, not a separate narrator identification. The [Daniel 3:28 interlinear](https://biblehub.com/interlinear/daniel/3-28.htm) displays *mal’akeh*, “his angel.” The same speaker who compared the fourth figure to a divine being now credits Israel’s God with sending his angel.
+Nebuchadnezzar later says that God “sent his **angel** and delivered his servants” (Daniel 3:28). This is again the king’s speech, not a separate narrator identification. The [Daniel 3:28 interlinear](https://biblehub.com/interlinear/daniel/3-28.htm) displays *mal’akeh*, “his angel.” The same speaker who compared the fourth figure to a divine being now credits Israel’s God with sending his angel.
 
 The verse does not name Jesus, Messiah, God Almighty, or God the Father. Nor does **angel** by itself make a later Christophany inference impossible. A Trinitarian reader may infer that the pre-incarnate Son appeared as God’s messenger, but Daniel 3 neither makes that textual identification nor excludes it as a later theological inference.
 

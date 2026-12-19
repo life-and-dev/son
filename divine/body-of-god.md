@@ -67,11 +67,11 @@ Ancient witnesses differ between “the church of **God**” and “the church o
 
 ### God and Jesus in Acts
 
-Acts repeatedly identifies who died and who raised him. Jesus is “a man attested to you by God”; lawless men crucify and kill him; “God raised him up” (Acts 2:22–24, ESV). God then makes this Jesus “both Lord and Christ” (Acts 2:36). Peter later says, “The God of our fathers raised Jesus, whom you killed by hanging him on a tree” and exalted him as Savior (Acts 5:30–31, ESV). God anointed Jesus of Nazareth with the Holy Spirit and power (Acts 10:38).
+Acts repeatedly identifies who died and who raised him. Jesus is “a man attested to you by God”; lawless men crucify and kill him; “God raised him up” (Acts 2:22–24). God then makes this Jesus “both Lord and Christ” (Acts 2:36). Peter later says, “The God of our fathers raised Jesus, whom you killed by hanging him on a tree” and exalted him as Savior (Acts 5:30–31). God anointed Jesus of Nazareth with the Holy Spirit and power (Acts 10:38).
 
 These are not merely statements that Jesus differs from the Father. Mainstream Trinity already affirms that difference. They form a positive agency pattern: the one God empowers, raises, exalts, and saves through the human Messiah. Within Acts, “his own [Son]” therefore has an available referent, and the church’s purchase can be God’s act accomplished through Jesus’ blood.
 
-Other New Testament writers speak more explicitly. God put Christ forward “as a propitiation by his blood” (Romans 3:25, ESV). Christ “offered himself without blemish to God” (Hebrews 9:14, ESV). In Revelation the slain Lamb’s blood ransoms people “for God” (Revelation 5:9, ESV). The blood belongs to Christ; the saving plan, acceptance, and redeemed people belong to God.
+Other New Testament writers speak more explicitly. God put Christ forward “as a propitiation by his blood” (Romans 3:25). Christ “offered himself without blemish to God” (Hebrews 9:14). In Revelation the slain Lamb’s blood ransoms people “for God” (Revelation 5:9). The blood belongs to Christ; the saving plan, acceptance, and redeemed people belong to God.
 
 ## Philippians 2:6-8 (Form Of God, Likeness of Men)
 
