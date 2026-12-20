@@ -229,6 +229,18 @@ Colossians uses the concept of being physically absent "in the flesh" (Colossian
 
 Likewise, Christ is physically absent "bodily", yet because the disciples ["have been filled" by this knowledge](#context-is-not-about-incarnation), they are equiped to be [the body of Christ](https://kingdom.ofgod.info/christ/body) (1 Corinthians 12:27; Ephesians 4:1-16).
 
+### Credibility of Colossians
+
+Paul would not have contradicted himself in his own book.
+
+> To the saints and faithful brothers in Christ at Colossae:
+>
+> Grace to you and peace from **God our Father**. We always thank **God, the Father of our Lord Jesus Christ**, when we pray for you,
+>
+> — Colossians 1:2-3 (ESV)
+
+The book introduce "God the Father" as a [distinct person](../human/distinct.md) from "our Lord Jesus Christ". This shows that Jesus is not *an extension, avatar or a part* of God. The relationship is "Father of...". If Christ's relationship is unique, then Paul should not have used familiar "father"-language which in all cultures are understood to be a **distinct person with his own distinct body, will and spirit**. Paul did not resort to special pleadings or describe this special relationship in any other way in any of his books.
+
 ## 1 Timothy 3:16 (God Manifested In Flesh)
 
 The KJV and NKJV reads:
