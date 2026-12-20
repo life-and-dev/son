@@ -162,11 +162,9 @@ Whichever, way you choose to interpret Philippians 2:6-8, it still shows that "d
 
 The context shows that the "Whom" refers to God, because it distinctly mention "the kingdom of the Son of His love". Since Jesus did not had a son, this could only refer to God the Father. However, the Bible is clear the Jesus was crucified and this is used as evidence that *the blood of Jesus is God's own blood*.
 
-However, this is a textual additional added in the medieval times, absent from earlier more reliable manuscripts.
+However, this is a textual additional added in the medieval times. [The phrase “through his blood” is **absent from earlier more reliable manuscripts**.](https://classic.net.bible.org/verse.php/verse.php?book=Col&chapter=1&tab=commentaries&verse=14&)
 
-> tc διὰ τοῦ αἵματος αὐτοῦ (dia tou {aimato" autou, “through his blood”) is read at this juncture by several minuscule mss (614 630 1505 2464 al) as well as a few, mostly secondary, versional and patristic witnesses... **the testimony on behalf of the shorter reading is quite overwhelming**: {א A B C D F G Ψ 075 0150 6 33 1739 1881 Ï latt co as well as several other versions and fathers}. — [NETBible Commentary](https://classic.net.bible.org/verse.php/verse.php?book=Col&chapter=1&tab=commentaries&verse=14&)
-
-In other words, the phrase “through his blood” is absent from the earliest and most reliable manuscripts. The following table summarizes the evidence:
+The following table summarizes the evidence:
 
 | Manuscript                        | Approximate date | “Through his blood”   |
 | --------------------------------- | ---------------- | --------------------- |
@@ -176,13 +174,11 @@ In other words, the phrase “through his blood” is absent from the earliest a
 | Codex Alexandrinus (A)            | AD 400–440       | Absent                |
 | Later Greek minuscule manuscripts | Mainly medieval  | Present in a minority |
 
-The NET Bible's textual apparatus confirms that the evidence for the shorter reading is overwhelming.
-
 Why do scholars consider the shorter reading original?
 
 - Earlier evidence: The oldest important Greek witnesses omit the phrase.
 - Broad agreement: Manuscripts from different textual traditions support the shorter reading.
-- Likely scribal addition: Ephesians 1:7 contains the exact phrase. A copyist may have added it to Colossians 1:14 to harmonize the two passages.
+- Likely scribal addition: Ephesians 1:7 contains the exact phrase but in a different context. A copyist may have added it to Colossians 1:14 in error.
 - No obvious reason for removal: If Paul originally wrote “through his blood,” it is difficult to explain why so many independent manuscript traditions would omit it.
 
 That wording is firmly supported by Greek manuscript evidence. This is also why **modern translations such as the ESV, NIV, NASB and LSB omit the phrase** in Colossians 1:14.
@@ -207,19 +203,17 @@ The [Greek preposition ἐν](https://word.ofgod.info/semantics/en) commonly tra
 
 God's presence was not limited to Jesus' human body. A better translation might be "with" meaning to support Jesus.
 
-### Adressing the word "God"
+### Context is not about Incarnation
 
 Paul did not use the word "God" in Colossians 2:9. The Greek *theotēs* (θειότης) means **deity**. [Thayer’s entry for *theotēs*](https://biblehub.com/greek/2320.htm) glosses it as “deity” and “the state of being God.” Thayer distinguishes it from *theiotēs*, treating the difference as essence in contrast to quality or attribute. For example the ESV reads:
 
 > “For *in* him the whole fullness of **deity** dwells bodily.” — Colossians 2:9 (ESV)
 
-### Context is not about Incarnation
+The Legacy Standard Bible is a relatively literal translation of the Greek text and also render "deity" instead of "God":
 
-The Legacy Standard Bible is a relatively literal translation of the Greek text:
-
-> For **I want you to understand** how great a struggle I have on your behalf and for those who are at Laodicea, and for all those who have **not seen my face in the flesh**, so that their hearts may be encouraged, having been held together in love, even unto all the wealth of **the full assurance of understanding**, unto **the full knowledge of God’s mystery**, *that is,* Christ *Himself,* in whom are hidden all the treasures of **wisdom and knowledge**. I say this so that no one will delude you with persuasive argument. For even though I am **absent in body**, nevertheless **I am with you** in spirit, rejoicing to see your good order and the stability of your faith in Christ.
+> For **I want you to understand** how great a struggle I have on your behalf and for those who are at Laodicea, and for all those who have **not seen my face in the flesh**, so that their hearts may be encouraged, having been held together in love, even unto all the wealth of **the full assurance of understanding**, unto **the full knowledge of God’s mystery**, *that is,* Christ *Himself,* in whom are hidden all the treasures of **wisdom and knowledge**. I say this so that no one will delude you with persuasive argument. For even though I am absent in body, nevertheless I am with you in spirit, rejoicing to see your good order and the stability of your faith in Christ.
 >
-> Therefore as you received Christ Jesus the Lord, so **walk *in [by]* him**, having been firmly rooted and being built up *in [by]* him, and having been established *in [by]* your faith—just as you were instructed—and abounding with thanksgiving.
+> Therefore as you received Christ Jesus the Lord, so **walk *in [with]* him**, having been firmly rooted and being built up *in [by]* him, and having been established *in [by]* your faith—just as you were instructed—and abounding with thanksgiving.
 >
 > See to it that no one takes you captive through **philosophy** and **empty deception**, according to the **tradition of men**, according to the **elementary principles of the world**, and not according to Christ. For *in [by]* him **all the fullness of Deity dwells bodily**, and *in [by]* him **you have been filled**, who is the head over all rule and authority;
 >
@@ -227,7 +221,13 @@ The Legacy Standard Bible is a relatively literal translation of the Greek text:
 
 As highlighted above, the context is about understanding, knowledge, wisdom in contrast to [philosophy](../trinity/development.md), [deception](texts.md), [tradition of men](../trinity.md), elementary principles of the world. In this setting "all the fullness of Deity" refers to **all the divine knowledge and wisdom**.
 
-A second theme is the concept of being physically absent "in the flesh" (Colossians 2:1), yet Paul is "with them in spirit" (Colossians 2:5). Likewise, Christ is physically absent "bodily", yet because the disciples "have been filled" by this knowledge, they are equiped to be [the body of Christ](https://kingdom.ofgod.info/christ/body) (1 Corinthians 12:27; Ephesians 4:1-16).
+### Walking "in" Christ
+
+Colossians uses the concept of being physically absent "in the flesh" (Colossians 2:1), yet Paul is "with them in spirit" (Colossians 2:5).
+
+> For even though **I am absent in body**, nevertheless **I am with you in spirit**, rejoicing to see your good order and the stability of your faith in Christ. Therefore as you **received Christ Jesus the Lord**, so **walk *in [by]* him** — Colossians 2:5-6 (LSB)
+
+Likewise, Christ is physically absent "bodily", yet because the disciples ["have been filled" by this knowledge](#context-is-not-about-incarnation), they are equiped to be [the body of Christ](https://kingdom.ofgod.info/christ/body) (1 Corinthians 12:27; Ephesians 4:1-16).
 
 ## 1 Timothy 3:16 (God Manifested In Flesh)
 
