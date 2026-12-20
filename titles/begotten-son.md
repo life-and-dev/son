@@ -1,3 +1,8 @@
+---
+description: A biblical study of “only begotten” in references to Jesus, the Greek term monogenēs, and how the phrase relates to other sons of God.
+keywords: only begotten Son, monogenēs meaning, Jesus Son of God, John 1:14, John 3:16, biblical sonship, Isaac only begotten son
+---
+
 # Only Begotten Son
 
 Some Bible translations like the KJV state that Jesus is the "only begotten Son of the Father":
