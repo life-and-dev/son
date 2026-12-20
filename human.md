@@ -5,7 +5,7 @@ keywords: Jesus humanity, human Messiah, Son of Man, last Adam, mediator, two na
 
 # Is Jesus Human?
 
-For centuries, a core tenet of mainstream Christianity has been that Jesus Christ is *[fully God and fully man](../nature.md)*. Trinitarians therefore affirm Jesus’s full humanity. The question is not whether Scripture presents him as human, but whether it presents the Messiah as **human only** or as **one person with both human and divine natures**.
+For centuries, a core tenet of mainstream Christianity has been that Jesus Christ is *[fully God and fully man](dual-nature.md)*. Trinitarians therefore affirm Jesus’s full humanity. The question is not whether Scripture presents him as human, but whether it presents the Messiah as **human only** or as **one person with both human and divine natures**.
 
 ## Messianic Expectation
 
@@ -57,7 +57,7 @@ Rather than explaining incarnation, Paul teaches that Jesus was born:
 
 ### Jesus Was Born Human
 
-In the passages examined here, no apostle explicitly claims that [Jesus was an angel](../title/son-as-angel.md) or a [divine being](../title/son-as-god.md). Jesus has a human genealogy in Matthew 1:1-17 and Luke 3:23-38. These genealogies present him within human descent without explaining a hybrid human nature.
+In the passages examined here, no apostle explicitly claims that [Jesus was an angel](titles/son-as-angel.md) or a [divine being](titles/son-of-god.md). Jesus has a human genealogy in Matthew 1:1-17 and Luke 3:23-38. These genealogies present him within human descent without explaining a hybrid human nature.
 
 > The book of **the genealogy of Jesus Christ, the son of David, the son of Abraham**.
 >
@@ -119,7 +119,7 @@ These passages establish the article’s humanity evidence. The next question is
 
 ## Pre-existence Claims
 
-However, many would disagree that Jesus existed only from his birth. [Several scriptures are interpreted as claiming pre-existence](divine/claims/preexistence.md), but none of them explicitly say that Jesus pre-existed.
+However, many would disagree that Jesus existed only from his birth. [Several scriptures are interpreted as claiming pre-existence](divine/preexistance.md), but none of them explicitly say that Jesus pre-existed.
 
 For example:
 
@@ -163,7 +163,7 @@ These sender, prayer, and worship relations provide a second line of evidence. T
 
 ### Baptism of Jesus
 
-[Jesus received John’s baptism](baptized.md). John’s ministry is called a **baptism of repentance**. The act should not be used as a simple proof that Jesus personally repented. It may be read as his obedience and solidarity within Israel’s human calling.
+[Jesus received John’s baptism](human/baptized.md). John’s ministry is called a **baptism of repentance**. The act should not be used as a simple proof that Jesus personally repented. It may be read as his obedience and solidarity within Israel’s human calling.
 
 > “John baptized with the **baptism of repentance**, telling the people to believe in the one who was to come after him.” — Acts 19:4 (ESV)
 
@@ -183,7 +183,7 @@ Again Peter did not tell anyone that Jesus became God, yet 5000 were saved.
 
 Stephen testified before his death:
 
-> And he said, “Behold, I see the heavens opened, and [the Son of **Man**](title/son-of-man.md) standing at the right hand of God.” — Acts 7:56 (ESV)
+> And he said, “Behold, I see the heavens opened, and [the Son of **Man**](titles/son-of-man.md) standing at the right hand of God.” — Acts 7:56 (ESV)
 
 > Of this **man’s offspring** God has brought to Israel a Savior, Jesus, as He promised. — Acts 13:23 (ESV)
 
@@ -223,7 +223,7 @@ The passages personally predicate death of Jesus while presenting him as a man, 
 
 and
 
-> For there is **[one God](../shema.md)**, and there is one mediator between God and men, **the man** Christ Jesus, who gave himself as a ransom for all, which is the testimony given at the proper time. For this I was appointed a preacher and an apostle (I am telling the truth, I am not lying), a teacher of the Gentiles in faith and truth. — 1 Timothy 2:5-7 (ESV)
+> For there is **[one God](shema.md)**, and there is one mediator between God and men, **the man** Christ Jesus, who gave himself as a ransom for all, which is the testimony given at the proper time. For this I was appointed a preacher and an apostle (I am telling the truth, I am not lying), a teacher of the Gentiles in faith and truth. — 1 Timothy 2:5-7 (ESV)
 
 The author of Hebrews links sharing "flesh and blood" with death in fulfilling the sacrificial requirements:
 
@@ -245,7 +245,7 @@ The apostle Paul presents Christ’s death as essential for our sins:
 
 God is described as immortal, whereas the New Testament personally says that Christ died.
 
-[Trinitarian theology](../trinity.md) distinguishes Jesus’s divine nature, which does not die, from his human nature, in which he died. However, the texts quoted here explicitly predicate death of Christ. It do not set out that division between two named natures and an explanation of Jesus' *dual nature* is nowhere to be found in the Bible.
+[Trinitarian theology](trinity.md) distinguishes Jesus’s divine nature, which does not die, from his human nature, in which he died. However, the texts quoted here explicitly predicate death of Christ. It do not set out that division between two named natures and an explanation of Jesus' *dual nature* is nowhere to be found in the Bible.
 
 #### Evidence: Christ’s Death and God’s Immortality
 
@@ -341,11 +341,11 @@ The idea of Jesus being God presents several logical problems:
 * If Jesus was God Almighty who limited Himself to take on a human form, then there would have been no god to maintain the universe while Jesus was in his limited human form.
 * If Jesus was partially God and partially human, then he would only partially die too, meaning his death would have been fake which implies his sacrifice too would be fake.
 * If Jesus was God's avatar, then he would not have really suffered anything. God would not have given up anything which means nothing was sacrificed.
-* If Jesus was a divine being separate from God who reincarnated to become a human, then this would imply the existence of [two competing gods which contradicts many scriptures](../shema.md).
+* If Jesus was a divine being separate from God who reincarnated to become a human, then this would imply the existence of [two competing gods which contradicts many scriptures](shema.md).
 
 The standard two-nature claim attempt to resolve this paradox. It holds that the one person, the Son, is fully divine and fully human. It qualifies apparently opposite predicates as belonging according to his divine or human nature.
 
-Scripture personally predicates [birth](#jesus-was-born-human), [development](#natural-human-life), [learning](limitations.md#jesus-is-teachable), [limited knowledge](limitations.md#jesus-does-not-know-everything), [obedience](#baptism-of-jesus), [temptation](temptations.md#the-biblical-account), [death](#evidence-jesus-died), [resurrection](#evidence-resurrection-and-exaltation), and [the fact that Jesus has a God](#evidence-risen-jesus-calls-god-his-god). It **never names separate divine-Jesus and human-Jesus subjects** or assigns these predicates to two natures.
+Scripture personally predicates [birth](#jesus-was-born-human), [development](#natural-human-life), [learning](human/limitations.md#jesus-is-teachable), [limited knowledge](human/limitations.md#jesus-does-not-know-everything), [obedience](#baptism-of-jesus), [temptation](human/temptations.md#the-biblical-account), [death](#evidence-jesus-died), [resurrection](#evidence-resurrection-and-exaltation), and [the fact that Jesus has a God](#evidence-risen-jesus-calls-god-his-god). It **never names separate divine-Jesus and human-Jesus subjects** or assigns these predicates to two natures.
 
 **A nature is not a separate person**: if one personal subject bears both predicate sets, the **same** Son is:
 

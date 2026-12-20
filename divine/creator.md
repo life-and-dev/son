@@ -5,7 +5,7 @@ keywords: Jesus creator, biblical creation, Christology, Genesis 1, Colossians 1
 
 # The Creator
 
-God is Creator, and [there is only one God](../../shema.md). Therefore, [if Jesus is God](../../title/son-as-god.md), he must be the Creator. Do biblical creation texts really identify Jesus as Creator?
+God is Creator, and [there is only one God](../shema.md). Therefore, [if Jesus is God](../titles/son-of-god.md), he must be the Creator. Do biblical creation texts really identify Jesus as Creator?
 
 ## God as Creator
 
@@ -80,7 +80,7 @@ Therefore, some interpretations are:
 
 ## John 1
 
-Some readers [identify Jesus with God in John 1 because they assume that Jesus is "the Word"](../../title/word.md). In many English translations, the references to God, the Word, and Jesus are closely connected. This can give the impression that they are the same and that Jesus is the Creator.
+Some readers [identify Jesus with God in John 1 because they assume that Jesus is "the Word"](../titles/word.md). In many English translations, the references to God, the Word, and Jesus are closely connected. This can give the impression that they are the same and that Jesus is the Creator.
 
 ## Acts 3:14-15 (Author of Life)
 
@@ -221,7 +221,7 @@ Some argue that the Father acted as architect and enabled Jesus to do the work. 
 
 > He *[God the Father]* has delivered us from [the power of darkness](https://kingdom.ofgod.info/darkness) and conveyed us into [the kingdom](https://kingdom.ofgod.info) of the Son of His love, in whom we have *[redemption through his blood](body-of-god.md#colossians-114-through-his-blood)*, the [forgiveness](https://word.ofgod.info/terms/forgiveness) of sins.
 >
-> He is the [image](https://biblehub.com/greek/1504.htm) of [the invisible God](https://ofgod.info/appearance), [the firstborn](../divine/firstborn.md) *over* all creation. **For by him all things were created that are in [heaven](https://word.ofgod.info/terms/heaven) and that are on earth, visible and invisible, whether thrones or dominions or principalities or powers. All things were created through him and for him.** And he is before all things, and in him all things consist. And he is the head of [the body](https://kingdom.ofgod.info/christ/body), [the church](https://church.ofgod.info), who is the beginning, [the firstborn](../divine/firstborn.md) from the dead, that in all things he may have the preeminence.
+> He is the [image](https://biblehub.com/greek/1504.htm) of [the invisible God](https://ofgod.info/appearance), [the firstborn](../titles/firstborn.md) *over* all creation. **For by him all things were created that are in [heaven](https://word.ofgod.info/terms/heaven) and that are on earth, visible and invisible, whether thrones or dominions or principalities or powers. All things were created through him and for him.** And he is before all things, and in him all things consist. And he is the head of [the body](https://kingdom.ofgod.info/christ/body), [the church](https://church.ofgod.info), who is the beginning, [the firstborn](../titles/firstborn.md) from the dead, that in all things he may have the preeminence.
 >
 > For it pleased [the Father](https://ofgod.info) that in him all the fullness should dwell, and by him to reconcile all things to himself, by him, whether things on earth or things in [heaven](https://word.ofgod.info/terms/heaven), having made peace through the blood of his [cross](https://kingdom.ofgod.info/christ/crucifixion).
 >
@@ -284,7 +284,7 @@ Paul introduces this passage by saying that God the Father rescued believers fro
 1. The context of Colossians 1:13-14 is **about redemption, not creation**. Likewise, subsequent context Colossians 1:21-22 are also redemptive. What would flow more naturally from redemption (Christ saving us from sin) is the doctrine of the church instead of creation theory. According to Sean, **most scholars generally agree that Colossians 1:15-20 were an insertion**. If one reads Colossians 1:1-14 and then skips to verse 21 and continue, the text reads smoothly with no breaks or discontinuality. Scholars are debating whether Paul wrote the inserted the Colossians 1:15-20 poetic unit in the text. *It is possible that he cited it from somewhere else.*
 2. The word Greek word [eikón](https://biblehub.com/greek/1504.htm) translated as "image" in Colossians 1:15 is similiar to the English word icon, which means to **resemble** something. This verse disprove that Jesus is God because it means that he only resembled God.
 3. Biblically to be made in the image of God is **to be human** (Genesis 1:26-27). The bible does not mention some angelic being been created in His image. **Nobody believes Jesus was a human at Creation.** Colossians 1:16 is therefore not speaking about something that happened at the Creation but something that happened during or after Jesus human life.
-4. [Firstborn](../divine/firstborn.md) of some class, means to be the most the first or most important in that class. For example, **Jesus was not the first human being been born** of creation.
+4. [Firstborn](../titles/firstborn.md) of some class, means to be the most the first or most important in that class. For example, **Jesus was not the first human being been born** of creation.
 5. As seen [above](#colossians-1), if "in him" is the correct phrase to use in Colossians 1:16, it changes the meaning from *"Jesus is the Creator"* to *"being in Jesus Church/Kingdom"*.
 6. Paul mentions at verse 18 that Christ is the "head of the body of the Church". If this was about Creation it meant *the Church was the entire universe*.
 7. **Second Creator** contradicts clear exclusive statements (Isaiah 44:24). The same "all things" phrase are used in both passages.
@@ -354,7 +354,7 @@ Under this interpretation, appointing the Son as “heir of all things” distin
 
 > Then I saw another **mighty angel coming down from heaven**, wrapped in a cloud, with a rainbow over his head, and **his face was like the sun**, and his legs like pillars of fire. He had a little scroll open in his hand. And he set his right foot on the sea, and his left foot on the land, and called out with a loud voice, like **a lion** roaring... And **the angel** whom I saw standing on the sea and on the land... **Who lives forever and ever, Who created heaven and what is in it, the earth and what is in it, and the sea and what is in it**, that there would be no more delay. — Revelation 10:1-3,5-6 (ESV)
 
-Some scholars connect the descriptions of this “mighty angel” with Jesus. They therefore infer that [Jesus, as “the angel of the LORD”](../../title/son-as-angel.md), created the world.
+Some scholars connect the descriptions of this “mighty angel” with Jesus. They therefore infer that [Jesus, as “the angel of the LORD”](../titles/son-as-angel.md), created the world.
 
 However, the angel “raised his right hand to heaven and swore by Him” who lives for ever. This changes the subject from the angel to God, who lives for ever. Therefore, this passage does not explicitly state that the angel created the world.
 

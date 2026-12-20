@@ -134,7 +134,7 @@ The Babylonians called divine beings "son of the gods" for example:
 
 Note, this does not mean they saw Jesus among Daniel's friends.  As already mentioned above, the title "son of God" is not unique to only Jesus. The Babilonians more likely meant "son of the gods" is some divine being they cannot explain which could potentially be any angelic being.
 
-[Trinitarians](trinity.md) too believe that only a divine being can be called "the Son of God" and use this reasoning as evidence that [Jesus is divine](son-as-divine.md).
+[Trinitarians](../trinity.md) too believe that only a divine being can be called "the Son of God" and use this reasoning as evidence that [Jesus is divine](son-of-god.md).
 
 ## Christ
 

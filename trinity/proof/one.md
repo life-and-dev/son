@@ -72,7 +72,7 @@ The setting is the sheep's safety. No one can take them from Jesus's hand or the
 
 The Trinitarian creed also distinguish the Father and Son as persons. Their claim is that the distinct persons share one divine being or essence, not that God is composite or made of three parts (partialism) or that the Father is the Son (modalism).
 
-The disagreement is therefore not whether Father and Son are the same person, but whether their unity identifies Jesus as sharing the Father's deity. John 10:30 itself states unity, but this unity was never defined as a shared deity. In the context of John 14-17 Jesus made it clear that [this unity means shared life, truth, authority, mission, love, glory and witness](../jesus-relationships.md).
+The disagreement is therefore not whether Father and Son are the same person, but whether their unity identifies Jesus as sharing the Father's deity. John 10:30 itself states unity, but this unity was never defined as a shared deity. In the context of John 14-17 Jesus made it clear that [this unity means shared life, truth, authority, mission, love, glory and witness](../../shema/jesus-relationships.md).
 
 John 17 gives readers Jesus's own comparison. He prays that the disciples **ἵνα ... ἓν ὦσιν** (“that ... they may be one”), “just as we are one”, **καθὼς ἡμεῖς ἕν**, and that they may be perfected **εἰς ἕν** (“into one”) (John 17:11,21-23). The [SBL Greek text provides the full context](https://www.stepbible.org/?q=version=SBLG%7Creference=John.17.11,21-23).
 

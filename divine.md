@@ -129,7 +129,7 @@ Mark 1:1 introduces Jesus as ["the Son of God"](titles/son-of-god.md) which impl
 
 Luke 1:26-35 mentions a human son that Mary would give birth to. Gabriel is silent about the divinity of this son.
 
-Trinitarians commonly define [“the Word”](word.md) in John 1 as the pre-existent Son who became flesh by incarnation. Unitarian readings understand "the word" is commonly used through the book of John and the Gospels as God's inspired speech: teaching, command or prophecies. In the context of John 1 it would be God's promised salvation realised in Jesus. John 1:18, which distinguishes the unseen God from the one who makes him known, is part of that dispute.
+Trinitarians commonly define [“the Word”](titles/word.md) in John 1 as the pre-existent Son who became flesh by incarnation. Unitarian readings understand "the word" is commonly used through the book of John and the Gospels as God's inspired speech: teaching, command or prophecies. In the context of John 1 it would be God's promised salvation realised in Jesus. John 1:18, which distinguishes the unseen God from the one who makes him known, is part of that dispute.
 
 Paul also introduces the Son as a human Christ that fulfilled the prophecies (God's word):
 
@@ -155,7 +155,7 @@ The other authors also introduce Jesus [distinct from God](human/distinct.md), f
 
 The phrase "***a*** son of man" refers to any general human throughout the Hebrew Old Testament, for example Numbers 23:19; Job 25:6, 35:8; Psalms 146:3; Jeremiah 49:18,33; Ezekiel 2:1,3,6,8; Daniel 8:17
 
-But "***the*** Son of Man" refers to the prophesied [Christ](https://kingdom.ofgod/christ). "Man" refers to "Adam" (Genesis 1:27; 2:7-8,15-23) and [God gave His word](word.md) in Genesis 3:15 on what the Christ as "the woman's offspring" will accomplish. This term is also used in Daniel 7:13 in his prophecy about Christ. This highlights that the Jews expected [a human Christ](human.md) with real human [limitations](human/limitations.md). Throughout the Gospels Jesus repeatedly referred to himself as "***the*** Son of Man" (Matthew 13:41), which identifies him with the prophesied **man** (Matthew 16:27-28; 24:37-44; Luke 17:22-30).
+But "***the*** Son of Man" refers to the prophesied [Christ](https://kingdom.ofgod/christ). "Man" refers to "Adam" (Genesis 1:27; 2:7-8,15-23) and [God gave His word](titles/word.md) in Genesis 3:15 on what the Christ as "the woman's offspring" will accomplish. This term is also used in Daniel 7:13 in his prophecy about Christ. This highlights that the Jews expected [a human Christ](human.md) with real human [limitations](human/limitations.md). Throughout the Gospels Jesus repeatedly referred to himself as "***the*** Son of Man" (Matthew 13:41), which identifies him with the prophesied **man** (Matthew 16:27-28; 24:37-44; Luke 17:22-30).
 
 The phrase "God as the Son" does not exist in the Bible. However, many have identified Jesus as "the Son of God", for example:
 
@@ -198,7 +198,7 @@ Instead:
 * Jesus said that [he has a God](https://eternal.family.net.za/god/son/essence/not-god#jesus-has-a-god) (John 20:17)
 * Jesus [prayed](https://kingdom.ofgod.info/life/prayer) to [his God](https://eternal.family.net.za/god/son/essence/not-god#jesus-has-a-god) (Matthew 5:45-6:9, 26:39, 42, 53; Luke 6:12; John 11:41, 17:1)
 
-The term ["only-begotten son"](titles/son-of-god.md) comes from the Greek words [monos](https://biblehub.com/greek/3441.htm) (alone) and [genos](https://biblehub.com/greek/1085.htm) (offspring) which could technically mean "the only offspring of God". Jesus was not just another ["son of God"](title/sons-of-god.md) like Adam, Israel and many others. Jesus was "the only-begotten son of God" (John 1:14; 3:16 (KJV); 1 John 4:9 (KJV)) which implies he must have inherited something directly from God at his conception. This is significant because:
+The term ["only-begotten son"](titles/son-of-god.md) comes from the Greek words [monos](https://biblehub.com/greek/3441.htm) (alone) and [genos](https://biblehub.com/greek/1085.htm) (offspring) which could technically mean "the only offspring of God". Jesus was not just another ["son of God"](titles/sons-of-god.md) like Adam, Israel and many others. Jesus was "the only-begotten son of God" (John 1:14; 3:16 (KJV); 1 John 4:9 (KJV)) which implies he must have inherited something directly from God at his conception. This is significant because:
 
 * It means Jesus did not inherit sin from Adam (1 Peter 2:22; Hebrews 4:15; 1 John 3:5), because his Father was God Himself.
 * It means Jesus accurately represented the Father (John 8:19,55) as His Son, unlike any prior prophet.
@@ -286,7 +286,7 @@ It would not be necessary for the Holy God to go through a ceremony of cleansing
 
 God [sent Jesus](human/serve-god.md) (Galatians 4:4-5) to preach the good news of the kingdom of God (Luke 4:42-44). This sending as evidence that Jesus serves God's purpose.
 
-Jesus identified himself as “[the way](purpose.md) ... to [the Father](https://ofgod.info)” (John 14:6; 1 Timothy 2:5). This mediation, together with 1 Corinthians 3:23; 11:3; and 15:28, as shows his dependent relation to the Father.
+Jesus identified himself as “[the way](titles/purpose.md) ... to [the Father](https://ofgod.info)” (John 14:6; 1 Timothy 2:5). This mediation, together with 1 Corinthians 3:23; 11:3; and 15:28, as shows his dependent relation to the Father.
 
 God gave His ***beloved*** Son for the world's salvation (John 3:16-17). Jesus truly suffered and died in his earthly human life. This explains his distress at Gethsemane (Matthew 26; Mark 14; Luke 22) and his fitness to judge as the Son of Man (John 5:26-27). Classical two-nature theology also affirms the reality of this human suffering.
 
@@ -389,7 +389,7 @@ The promise is therefore connected with union and obedience, not with a spoken f
 
 Those who abide in his love keep his commandments, just as he kept his Father’s commandments (John 15:10). John later wrote that believers receive what they ask because they keep God’s commandments, do what pleases him, and ask according to his will (1 John 3:22; 5:14). Asking in Jesus’ name means asking from Jesus’ side, as people united with him and committed to his words and work (John 17:18,20-23).
 
-Jesus’ name also gives believers permission to approach the Father. [Sin separates people from God](https://kingdom.ofgod.info/darkness) (Isaiah 59:2), but through Jesus believers obtain [peace and access to God](https://kingdom.ofgod.info/life/righteousness) (Romans 5:1-2). Jesus is the appointed [way](purpose.md) to the Father (John 14:6), and he instructed his disciples to ask the Father in his name (John 15:16; 16:23-27).
+Jesus’ name also gives believers permission to approach the Father. [Sin separates people from God](https://kingdom.ofgod.info/darkness) (Isaiah 59:2), but through Jesus believers obtain [peace and access to God](https://kingdom.ofgod.info/life/righteousness) (Romans 5:1-2). Jesus is the appointed [way](titles/purpose.md) to the Father (John 14:6), and he instructed his disciples to ask the Father in his name (John 15:16; 16:23-27).
 
 Calling upon Jesus’ name therefore acknowledges the access and authority God granted through him. The name is not a guarantee for every request. It identifies a request made on Jesus’ behalf, in agreement with his words, character, and mission.
 

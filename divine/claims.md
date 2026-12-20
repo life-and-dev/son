@@ -8,12 +8,12 @@ keywords: divine, divinity, Jesus is God
 Jesus never directly claimed to be God himself. The divinity of Jesus needs to be interpreted from his "indirect" claims listed below.
 
 * [Jesus claims to be one with the Father](claims/1-with-father.md)
-* [Jesus claims to forgave sin against God](claim/forgiveness.md)
+* [Jesus claims to forgave sin against God](claims/forgave.md)
 * [Jesus claims to be glorified](claims/glory.md)
 * [Jesus claims to be in His disciples](claims/in-god.md)
 * [Jesus claims to be the life](claims/life.md)
 * [Jesus claims to be the light](claims/light.md)
-* [Jesus claims that you receive God when you receive him](claims/receive-god.md)
+* [Jesus claims that you receive God when you receive him](receive-god.md)
 * [Jesus claims to be the Good Shepherd](claims/shepherd.md)
 * [Jesus claims the throne](claims/throne.md)
 * [Jesus claims to his yoke is easy](claims/yoke.md)
@@ -34,8 +34,8 @@ Some would argue [the Trinity](../trinity.md) is to complex to explain to *simpl
 Important questions to ask to proof the divinity of Jesus:
 
 * [Did Jesus claim to be the "I AM"?](claims/i-am.md)
-* [Did Jesus claim to be omnipresent?](claims/omnipresent.md)
-* [Did Jesus claim to have 2 natures?](../nature.md)?
+* [Did Jesus claim to be omnipresent?](omnipresence.md)
+* [Did Jesus claim to have 2 natures?](../dual-nature.md)?
   * [The Son of God](../titles/son-of-god.md)
   * [The Son of Man](../titles/son-of-man.md)
 * [Did Jesus claims to be good?](claims/good.md)

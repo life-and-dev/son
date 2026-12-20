@@ -17,17 +17,17 @@ Throughout Scripture, when Jesus is called "the Son **of** God", it consistently
 * **[Inheritance Rights](#inheritance-rights)** — The Son inherits the Father's kingdom as THE worthy heir
 * **[Chosen Firstborn](#chosen-firstborn)** — The Son is the firstborn of all creation
 
-The term "Son of God" does not proof that he is divine otherwise [other sons of God](title/sons-of-god.md) should also be considered divine.
+The term "Son of God" does not proof that he is divine otherwise [other sons of God](sons-of-god.md) should also be considered divine.
 
 ## Distinct Identity
 
-"Son" implies there has to be a [distinct](human/distinct.md) "Father". No father can be his own son, and likewise no son can be his own father. If this well-understood natural law does not apply to [the Godhead](godhead.md), an explanation is needed for why Jesus would have confused his layman Jewish disciples without providing details about the [Trinity](trinity.md).
+"Son" implies there has to be a [distinct](../human/distinct.md) "Father". No father can be his own son, and likewise no son can be his own father. If this well-understood natural law does not apply to [the Godhead](../trinity/godhead.md), an explanation is needed for why Jesus would have confused his layman Jewish disciples without providing details about the [Trinity](../trinity.md).
 
 Peter testified as an eyewitness:
 
 > For we did not follow cleverly devised myths when we made known to you the power and coming of our Lord Jesus Christ, but **we were eyewitnesses** of his majesty. For when he received honor and glory from God the Father, and the voice was borne to him by the Majestic Glory, ***"This is my beloved Son, with whom I am well pleased***," **we ourselves heard this very voice borne from heaven**, for **we were with him** on the holy mountain. — 2 Peter 1:16-18 (ESV)
 
-If the people present heard **another voice from heaven** while Jesus stood before them. This demonstrates [two distinct persons](human/distinct.md), the Father in heaven and the Son on earth. If the Father and Son are both fully God with the "same divine essence" (as [Trinitarianism](trinity.md) teaches) it would make no sense for the Father to publically declare the Son His "beloved Son". It would be like saying "I love Myself". God is not an [Egotist](https://www.dictionary.com/browse/egotist).
+If the people present heard **another voice from heaven** while Jesus stood before them. This demonstrates [two distinct persons](../human/distinct.md), the Father in heaven and the Son on earth. If the Father and Son are both fully God with the "same divine essence" (as [Trinitarianism](../trinity.md) teaches) it would make no sense for the Father to publically declare the Son His "beloved Son". It would be like saying "I love Myself". God is not an [Egotist](https://www.dictionary.com/browse/egotist).
 
 ### Close Relationship
 
@@ -54,7 +54,7 @@ The voice could have said:
 * *"This is your new God, listen to him"* (Bitheism)
 * *"This is My human body, listen to it"* (Partialism)
 * *"This is Me in human form, listen to Me"* (Incarnation)
-* *"This is a member of the [Godhead](godhead.md), listen to him"* ([Trinitarianism](trinity.md))
+* *"This is a member of the [Godhead](../trinity/godhead.md), listen to him"* ([Trinitarianism](../trinity.md))
 
 But instead, God specifically said: "**This is My beloved Son**, listen to **him**" — affirming a Father-Son relationship where the Father appoints Jesus as the worthy but separate ruler and heir to [His kingdom](https://kingdom.ofgod.info). Peter also testified in 2 Peter 1:16-18 that this was his understanding.
 
@@ -62,7 +62,7 @@ But instead, God specifically said: "**This is My beloved Son**, listen to **him
 
 Naturally sons have the right to inherit from their Fathers. If the Father is God, then the son inherit from God (Psalm 2:7-11).
 
-Even this concept shows that "the Son" is [distinct](human/distinct.md) from "the Father" because it make no sense to inherit from yourself.
+Even this concept shows that "the Son" is [distinct](../human/distinct.md) from "the Father" because it make no sense to inherit from yourself.
 
 The Bible consistently affirms that Jesus lived a sinless life (Isaiah 53:9; John 8:46; 2 Corinthians 5:21; Hebrews 4:15, 7:26, 9:14; 1 Peter 1:18-19, 2:22; 1 John 3:5). Paul stated that **only the righteous can inherit God's kingdom**:
 
@@ -82,7 +82,7 @@ Jesus' sinlessness qualified Him to inherit not merely as a beneficiary, but as 
 
 Believers, by contrast, do not inherit God's kingdom because of personal sinlessness. We were once among the unrighteous who could not inherit (1 Corinthians 6:9-10). But through faith in Christ, we are "washed, sanctified, justified in the name of the Lord Jesus Christ" (1 Corinthians 6:11) and **adopted as sons**:
 
-> For **all** who are led by [the Spirit of God](trinity/holy-spirit.md) are **sons of God**. For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom **we** cry, "Abba! Father!" The Spirit himself bears witness with our spirit that **we are children of God**, and if children, then heirs — heirs of God** and **fellow heirs with Christ**, provided we suffer with him in order that we may also be glorified with him. — Romans 8:14-17 (ESV)
+> For **all** who are led by [the Spirit of God](../trinity/holy-spirit.md) are **sons of God**. For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom **we** cry, "Abba! Father!" The Spirit himself bears witness with our spirit that **we are children of God**, and if children, then heirs — heirs of God** and **fellow heirs with Christ**, provided we suffer with him in order that we may also be glorified with him. — Romans 8:14-17 (ESV)
 
 Notice the distinction: We are **fellow heirs WITH Christ**, not independent heirs. We inherit as **participants** in the kingdom under Christ's lordship, not as lords ourselves.
 
@@ -90,11 +90,11 @@ Jesus' **legal position** as "*the* Son of God" means He is **THE heir of God**.
 
 ### Chosen Firstborn
 
-The phrase "son of God" does not by itself mean "member of [the Godhead](godhead.md)". Instead in scripture, sonship describes a person or people **chosen by God** to be the [firstborn](divine/firstborn.md) (special benefits and responsibilities). For example:
+The phrase "son of God" does not by itself mean "member of [the Godhead](../trinity/godhead.md)". Instead in scripture, sonship describes a person or people **chosen by God** to be the [firstborn](firstborn.md) (special benefits and responsibilities). For example:
 
 God calls Israel:
 
-> “Israel is **My son**, even My [firstborn](divine/firstborn.md).” — Exodus 4:22
+> “Israel is **My son**, even My [firstborn](firstborn.md).” — Exodus 4:22
 
 God also says of Solomon:
 
@@ -134,7 +134,7 @@ Peter could have said: *"You are God"*, but he said *"You are the Christ, the So
 > For of a truth against **thy holy child** Jesus, whom thou hast anointed, both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel, were gathered together, for to do whatsoever thy hand and thy counsel determined before to be done. And now, Lord, behold their threatenings: and grant unto thy servants, that with all boldness they may speak thy word, by stretching forth thine hand to heal; and that signs and wonders may be done by the name of **thy holy child** Jesus. — Acts 4:27-30 (KJV)
 
 > [!NOTE]
-> Some translations like the ESV translate "child" as ["servant"](human/has-a-god.md).
+> Some translations like the ESV translate "child" as ["servant"](../human/has-a-god.md).
 
 Paul testifies that God is Jesus' Father:
 
@@ -142,7 +142,7 @@ Paul testifies that God is Jesus' Father:
 
 and
 
-> But when the fullness of the time had come, **God sent forth His Son**, born of a woman, born under the law, to redeem those who were under the law, that [we might receive the adoption as sons](title/sons-of-god.md). — Galatians 4:4-5 (NKJV)
+> But when the fullness of the time had come, **God sent forth His Son**, born of a woman, born under the law, to redeem those who were under the law, that [we might receive the adoption as sons](sons-of-god.md). — Galatians 4:4-5 (NKJV)
 
 and
 
@@ -237,7 +237,7 @@ Instead, they consistently used relational titles that distinguished Jesus from 
 * "**Holy One of God**" — recognizing His unique position with God
 * "Have you come... **before the time**?" — showing they knew He acted under the Father's authority and timeline
 
-If Jesus were God Himself, why would demons — who existed in the spiritual realm before the foundation of the world (Job 38:7 (ESV)) and knew the truth about [God's nature](nature.md) — consistently use the title "Son of God" rather than simply "God"? Their involuntary confessions reveal what [Trinitarians](trinity.md) often miss: Jesus' authority came **from** the Father, not **as** the Father.
+If Jesus were God Himself, why would demons — who existed in the spiritual realm before the foundation of the world (Job 38:7 (ESV)) and knew the truth about [God's nature](nature.md) — consistently use the title "Son of God" rather than simply "God"? Their involuntary confessions reveal what [Trinitarians](../trinity.md) often miss: Jesus' authority came **from** the Father, not **as** the Father.
 
 #### The devil
 
@@ -263,7 +263,7 @@ You may notice that throughout Scripture, Jesus is called "the Son **of** God" �
 * **Authority**: Jesus acts **under** the Father's authority
 * **Inheritance**: Jesus receives the kingdom **from** the Father
 
-Traditional [Trinity](trinity.md) theology uses "God the Son" to suggest that Jesus **is** God Himself — one of three co-equal persons in the "Godhead." However, this creates tension with the consistent biblical presentation of Jesus as distinct from the Father, subordinate to the Father's will, and appointed by the Father to rule.
+Traditional [Trinity](../trinity.md) theology uses "God the Son" to suggest that Jesus **is** God Himself — one of three co-equal persons in the "Godhead." However, this creates tension with the consistent biblical presentation of Jesus as distinct from the Father, subordinate to the Father's will, and appointed by the Father to rule.
 
 ### What "Son of God" Does NOT Mean
 
@@ -287,7 +287,7 @@ Understanding Jesus as the Son **of** God (rather than "God the Son") actually s
 * **Jesus' resurrection proves God's power** — God raised Him from the dead (Acts 2:24); if Jesus were immortal God, death would be impossible
 * **Jesus' example is achievable** — We can follow a sinless human empowered by God's Spirit
 
-For a more detailed examination of [Trinity](trinity.md) theology and its historical development, see the dedicated article on that topic.
+For a more detailed examination of [Trinity](../trinity.md) theology and its historical development, see the dedicated article on that topic.
 
 ## But Who Was Jesus' Biological Father?
 
@@ -295,7 +295,7 @@ From a scientific perspective, very little information is given about how Jesus 
 
 > When his mother Mary had been betrothed to Joseph, before they came together she was found **to be with child from the Holy Spirit**. — Matthew 1:18 (ESV); Luke 1:31-35
 
-Mary had no husband, and the Holy Spirit impregnated her. This technically makes [the Holy Spirit](trinity/holy-spirit.md) Jesus' biological Father. This is a problem for [Trinitarians](trinity.md) who believe the Holy Spirit is a distinct person from "the Father"; yet throughout Scripture, Jesus consistently calls a different member of the Trinity "Father", instead of the Holy Spirit.
+Mary had no husband, and the Holy Spirit impregnated her. This technically makes [the Holy Spirit](../trinity/holy-spirit.md) Jesus' biological Father. This is a problem for [Trinitarians](../trinity.md) who believe the Holy Spirit is a distinct person from "the Father"; yet throughout Scripture, Jesus consistently calls a different member of the Trinity "Father", instead of the Holy Spirit.
 
 ### Adam: A Precedent for Divine Sonship
 
@@ -347,7 +347,7 @@ This explanation requires no complex theology. It requires only what Scripture a
 
 In Scripture, “Son of God” identifies Jesus as **God’s [distinct](#distinct-identity) son**: agent sent by Him, [acting under His authority](#delegated-authority), and appointed as the [worthy heir](#inheritance-rights) and [Lord of His kingdom](#chosen-firstborn). The title describes Jesus’ [relationship to God](#close-relationship) and the position God gave Him.
 
-For centuries, church tradition has taught the [Trinity](trinity.md) doctrine. Councils formulated creeds to systematize theology. But the apostle John didn't write his gospel so we would believe in the Trinity. He wrote it with a clear purpose:
+For centuries, church tradition has taught the [Trinity](../trinity.md) doctrine. Councils formulated creeds to systematize theology. But the apostle John didn't write his gospel so we would believe in the Trinity. He wrote it with a clear purpose:
 
 > These are written **so that you may believe that Jesus is the Christ, the Son of God**, and that by believing **you may have life in his name**. — John 20:31 (ESV)
 
@@ -355,7 +355,7 @@ John didn't say "believe Jesus is God the Son" or "believe in the Trinity." He s
 
 ### An Invitation, Not a Demand
 
-I'm not asking you to reject Jesus' authority. I'm inviting you to examine what Scripture **actually says** about [who Jesus is](nature.md). Consider these questions:
+I'm not asking you to reject Jesus' authority. I'm inviting you to examine what Scripture **actually says** about [who Jesus is](../human.md). Consider these questions:
 
 * If "God the Son" never appears in the Bible, why has it become central to Christian confession?
 * If Jesus' entire ministry demonstrated dependence on the Father, why do we insist He **is** the Father?

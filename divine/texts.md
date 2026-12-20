@@ -4,11 +4,11 @@ Professional scholars who believe in the deity of Christ admit:
 
 > But we shall find that on almost every occasion in the New Testament on which Jesus seems to be called God there is a **problem either of textual criticism or of translation**. In almost every case we have to discuss which of two readings is to be accepted or which of two possible translations is to be accepted. -- William Barclay, "Jesus as They Saw Him" (Grand Rapids: Eerdmans, 1978), 21
 
-> Belief in the deity of Christ has traditionally been the keystone of the doctrine of [the Trinity](trinity.md), yet **explicit references to Jesus as "God" in the New Testament are very few**, and even those few are **generally plagued with uncertainties of either text or interpretation**. -- Christopher Kaiser, "The Doctrine of God" (London: Marshall Morgan & Scott, 1982) 29.
+> Belief in the deity of Christ has traditionally been the keystone of the doctrine of [the Trinity](../trinity.md), yet **explicit references to Jesus as "God" in the New Testament are very few**, and even those few are **generally plagued with uncertainties of either text or interpretation**. -- Christopher Kaiser, "The Doctrine of God" (London: Marshall Morgan & Scott, 1982) 29.
 
 > No one ... can help being impressed by the **remarkable reserve of the NT writers in applying the term θεὸς to Jesus**. ... If the writers of the NT were persuaded of the deity of Christ, what accounts for their reticence to ascribe to him the title that, of all the divine names, would seem most explicitly to affirm that deity? Have the fathers and the creeds of [the church](https://church.ofgod.info) outstripped the NT evidence in speaking so plainly and so often of Jesus Christ as "God"? ... It is a curious fact that **each of the texts to be examined contains an interpretative problem** of some description actually, most contains two or three. -- Murray J. Harris, "Jesus as God" (Eugene, OR: Wipf & Stock, 1992), 9-11.
 
-Evidence Murray Harris use to proof the divinity of Jesus is: [John 1:1](../title/word.md); [John 1:18](texts/john-1-18.md); [John 20:28](texts/john-1-18.md); [Acts 20:28](body-of-god.md#acts-2028-gods-own-blood); [Romans 9:5](texts/romans-9-5.md); [Titus 2:13](texts/titus-2-13.md); [Hebrews 1:8](https://word.ofgod.info/books/hebrews); [2 Peter 1:1](texts/2-peter-1-1.md); [1 John 5:20](text/1-john-5-20.md)
+Evidence Murray Harris use to proof the divinity of Jesus is: [John 1:1](../titles/word.md); [John 1:18](texts/john-1-18.md); [John 20:28](texts/john-1-18.md); [Acts 20:28](body-of-god.md#acts-2028-gods-own-blood); [Romans 9:5](texts/romans-9-5.md); [Titus 2:13](texts/titus-2-13.md); [Hebrews 1:8](https://word.ofgod.info/books/hebrews); [2 Peter 1:1](texts/2-peter-1-1.md); [1 John 5:20](texts/1-john-5-20.md)
 
 > **No author of a Synoptic Gospel explicitly ascribe the title θεὸς to Jesus. Jesus never used the term θεὸς for himself. No sermon in the book of Acts attributes the title θεὸς to Jesus** ... And possibly the biggest problem for NT Christology regarding this topic is that **textual variants exist in every potential passage where Jesus is explicitly referred to as θεὸς**. -- Brian J. Wright, "Jesus as θεὸς: A Textual Examination" in Revisiting the Corruption of the New Testament, ed. Daniel B. Wallace (Grand Rapids: Kregel, 2011), 229-31.
 
@@ -18,7 +18,7 @@ As the above authors admitted themselves, none of the *proven* texts are strong 
 
 If [our salvation truly dependant on Christology](../shema/concerns/salvation.md) then Christ and the apostles would have explained this fundamental philosophy [especially to non-believers](https://kingdom.ofgod.info/life/salvation), than keeping people confused.
 
-What are textually certain about Jesus are texts about his: [birth, humanity](../human.md), miracles, [teachings](../title/purpose.md), 12 disciples, [death by crucifixion](https://kingdom.ofgod.info/christ/crucifixion), [resurrections](https://kingdom.ofgod.info/life), ascension and his return. If there are so many clear and certain texts about Jesus, why is the *"fundamental truth about the deity of Christ"* so obscure?
+What are textually certain about Jesus are texts about his: [birth, humanity](../human.md), miracles, [teachings](../titles/purpose.md), 12 disciples, [death by crucifixion](https://kingdom.ofgod.info/christ/crucifixion), [resurrections](https://kingdom.ofgod.info/life), ascension and his return. If there are so many clear and certain texts about Jesus, why is the *"fundamental truth about the deity of Christ"* so obscure?
 
 ## Deity Interpretations
 
@@ -57,7 +57,7 @@ What are textually certain about Jesus are texts about his: [birth, humanity](..
 | 1 John 5:20      | "... His Son Jesus Christ. He is our true God."                    | [Referent ID: Unclear who "the true God" is](texts/1-john-5-20.md)                                                                                        |
 | Revelation 5:13  | "to the Lamb be blessing and honour and glory"                     | [Topic: Worshiping the Lamb *as God* vs honouring the Lamb with highest respect](https://prophecies.ofgod.info/trinitarian/revelation-5-13)               |
 | Revelation 19:16 | "King of Kings; Lord of Lords"                                     | [Concept Confusion: Meaning is debatable; Acting as a delegate of God](texts/revelation-19.md)                                                            |
-| Revelation 22:13 | "I am the Alpha and the Omega, the first and last"                 | [Word Meaning: "Alpha and Omega", "first and last" not unique to God alone.](first-and-last.md)                                                           |
+| Revelation 22:13 | "I am the Alpha and the Omega, the first and last"                 | [Word Meaning: "Alpha and Omega", "first and last" not unique to God alone.](first-last.md)                                                           |
 
 ### Preexistance Interpretations
 
@@ -94,7 +94,7 @@ What are textually certain about Jesus are texts about his: [birth, humanity](..
 
 | Scripture         | Divine Jesus Interpretation                | Rebuttal                                                                                                                                  |
 | ----------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| John 1:1-18       | "The Word became flesh"                    | [Concept Confusion: "Word" never means Christ literally.](../title/word.md)                                                               |
+| John 1:1-18       | "The Word became flesh"                    | [Concept Confusion: "Word" never means Christ literally.](../titles/word.md)                                                               |
 | Philippians 2:6-8 | "Form Of God, Likeness of Men"             | [Translation: multiple errors: changing tense, adding words, changing words](body-of-god.md#philippians-26-8-form-of-god-likeness-of-men) |
 | Colossians 2:9    | "God in a human body"                      | [Translation: "whole fullness of deity dwells" referring to truth not essence](body-of-god.md#colossians-29-god-in-a-human-body)          |
 | 1 John 4:2        | "Christ has come in flesh"                 | [Topic: Adressing Docetism, not affirming preexistance](body-of-god.md#1-john-42-christ-has-come-in-flesh)                                |

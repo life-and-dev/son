@@ -5,7 +5,7 @@ keywords: Son of Man, Messiah, Genesis 3:15, Jesus humanity, Son of God, Adam ty
 
 # The Son Of Man
 
-I've encountered many discussions where Christians assume that calling Jesus "the Son of Man" means *[God incarnated as a man](human.md)* or *[the human part of God](human.md)*. However, Moses wrote:
+I've encountered many discussions where Christians assume that calling Jesus "the Son of Man" means *[God incarnated as a man](../human.md)* or *[the human part of God](../human.md)*. However, Moses wrote:
 
 > "**God is not a man**, that He should lie, **nor a son of man**, that He should repent. — Numbers 23:19 (NKJV)
 
@@ -41,7 +41,7 @@ In Genesis the same Hebrew name that is often translated as ["Adam" also means "
 
 Most Bible translations continue to use the term "the man" in Genesis 2 until Eve was created.
 
-God gave His [word](title/word.md) to Eve:
+God gave His [word](word.md) to Eve:
 
 > I *(God)* will put enmity between you *(the serpant)* and the woman *(Eve)*, and between your offspring and **her offspring**;  
 > **He** shall bruise your head, and you shall bruise his heel.”
@@ -50,7 +50,7 @@ God gave His [word](title/word.md) to Eve:
 
 *The serpant* is commonly understood to be the devil. The text shows that God did not tell Eve that He Himself would personally come and bruise the devil. Instead, [He promised that Eve's offspring would bruise the devil's head](https://prophecies.ofgod.info/messianic/genesis-3-15). Because this offspring could be considered the son of Adam (man) it potentially refer to what Jesus would accomplish.
 
-A possible interpretations is that this was [God's word that given in the beginning](title/word.md) of which John 1 wrote. In that context the "He" in Genesis 3:15 would refer to Jesus.
+A possible interpretations is that this was [God's word that given in the beginning](word.md) of which John 1 wrote. In that context the "He" in Genesis 3:15 would refer to Jesus.
 
 ### Daniel's Prophecy
 
@@ -58,7 +58,7 @@ Daniel 7 is the title's royal source. One like a son of man comes with the cloud
 
 > “I saw in the night visions, and behold, with **the clouds of heaven** there came one like a **son of man**, and he came to the Ancient of Days and was presented before him. And to him was given **dominion and glory and a kingdom, that all peoples, nations, and languages should serve him; his dominion is an everlasting dominion, which shall not pass away, and his kingdom one that shall not be destroyed**. — Daniel 7:13-14 (ESV)
 
-The vision [distinguishes](human/distinct.md) the one like a son of man from the Ancient of Days who gives him this rule. Daniel therefore supplies both a human designation and a royal messianic setting.
+The vision [distinguishes](../human/distinct.md) the one like a son of man from the Ancient of Days who gives him this rule. Daniel therefore supplies both a human designation and a royal messianic setting.
 
 This "son of man" is not just another ["human"](#common-meaning), but is often referred as the Messiah (Christ) who would be God's glorious King.
 
@@ -149,7 +149,7 @@ The list is incomplete and there are many such references about Jesus in the Gos
 
 ## Jesus Compared To Adam
 
-Although Paul does not use the title “Son of Man”, he does call Jesus “[a man](human.md)” and sets him as the representative counterpart to Adam:
+Although Paul does not use the title “Son of Man”, he does call Jesus “[a man](../human.md)” and sets him as the representative counterpart to Adam:
 
 > For as by a man *(Adam)* came death, by **a man** *(Jesus)* has come also the resurrection of the dead.
 >
@@ -178,6 +178,6 @@ Applied by Jesus, it is also [Daniel's royal messianic title](#daniels-prophecy)
 
 [Paul’s Adam comparison](#jesus-compared-to-adam) calls Jesus a human representative counterpart to Adam.
 
-None of these makes the title a name for God or proof of divine incarnation. [Jesus was not an angelic being](title/son-as-angel.md), [nor divine superhuman](title/son-as-god.md), but a [genuine 100% human like one of us](human.md). This is not to be confused with [his role](title/purpose.md) and [authority](#jesus-authority) which are clearly above any other human leader that ever lived.
+None of these makes the title a name for God or proof of divine incarnation. [Jesus was not an angelic being](son-as-angel.md), [nor divine superhuman](son-of-god.md), but a [genuine 100% human like one of us](../human.md). This is not to be confused with [his role](purpose.md) and [authority](#jesus-authority) which are clearly above any other human leader that ever lived.
 
 Jesus is the [most important](https://kingdom.ofgod.info/christ#the-king) king and [he still reigns](https://kingdom.ofgod.info).

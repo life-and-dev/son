@@ -249,9 +249,9 @@ Jesus was not immortal. [He died.](limitations.md) Jesus was also not invisible.
 
 Paul teaches:
 
-> For they themselves report concerning us the kind of reception we had among you, and how you [turned to God](https://kingdom.ofgod.info/life/repentance) from [idols](https://word.ofgod.info/terms/idolatry) to [serve](https://word.ofgod.info/terms/worship) the living and **true God**, and to **wait for [His Son](index.md)** [from heaven](https://word.ofgod.info/idioms/from-heaven), [whom He raised from the dead](divine/resurrection-of-jesus.md), Jesus who delivers us from the wrath to come. — 1 Thessalonians 1:9-10 (ESV)
+> For they themselves report concerning us the kind of reception we had among you, and how you [turned to God](https://kingdom.ofgod.info/life/repentance) from [idols](https://word.ofgod.info/terms/idolatry) to [serve](https://word.ofgod.info/terms/worship) the living and **true God**, and to **wait for [His Son](../index.md)** [from heaven](https://word.ofgod.info/idioms/from-heaven), [whom He raised from the dead](../divine/resurrection-of-jesus.md), Jesus who delivers us from the wrath to come. — 1 Thessalonians 1:9-10 (ESV)
 
-Again Paul [differenciate](distinct.md) between the "true God" and His Son" whom we had to "wait for". In addition Paul also reminds that ["His Son" died](limitations.md) which shows he was not God. Also [God "raised him from the dead"](divine/resurrection-of-jesus.md) which again differenciate between the "true God" and "His Son".
+Again Paul [differenciate](distinct.md) between the "true God" and His Son" whom we had to "wait for". In addition Paul also reminds that ["His Son" died](limitations.md) which shows he was not God. Also [God "raised him from the dead"](../divine/resurrection-of-jesus.md) which again differenciate between the "true God" and "His Son".
 
 ### The Author of Hebrews on Jesus's Priesthood
 

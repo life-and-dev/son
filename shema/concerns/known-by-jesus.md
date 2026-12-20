@@ -65,7 +65,7 @@ Jesus anticipated people who would believe in him through his disciples’ word 
 
 There are examples of people who spoke to the resurrected Jesus for example Stephen (Acts 7:55–60) and Paul, but they did so while seeing visions and responded to what they physically saw.
 
-[No passages explains if and how the risen human Jesus receives requests.](../prayer-to-jesus.draft.md) His resurrection and exaltation by the Father do not automatically make him independently omniscient or present in every place. Equally, an unexplained mechanism is not evidence that speaking to him is impossible. Addressing Jesus and hearing him answer aloud are different matters.
+[No passages explains if and how the risen human Jesus receives requests.](../prayer-to-jesus.md) His resurrection and exaltation by the Father do not automatically make him independently omniscient or present in every place. Equally, an unexplained mechanism is not evidence that speaking to him is impossible. Addressing Jesus and hearing him answer aloud are different matters.
 
 ## Faithfulness without a Performance Quota
 
@@ -73,8 +73,8 @@ Matthew 7 calls for doing the Father’s will and putting Jesus’ words into pr
 
 Nor does every failure mean that Jesus’ words in Matthew 7 are addressed to that person. First John warns against claiming to be without sin and points those who sin to confession and to Jesus Christ as advocate with the Father (1 John 1:8–2:2). This is not permission to dismiss lawlessness. It is a reason not to confuse repentance with sinless performance.
 
-Fear itself cannot certify that someone belongs to Jesus, and an absence of an audible answer cannot certify rejection. The question Matthew 7 presses is whether a claim to follow Jesus is joined to receiving and doing his teaching, rather than resting on a title or impressive claims. For the broader question of salvation, see [Salvation](salvation.draft.md).
+Fear itself cannot certify that someone belongs to Jesus, and an absence of an audible answer cannot certify rejection. The question Matthew 7 presses is whether a claim to follow Jesus is joined to receiving and doing his teaching, rather than resting on a title or impressive claims. For the broader question of salvation, see [Salvation](salvation.md).
 
 ## Conclusion
 
-[Matthew’s warning](#what-matthew-7-actually-warns-about) concerns lawlessness despite a claim to serve Jesus, not failure to secure a private conversation. [Jesus’ account of his sheep](#knowing-and-being-known-by-jesus) joins being known to hearing and following him, including among later believers reached through apostolic witness. [Appeals to the risen Jesus](#can-a-human-jesus-hear-us) challenge the claim that his humanity makes communication impossible, without revealing how every request is received or promising an audible answer. [Grace and obedience](#faithfulness-without-a-performance-quota) belong together: neither claimed achievements nor anxious efforts to be perfect earn his recognition. See the [concerns overview](../trinity/concerns.draft.md) for related questions.
+[Matthew’s warning](#what-matthew-7-actually-warns-about) concerns lawlessness despite a claim to serve Jesus, not failure to secure a private conversation. [Jesus’ account of his sheep](#knowing-and-being-known-by-jesus) joins being known to hearing and following him, including among later believers reached through apostolic witness. [Appeals to the risen Jesus](#can-a-human-jesus-hear-us) challenge the claim that his humanity makes communication impossible, without revealing how every request is received or promising an audible answer. [Grace and obedience](#faithfulness-without-a-performance-quota) belong together: neither claimed achievements nor anxious efforts to be perfect earn his recognition. See the [concerns overview](../concerns.md) for related questions.

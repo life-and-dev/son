@@ -34,7 +34,7 @@ Independence matters more than the number of names. Scripture can name God, His 
 
 > “I am the LORD, and there is no other, besides me there is **no God**; I equip you, though you do not know me,” — Isaiah 45:5 (ESV)
 
-These texts directly oppose a pantheon of separate true gods. Deuteronomy 6:4 supplies the same monotheistic foundation, explained in [the Shema](../../shema.md).
+These texts directly oppose a pantheon of separate true gods. Deuteronomy 6:4 supplies the same monotheistic foundation, explained in [the Shema](shema.md).
 
 > “Hear, O Israel: The LORD our God, the LORD is **one**.” — Deuteronomy 6:4 (ESV)
 

@@ -50,7 +50,7 @@ Jesus says his sheep hear his voice and follow him (John 10:27). In its setting,
 
 ## Grace and hope
 
-God calls believers into fellowship with His Son. They do not earn that call by performing enough acts of service (1 Corinthians 1:4–9). Paul likewise places good works after [salvation by grace through faith](salvation.draft.md) (Ephesians 2:8–10). The meal, gospel partnership, generosity, obedience, and love are meaningful participation, not payments for admission. These texts also do not say missing a meal, meeting, or day of private prayer automatically ends fellowship.
+God calls believers into fellowship with His Son. They do not earn that call by performing enough acts of service (1 Corinthians 1:4–9). Paul likewise places good works after [salvation by grace through faith](salvation.md) (Ephesians 2:8–10). The meal, gospel partnership, generosity, obedience, and love are meaningful participation, not payments for admission. These texts also do not say missing a meal, meeting, or day of private prayer automatically ends fellowship.
 
 ## Conclusion
 

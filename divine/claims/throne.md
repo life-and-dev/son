@@ -51,7 +51,7 @@ Solomon was not God, yet he sat on the throne of the LORD. This demonstrates tha
 
 ## Addressing the Divine Claim
 
-Critics of this view argue that Jesus' throne is uniquely divine because he is worshiped while on it. However, the worship described in heaven often distinguishes between the one on the throne (God) and the Lamb. While both receive honor, they are honored for different reasons: God for His creation and eternal existence (Revelation 4:11), and the Lamb for his sacrifice (Revelation 5:9). Furthermore, the word for worship often used in these contexts can refer to the [homage paid to a superior or a king](../../serve.md).
+Critics of this view argue that Jesus' throne is uniquely divine because he is worshiped while on it. However, the worship described in heaven often distinguishes between the one on the throne (God) and the Lamb. While both receive honor, they are honored for different reasons: God for His creation and eternal existence (Revelation 4:11), and the Lamb for his sacrifice (Revelation 5:9). Furthermore, the word for worship often used in these contexts can refer to the [homage paid to a superior or a king](../../human/serve-god.md).
 
 ## Conclusion
 

@@ -13,7 +13,7 @@ The text emphasizes that Jesus is the "man Christ Jesus," not the "God Christ Je
 
 ## Understandable Gospel
 
-The [classical Trinitarian formulation](https://www.vatican.va/archive/ENG0015/__P17.HTM) describes *one God in three distinct persons*. Its [account of Jesus](https://www.vatican.va/archive/ENG0015/__P1J.HTM) describes *"[the Word of God](../title/word.md) united to himself according to the hypostasis"* which means one of the Trinity persons *has both divine and human natures*.
+The [classical Trinitarian formulation](https://www.vatican.va/archive/ENG0015/__P17.HTM) describes *one God in three distinct persons*. Its [account of Jesus](https://www.vatican.va/archive/ENG0015/__P1J.HTM) describes *"[the Word of God](../titles/word.md) united to himself according to the hypostasis"* which means one of the Trinity persons *has both divine and human natures*.
 
 ```mermaid
 graph LR
@@ -193,7 +193,7 @@ The [***Law of Agency***](https://biblehub.com/commentaries/matthew/10-40.htm) d
 
 > “Whoever **receives you receives me**, and whoever **receives me receives him who sent me**.” — Matthew 10:40 (ESV)
 
-Jesus addresses his disciples: receiving those he sends counts as receiving him, and receiving Jesus counts as receiving the Father who sent him. The disciples represent Jesus and [Jesus represents the Father](../divine/claims/receive-god.md). Matthew illustrates this relationship.
+Jesus addresses his disciples: receiving those he sends counts as receiving him, and receiving Jesus counts as receiving the Father who sent him. The disciples represent Jesus and [Jesus represents the Father](../divine/receive-god.md). Matthew illustrates this relationship.
 
 This principle supports the preceding [distinction](../human/distinct.md) between the Father Who grants authority and Jesus who exercises it, and the later account of authority given to disciples. A messenger can speak and act with the sender’s delegated authority without being the same person or becoming the sender. Receiving or honouring language alone therefore does not establish deity.
 
@@ -300,7 +300,7 @@ That fact that Jesus obeyed even through death is a fair reason for God to exalt
 
 ## His resurrection is our hope
 
-When God raised Jesus, death no longer had dominion over the risen Christ (Acts 2:24, 32; Romans 6:9). Paul says **resurrection comes through a man** and calls Christ [the firstfruits](../divine/firstborn.md) of those who will be raised. Those who belong to him follow at his coming (1 Corinthians 15:21–23). Christ reigns while death remains the last enemy to be destroyed, and the Father who [grants his authority](#law-of-agency) is excepted from those subjected to him (1 Corinthians 15:24–28). The Father advances humanity’s calling through a faithful human Son rather than abandoning it after Adam’s failure. **Victory over death** is the Father’s gift through [the man](../human.md) He raised, not an ability humanity possessed independently (Genesis 2:7; Acts 17:31; 1 Corinthians 15:21–23).
+When God raised Jesus, death no longer had dominion over the risen Christ (Acts 2:24, 32; Romans 6:9). Paul says **resurrection comes through a man** and calls Christ [the firstfruits](../titles/firstborn.md) of those who will be raised. Those who belong to him follow at his coming (1 Corinthians 15:21–23). Christ reigns while death remains the last enemy to be destroyed, and the Father who [grants his authority](#law-of-agency) is excepted from those subjected to him (1 Corinthians 15:24–28). The Father advances humanity’s calling through a faithful human Son rather than abandoning it after Adam’s failure. **Victory over death** is the Father’s gift through [the man](../human.md) He raised, not an ability humanity possessed independently (Genesis 2:7; Acts 17:31; 1 Corinthians 15:21–23).
 
 If Jesus were a spirit being or a non-human entity, his resurrection would have no bearing on the fate of humanity. The core of the Christian hope is the resurrection of the *human body*. For Jesus' resurrection to serve as a guarantee for us, he had to be of the same "crop" or species as those he came to save.
 

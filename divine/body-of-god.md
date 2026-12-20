@@ -17,7 +17,7 @@ However, Christology refers to Christ's human nature as God's body or flesh. But
 
 ## John 1:1-18 (The Word Becoming Flesh)
 
-Many Christians define ["the Word" in John 1 as Jesus](../../title/word.md) to proof his preexistance and participates in creation before he becames flesh. The sequence can describe one conscious subject throughout.
+Many Christians define ["the Word" in John 1 as Jesus](../titles/word.md) to proof his preexistance and participates in creation before he becames flesh. The sequence can describe one conscious subject throughout.
 
 The problem with that approach is that:
 
@@ -29,7 +29,7 @@ The problem with that approach is that:
 - It requires an explanation of why John would use riddles to testify that Jesus is God instead of just plainly say so. John said that this is supposed to be a "witness" (John 1:34) not a clever riddle.
 - The divinity of Jesus conflicts with his conclusion at then end of John's book: "these have been written so that you may believe that Jesus is the Christ, the Son of God; and that believing you may have life in His name." Neither "Christ" nor "the Son" means God. This is not a figure of speech, because it requires "that believing you may have life", implying this is a salvation issue.
 
-If we keep [the original meaning of "word"](../../title/word.md), as it is used in the rest of John and the Bible, which means "utterance, promise or plan", then the Word is God the Father’s effective utterance, promise and plan, fulfilled in Jesus. Genesis 1; Psalm 33:6,9; Isaiah 55:11 provide the background: God the Father creates and accomplishes His purposes through speech. Describing that speech personally need not make it a second conscious being.
+If we keep [the original meaning of "word"](../titles/word.md), as it is used in the rest of John and the Bible, which means "utterance, promise or plan", then the Word is God the Father’s effective utterance, promise and plan, fulfilled in Jesus. Genesis 1; Psalm 33:6,9; Isaiah 55:11 provide the background: God the Father creates and accomplishes His purposes through speech. Describing that speech personally need not make it a second conscious being.
 
 On this reading, the Word becoming flesh means that God kept His promise. In other words, what was said before, became reality (flesh). Peter explained to unbelievers:
 
@@ -39,7 +39,7 @@ On this reading, the Word becoming flesh means that God kept His promise. In oth
 
 > “Pay careful attention to yourselves and to all the flock, in which the Holy Spirit has made you overseers, to care for the church of **God**, which he obtained with his own blood.” — Acts 20:28 (ESV)
 
-This Trinitarian reading direct **God** to its nearest possessor, so “his own blood” means God’s blood. A [two-natures theology](../../dual-nature.md) does not usually claim that the Father bled or that the divine nature consists of flesh. It says that the *one person of God the Son* truly shed blood according to the human nature he *assumed*.
+This Trinitarian reading direct **God** to its nearest possessor, so “his own blood” means God’s blood. A [two-natures theology](../dual-nature.md) does not usually claim that the Father bled or that the divine nature consists of flesh. It says that the *one person of God the Son* truly shed blood according to the human nature he *assumed*.
 
 ### Textual Variations
 
@@ -273,7 +273,7 @@ John requires a confession of Jesus’ real coming in flesh:
 
 > “By this you know the Spirit of God: every spirit that confesses that **Jesus Christ has come in the flesh** is from God.” — 1 John 4:2 (ESV)
 
-In John's lifetime there was an ancient belief that [Christ was divine](../divine.md) but *not genuinely human*, called **Docetism**. This is evident from 1 John's opending where he made it clear that they seen, heard and touched Jesus Christ. These actions would have been unnecessary if his audience already thought Jesus was a human. Furthermore, in 1 John 5:5-8 he vividly describe Jesus Christ "came by water and blood", elements from a normal natural human baby's birth. He wanted to make sure his audience understood that Jesus was [genuine human](../../human.md).
+In John's lifetime there was an ancient belief that [Christ was divine](../divine.md) but *not genuinely human*, called **Docetism**. This is evident from 1 John's opending where he made it clear that they seen, heard and touched Jesus Christ. These actions would have been unnecessary if his audience already thought Jesus was a human. Furthermore, in 1 John 5:5-8 he vividly describe Jesus Christ "came by water and blood", elements from a normal natural human baby's birth. He wanted to make sure his audience understood that Jesus was [genuine human](../human.md).
 
 Now, in the context of 1 John 4:2-3, to ensure that the preacher was not another Decetism follower, an obvious test would be to check if they confess that "Christ come in flesh" (born like any other human). John was not affirming [concious preexistance](preexistance.md). Instead John was saying that **those follow Docetism** are being deceived by **[the spirit of the antichrist](../shema/concerns/antichrist.md)**.
 

@@ -31,7 +31,7 @@ In the immediate setting, however, Jesus comforts disciples before his departure
 
 Jesus was not intended to be the final destination, but instead he is "the way" (mediating Messiah) to God.
 
-> This is good, and it is pleasing in the sight of God our Savior, who desires all people to be saved and to come to the knowledge of the truth. For there is [one God](shema.md), and there is one **mediator between God and men**, the man [Christ](christ/christ.draft.md) Jesus, who gave himself as a ransom for all, which is the testimony given at the proper time. — 1 Timothy 2:3-6 (ESV)
+> This is good, and it is pleasing in the sight of God our Savior, who desires all people to be saved and to come to the knowledge of the truth. For there is [one God](../shema.md), and there is one **mediator between God and men**, the man [Christ](christ/christ.draft.md) Jesus, who gave himself as a ransom for all, which is the testimony given at the proper time. — 1 Timothy 2:3-6 (ESV)
 
 and
 

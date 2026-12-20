@@ -5,7 +5,7 @@ keywords: Johannine Comma, 1 John 5:7, textual criticism, Bible translations, ma
 
 # 1 John 5:7-8 (Johannine Comma)
 
-The textual authenticity of 1 John 5:7, commonly known as the Johannine Comma, represents one of the most significant textual variants in the New Testament manuscript tradition. This passage, which explicitly references [the Trinity](../trinity.md), appears in some biblical texts but is absent from the earliest and most reliable manuscripts. The following examination presents the scholarly consensus regarding this passage and demonstrates its treatment across various modern translations.
+The textual authenticity of 1 John 5:7, commonly known as the Johannine Comma, represents one of the most significant textual variants in the New Testament manuscript tradition. This passage, which explicitly references [the Trinity](../../trinity.md), appears in some biblical texts but is absent from the earliest and most reliable manuscripts. The following examination presents the scholarly consensus regarding this passage and demonstrates its treatment across various modern translations.
 
 ## Scholarly Consensus on Manuscript Evidence
 

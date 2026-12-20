@@ -61,11 +61,11 @@ In contrast to the LORD's omnipresence, Jesus' promise addresses followers gathe
 >
 > And if he refuses to listen even to the church, let him be to you as a Gentile and a tax collector.
 >
-> Truly, I say to you, whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. Again I say to you, **if two of you** agree on earth about anything they ask, it will be done for them by my Father in heaven. For where **two or three are gathered** in my *name ([authority](../../name.md))*, there am I ***[among](https://biblehub.com/greek/3319.htm)*** them.”
+> Truly, I say to you, whatever you bind on earth shall be bound in heaven, and whatever you loose on earth shall be loosed in heaven. Again I say to you, **if two of you** agree on earth about anything they ask, it will be done for them by my Father in heaven. For where **two or three are gathered** in my *name ([authority](../name.md))*, there am I ***[among](https://biblehub.com/greek/3319.htm)*** them.”
 >
 > — Matthew 18:15-20 (ESV)
 
-Gathering [in Jesus' name](../../name.md) expresses allegiance to him and acting under his authority. [Jesus' authority is exercised through his commissioned followers.](../shema/agency.md) He made this promise while his disciples regarded him as their Rabbi. Jesus could not have been physically present at every location where his disciples gathered.
+Gathering [in Jesus' name](../name.md) expresses allegiance to him and acting under his authority. [Jesus' authority is exercised through his commissioned followers.](../shema/agency.md) He made this promise while his disciples regarded him as their Rabbi. Jesus could not have been physically present at every location where his disciples gathered.
 
 > [!WARNING]
 > Some bible translations add paragraph breaks or biased titles to the text which were not part of the original manuscripts. This gives the impression that the topic changed from dealing with sin to *omnipresence*.
@@ -91,7 +91,7 @@ Matthew also records Jesus speaking of his future return: “When the Son of Man
 Furthermore, a parallel witness in the book of Acts states:
 
 > So when they had come together, they asked him *(Jesus)*, “Lord, will you at this time restore the kingdom to Israel?”  
-> He said to them, “It is not for you to know times or seasons that [the Father](../../human/distinct.md) has fixed by [His own authority](../../human/has-a-god.md). But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.”
+> He said to them, “It is not for you to know times or seasons that [the Father](../human/distinct.md) has fixed by [His own authority](../human/has-a-god.md). But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.”
 >
 > And when he had said these things, as they were looking on, he was lifted up, and a cloud took him out of their sight. And while they were gazing into heaven as he went, behold, two men stood by them in white robes, and said,
 >
@@ -138,7 +138,7 @@ Acts 23:11 does not specify that Paul saw a material body of "the Lord", but mor
 
 [The Greek preposition *en*](https://word.ofgod.info/semantics/en), a small word that links words, is commonly translated “in” and has several possible meanings depending on context. [BibleHub’s Strong’s Greek 1722 entry](https://biblehub.com/greek/1722.htm) collects Strong’s and Thayer’s Bible word-reference works and is not an original scholarly source. It lists “in, on, at, by, with, among”, including uses where “in” shows the means by which something happens. A word’s possible meanings alone do not determine its meaning in John 14–17; the surrounding passage and grammar control the sense. It should not automatically be read as being literally inside someone.
 
-John 14 connects this language about being in each other with love, obedience, and the Father and Son making their home with the disciple. [The context therefore describes **presence in a relationship**](divine/claims/in-god.md), not a statement that Jesus is omnipresent *inside* believers.
+John 14 connects this language about being in each other with love, obedience, and the Father and Son making their home with the disciple. [The context therefore describes **presence in a relationship**](claims/in-god.md), not a statement that Jesus is omnipresent *inside* believers.
 
 ### Ephesians 1:22, 4:10 (Filling All Things)
 

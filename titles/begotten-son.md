@@ -9,9 +9,9 @@ Some Bible translations like the KJV state that Jesus is the "only begotten Son 
 
 > I will declare the decree: the LORD hath said unto me, **Thou art my Son; this day have I begotten thee**. — Psalm 2:7 (KJV); Acts 13:33; Hebrews 1:5, 5:5
 
-> And [the word](title/word.md) was made flesh, and dwelt among us, (and we beheld his glory, the glory as of **the only begotten of the Father**) full of grace and truth. — John 1:14 (KJV)
+> And [the word](word.md) was made flesh, and dwelt among us, (and we beheld his glory, the glory as of **the only begotten of the Father**) full of grace and truth. — John 1:14 (KJV)
 
-> The only **begotten** son, who is in the bosom of the Father, [He has declared him](divine/john-1-18.md). — John 1:18 (NKJV)
+> The only **begotten** son, who is in the bosom of the Father, [He has declared him](../divine/texts/john-1-18.md). — John 1:18 (NKJV)
 
 > In this was manifested the love of God toward us, because that **God sent his only begotten Son** into the world, that we might live through him. — 1 John 4:9 (KJV)
 
@@ -56,7 +56,7 @@ The context here is that Jesus was dealing with condemnation and everlasting lif
 The word "only" comes from the Greek word "monos", which means "alone". This means "the only begotten Son of God" had to be a unique attribute to Jesus which sets him apart from every other person.
 
 * Jesus was not the only (alone) one who was baptized. John the Baptist had baptized many people before Jesus, so it does not make sense to say Jesus is *"the only baptized Son of God"*.
-* Jesus was not the only "son of God", because there were many other ["sons of God"](title/sons-of-god.md) named in the Old Testament before Jesus was born.
+* Jesus was not the only "son of God", because there were many other ["sons of God"](sons-of-god.md) named in the Old Testament before Jesus was born.
 
 Anyone can be adopted into "sonship" by another Father. If this was John's intention it would have been sufficient to write "Jesus was *a* Son of God" (like many others), but that is not what he wrote.
 

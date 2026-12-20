@@ -4,7 +4,7 @@ keywords: Shema, Trinity, oneness of God, Deuteronomy 6:4, echad, monotheism, on
 ---
 # The Shema (1 God = 1 Person)
 
-As a non-Jewish Christian, I struggled with a fundamental question: [How can the Trinity be one?](godhead.md) [I was taught that God is three persons](trinity.md) in one [Godhead](godhead.md). The Father is God, [the Son is God](title/son-as-god.md), and [the Holy Spirit is God](trinity/holy-spirit.md).
+As a non-Jewish Christian, I struggled with a fundamental question: [How can the Trinity be one?](trinity/godhead.md) [I was taught that God is three persons](trinity.md) in one [Godhead](trinity/godhead.md). The Father is God, [the Son is God](titles/son-of-god.md), and [the Holy Spirit is God](trinity/holy-spirit.md).
 
 Yet we proclaim there is [only one God](shema/unitarianism.md). This seemed contradictory. If three distinct persons are each fully God, how can we honestly say God is one? I needed to understand what Scripture actually teaches about the oneness of God.
 
@@ -299,9 +299,9 @@ In addition Paul taught that ["the Father" is "the God of our Lord Jesus Christ"
 
 Paul introduces Jesus as the anointed one (Christ), a human descended from David's lineage, that was "declared to be the Son of God".
 
-> Paul, a servant of [Christ](https://kingdom.ofgod.info/christ) Jesus, called to be an apostle, set apart for the gospel of God, which He promised beforehand [through His prophets](../shema/agency.md) in the holy Scriptures, concerning [His son](../index.md), who was [descended from David according to the flesh](../human.md) and was **declared** to be [the Son of God](../titles/son-of-god.md) in power according to the Spirit of holiness by [his resurrection from the dead](../divine/resurrection-of-jesus.md), Jesus **Christ** our Lord, — Romans 1:1-4 (ESV)
+> Paul, a servant of [Christ](https://kingdom.ofgod.info/christ) Jesus, called to be an apostle, set apart for the gospel of God, which He promised beforehand [through His prophets](shema/agency.md) in the holy Scriptures, concerning [His son](index.md), who was [descended from David according to the flesh](human.md) and was **declared** to be [the Son of God](titles/son-of-god.md) in power according to the Spirit of holiness by [his resurrection from the dead](divine/resurrection-of-jesus.md), Jesus **Christ** our Lord, — Romans 1:1-4 (ESV)
 
-This shows Jesus did not independantly had divine authority by nature. In addition Paul also introduces Jesus as "the Son" who was "resurrected from the dead" by "the Spirit of holiness". This sets Jesus distinct from the Father and the Spirit as a human that was anointed by God. Paul wrote these words after Jesus exaltation and does not mention *[a second divine nature](../dual-nature.md)*.
+This shows Jesus did not independantly had divine authority by nature. In addition Paul also introduces Jesus as "the Son" who was "resurrected from the dead" by "the Spirit of holiness". This sets Jesus distinct from the Father and the Spirit as a human that was anointed by God. Paul wrote these words after Jesus exaltation and does not mention *[a second divine nature](dual-nature.md)*.
 
 Paul teaches:
 

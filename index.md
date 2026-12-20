@@ -116,11 +116,11 @@ The [simplest solution](shema/jesus-relationships.md) is to [trust](https://word
    - As God's chosen sacrifice he was enough even as a human (Romans 5:15-18; 1 Corinthians 15:21-22) to [atone for humanity's sins](shema/concerns/price.md).
    - He is [God's beloved son](titles/son-of-god.md).
    - He is God's anointed King ([Christ](https://kingdom.ofgod.info/christ)) (Luke 4:18-21; John 12:12-15).
-   - He meditates for mankind (1 Timothy 2:5) as the [Son of Man](title/son-of-man.md) before God.
+   - He meditates for mankind (1 Timothy 2:5) as the [Son of Man](titles/son-of-man.md) before God.
    - He [represents his Father](shema/agency.md)'s [character and authority](https://word.ofgod.info/name) as His [human servant](human/serve-god.md) who reveal his Father's [will](shema/agency.md), [grace](https://kingdom.ofgod.info/life/salvation) and [judgement](https://kingdom.ofgod.info/death/judgement) (John 8:15-16; 12:47-49) of our [sins](https://kingdom.ofgod.info/darkness).
    - He earned his [glory](https://word.ofgod.info/terms/glory) and [authority](https://kingdom.ofgod.info/christ) by obedience and humility (Philippians 2:8-11), [not by being a dominant divine being](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men). This view is even more honorable to Jesus than the traditional [Christology](dual-nature.md) view.
 3. We are also called to:
-   - To [repent](https://kingdom.ofgod.info/life/repentance) and enter the [God's Kingdom](https://kingdom.ofgod.info) as the ["sons of God"](title/sons-of-god.md).
+   - To [repent](https://kingdom.ofgod.info/life/repentance) and enter the [God's Kingdom](https://kingdom.ofgod.info) as the ["sons of God"](titles/sons-of-god.md).
    - To [live](https://kingdom.ofgod.info/life) in obedience and [righteousness](https://kingdom.ofgod.info/life/righteousness) with [our Father God](https://ofgod.info) according to the life demonstrated by the [human Jesus](human.md) (following Jesus) so that we too, may be [resurrected](https://kingdom.ofgod.info/death/resurrection) by God's power into [eternal life](https://kingdom.ofgod.info/life).
    - To [trust](https://word.ofgod.info/terms/faith) God until [death](https://kingdom.ofgod.info/death) like [His Son](titles/son-of-god.md), [Jesus](name.md) [Christ](https://kingdom.ofgod.info/christ).
    - To proclaim [the true message of salvation](https://kingdom.ofgod.info/life/salvation) according to God's spoken and written [Word](https://word.ofgod.info).

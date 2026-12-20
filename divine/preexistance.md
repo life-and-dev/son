@@ -28,7 +28,7 @@ Does [the Bible](https://word.ofgod.info/downloads) contradict itself?
 
 ## Examining Conscious preexistence
 
-Some Unitarians, who identify God as one personal being, accept Jesus’ prior conscious existence. Even if the preexistance of Jesus could be proven, it would still not proof [modalism](../../modalism.md), [partialism](../../partialism.md), [subordinationism](../../subordinationism.md) or [trinitarianism](../../trinity.md). For example Mormons and Jehova Witnesses also belief in the preexistance of Jesus, yet they do not associate with all these mentioned groups. Debating whether Jesus eternally preexisted or was created at some point in time is a different topic not addressed by this article.
+Some Unitarians, who identify God as one personal being, accept Jesus’ prior conscious existence. Even if the preexistance of Jesus could be proven, it would still not proof [modalism](../modalism.md), [partialism](../partialism.md), [subordinationism](../subordinationism.md) or [trinitarianism](../trinity.md). For example Mormons and Jehova Witnesses also belief in the preexistance of Jesus, yet they do not associate with all these mentioned groups. Debating whether Jesus eternally preexisted or was created at some point in time is a different topic not addressed by this article.
 
 Let's examamine the evidence for concious preexistance:
 
@@ -104,7 +104,7 @@ This verse has been used to prove that Jesus is God because of the phrase, “th
 
 God had planned to glorify His Son, and now that the time of Jesus’ death was drawing near, Jesus prayed that God would bring His plan to fruition.
 
-Both Christ and those called to be in [the Body of Christ](https://kingdom.ofgod.info/christ/body), **existed in God’s foreknowledge before being conciously alive**. Christ was [the “logos,” the “plan”](../title/word.md) of God from the beginning, and [that plan became flesh](../title/word.md) only when he was conceived.
+Both Christ and those called to be in [the Body of Christ](https://kingdom.ofgod.info/christ/body), **existed in God’s foreknowledge before being conciously alive**. Christ was [the “logos,” the “plan”](../titles/word.md) of God from the beginning, and [that plan became flesh](../titles/word.md) only when he was conceived.
 
 It is [Trinitarian](../trinity.md) bias that causes people to read an actual physical existence into this verse rather than a figurative existence in the mind of God. When 2 Timothy 1:9 says that each Christian was given grace “before the beginning of time”, no one tries to prove that we were actually alive with God back then. Everyone acknowledges that we existed in God’s foreknowledge. The same is true of Jesus Christ. His glory was “with the Father” before the world began, and in John 17:5 he prayed that it will come into manifestation.
 
@@ -167,6 +167,6 @@ In this one sentence Peter make several important statements:
 
 ## Conclusion
 
-Jesus did not live as a conscious person before his human birth. John’s [word](../title/word.md) can be understood as God’s purpose fulfilled in Jesus, while the descent-from-heaven language can describe the mission God sent him to carry out as seen in the sections, [John 3:13](#john-313-descended-from-heaven) and [John 6:38-62](#john-638-62-come-down-from-heaven). Jesus’ glory before the world can likewise be understood as held in God’s purpose, just as Scripture speaks of grace and believers as [chosen beforehand](#john-175-glory-before-the-world) or [foreknowledge without a prior human life](#foreknowledge-without-a-prior-human-life).
+Jesus did not live as a conscious person before his human birth. John’s [word](../titles/word.md) can be understood as God’s purpose fulfilled in Jesus, while the descent-from-heaven language can describe the mission God sent him to carry out as seen in the sections, [John 3:13](#john-313-descended-from-heaven) and [John 6:38-62](#john-638-62-come-down-from-heaven). Jesus’ glory before the world can likewise be understood as held in God’s purpose, just as Scripture speaks of grace and believers as [chosen beforehand](#john-175-glory-before-the-world) or [foreknowledge without a prior human life](#foreknowledge-without-a-prior-human-life).
 
 This reading fits the promised descendant who is born as a human, obeys God, and is later raised and exalted by Him ([birth and human sonship](#birth-and-human-sonship); [resurrection, exaltation and dependence](#resurrection-exaltation-and-dependence)). These passages do not make foreknowledge alone a proof that no earlier conscious life was possible. Rather, taken together, they support the conclusion that Jesus’ personal life began with his human birth and that the earlier language speaks of God’s promise, purpose, and Messiah’s later exaltation.

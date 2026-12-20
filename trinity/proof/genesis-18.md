@@ -5,7 +5,7 @@ keywords: Genesis 18 visitors, Abraham three men, Trinity debate, Angel of the L
 
 # Genesis 18 (Abraham's 3 Visitors)
 
-Genesis 18 has generated theological debate regarding whether the three men who appeared to Abraham represent the Trinity. God in three distinct persons. The argument appears compelling at first glance. The text says "the LORD appeared" (singular), yet three men showed up at Abraham's tent. This has led some to interpret the passage as an early revelation of [the Godhead](../../bible/concepts/godhead.md) in human form.
+Genesis 18 has generated theological debate regarding whether the three men who appeared to Abraham represent the Trinity. God in three distinct persons. The argument appears compelling at first glance. The text says "the LORD appeared" (singular), yet three men showed up at Abraham's tent. This has led some to interpret the passage as an early revelation of [the Godhead](../godhead.md) in human form.
 
 > And the LORD ([YHWH](https://ofgod.info/name)) appeared to him by the oaks of Mamre, as he sat at the door of his tent in the heat of the day. He lifted up his eyes and looked, and behold, three men were standing in front of him. When he saw them, he ran from the tent door to meet them and bowed himself to the earth and said, "O Lord, if I have found favor in your sight, do not pass by your servant." — Genesis 18:1-3 (ESV)
 

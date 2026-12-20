@@ -111,7 +111,7 @@ To summarize:
 | Abiding disciples  | Branches wholly dependent on vine, called to bear fruit |
 | Non-abiding people | Branches that wither and are removed                    |
 
-*(Note that [the Holy Spirit](holy-spirit.md) is not mentioned as a separate member of the Godhead in Jesus' analogy)*
+*(Note that [the Holy Spirit](../trinity/holy-spirit.md) is not mentioned as a separate member of the Godhead in Jesus' analogy)*
 
 Then Jesus summarizes what he meant with his analogy:
 
@@ -275,7 +275,7 @@ graph TD
 
 The **one** relation is the unity Jesus requests for those given to him.
 
-John does not mention a [separate Holy Spirit person](../trinity/holy-spirit.md) nor define [the Godhead](../godhead.md) as 3 persons.
+John does not mention a [separate Holy Spirit person](../trinity/holy-spirit.md) nor define [the Godhead](../trinity/godhead.md) as 3 persons.
 
 ## Conclusion
 
