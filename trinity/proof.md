@@ -98,6 +98,8 @@ However, Mike Leake from [Bible Study Tools](https://www.biblestudytools.com/bib
 
 [Trinitarians](../trinity.md) reason that at least two of the members of the Trinity co-created man.
 
+This would have been an excellant way for bible authors to explain the Trinity, yet no bible authors refers to Genesis in this way.
+
 Michael Heiser, a Hebrew scholar, wrote in "The Unseen Realm, p. 39":
 
 > The plural of majesty does exist of nouns… but Genesis 1:26 is not about nouns — the issue is the verbal forms.
