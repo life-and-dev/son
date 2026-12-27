@@ -5,7 +5,7 @@ keywords: prayer to Jesus, prayer to the Father, Christian fellowship, Unitarian
 
 # Prayer to Jesus
 
-Prayer, asking Jesus for help, and fellowship are related, but they are not identical. If [the Father alone is Almighty God](../nature.md), Jesus is the [real human](../human.md) Christ whom God raised and exalted, and [the Spirit is God's interaction](../trinity/holy-spirit.md) with His people, how should believers relate to the living Lord Jesus?
+Prayer, asking Jesus for help, and fellowship are related, but they are not identical. If [the Father alone is Almighty God](../divine.md), Jesus is the [real human](../human.md) Christ whom God raised and exalted, and [the Spirit is God's interaction](../trinity/holy-spirit.md) with His people, how should believers relate to the living Lord Jesus?
 
 ## Praying to Jesus
 
@@ -155,7 +155,7 @@ The Father and Son remain distinct within this shared life. Jesus says that the 
 
 ### Shared life and community
 
-Fellowship with Jesus includes shared life with other believers and obedience to his teaching; walking in the light makes this shared life visible (1 John 1:3–7; 2:3–6). The bread and cup are participation in Christ, and those who share one bread form one body (1 Corinthians 10:16–17). [Christ’s body](../../kingdom/christ/body.md) has different members who use their gifts to care for one another (1 Corinthians 12). The church does not replace Jesus or become another mediator. [Christ remains the head](jesus-today.md#christ-remains-the-head), while the community carries out his care. This fellowship does not require hearing a private voice or making every prayer a direct address to Jesus.
+Fellowship with Jesus includes shared life with other believers and obedience to his teaching; walking in the light makes this shared life visible (1 John 1:3–7; 2:3–6). The bread and cup are participation in Christ, and those who share one bread form one body (1 Corinthians 10:16–17). [Christ’s body](https://kingdom.ofgod.info/christ/body) has different members who use their gifts to care for one another (1 Corinthians 12). The church does not replace Jesus or become another mediator. [Christ remains the head](jesus-today.md#christ-remains-the-head), while the community carries out his care. This fellowship does not require hearing a private voice or making every prayer a direct address to Jesus.
 
 A person who prays only to the Father can therefore have full fellowship with Jesus. Fellowship includes trusting the Messiah, receiving his teaching, sharing his table, loving his people, and depending on his living rule.
 

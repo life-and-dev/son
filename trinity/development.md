@@ -317,7 +317,7 @@ The problem with consolidating all these points of the Nicene theology is that:
 * To say all 3 Trinity Members are 1 God and 1 mind, but 3 different personalities: is a *fragmented/split/mixed* personality God (nobody will accept it)
 * To say only the Father is Almighty God and Jesus was a lessor god/angel: is [Arianism](#arianism)
 
-The simple solution is to dismiss statement #4 and accept there is truly only 1 God, [the Father](https://ofgod.info), and that [Jesus is not God](../nature.md), but [the Son of God](../index.md), [the Christ](https://kingdom.ofgod.info/christ), a human Lord [glorified](https://word.ofgod.info/terms/glory) by [his God](../human/has-a-god.md).
+The simple solution is to dismiss statement #4 and accept there is truly only 1 God, [the Father](https://ofgod.info), and that [Jesus is not God](../divine.md), but [the Son of God](../index.md), [the Christ](https://kingdom.ofgod.info/christ), a human Lord [glorified](https://word.ofgod.info/terms/glory) by [his God](../human/has-a-god.md).
 
 However, Trinitarians solve this problem by adding a few more yet another unbiblical definition to solve the Son's *"Dual-Nature"* problem.
 

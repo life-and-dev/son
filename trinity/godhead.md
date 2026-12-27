@@ -9,7 +9,7 @@ The term "Godhead" is an archaic English word synonymous with **"Godhood,"** whi
 
 By the 14th century, [John Wycliffe](https://en.wikipedia.org/wiki/John_Wycliffe) [introduced the word "Godhead"](https://bibleresources.info/the-word-godhead/) to the English Bible to translate the Latin word "divinitas" (divinity) within the text.
 
-In its earliest Biblical sense, the word was used simply to refer to the **divine nature** of the Creator—defining *what* God is rather than *how many* persons He is. However, because there are only three instances of the word in the New Testament, its exact meaning became a subject of historical debate, leading to [various interpretations of the divine nature](../nature.md).
+In its earliest Biblical sense, the word was used simply to refer to the **divine nature** of the Creator—defining *what* God is rather than *how many* persons He is. However, because there are only three instances of the word in the New Testament, its exact meaning became a subject of historical debate, leading to [various interpretations of the divine nature](../divine.md).
 
  Over time, the meaning of Godhead has changed to mean a collection of three co-equal persons. Today, modern dictionaries and ministries often treat the terms "Godhead" and "Trinity" almost interchangeably:
 
@@ -19,9 +19,9 @@ In its earliest Biblical sense, the word was used simply to refer to the **divin
 
 > In theological studies, the term Godhead is used to refer to the concept of the Triune God, or one God in three Persons that include God the Father, God the Son, and God the Holy Spirit. — [Got Questions Ministries](https://www.compellingtruth.org/Godhead.html)
 
-Various [Trinitarian scholars attempted to explain the Godhead](../godhead/trinitarian-version.md) as the Triune God in three Persons.
+Various [Trinitarian scholars attempted to explain the Godhead](../trinity.md) as the Triune God in three Persons.
 
-However, [Jesus teaches a different kind of "Godhead" theology](../godhead/jesus-version.md) in the Gospel of John 13-17.
+However, [Jesus teaches a different kind of "Godhead" theology](../shema/jesus-relationships.md) in the Gospel of John 13-17.
 
 ## Translations
 
@@ -37,7 +37,7 @@ Translations of "Godhead":
 
 Most modern scholars, including those in the [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/G/godhead.html), note that "Godhead" has become an imprecise translation because it carries Trinitarian weight that the original Greek words (which simply mean "divine essence" or "divinity") did not originally carry.
 
-Because there are so few verses about "Godhead", scholars and theologians have historically proposed different interpretations of [what the divine nature truly is](../nature.md).
+Because there are so few verses about "Godhead", scholars and theologians have historically proposed different interpretations of [what the divine nature truly is](../divine.md).
 
 Although, the English word "Godhead" is found in the King James Version (KJV) of the Bible, most other popular [translations](https://word.ofgod.info/translations) does not include that word like the ESV, NIV, NAS, AMP, LSB, NLT, NRSV, CSB, NET, REV and even the NKJV.
 

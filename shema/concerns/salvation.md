@@ -180,7 +180,7 @@ Paul made a distinction between the "Unknown God" and "a man whom He has appoint
 Faith receives particular good news, not an undefined promise that everything will feel better:
 
 - **Who Jesus is:** [The Son of God](../../index.md), [the Christ](https://kingdom.ofgod.info/christ) and the Lord whom God [appointed](#peter-in-corneliuss-household) (John 3:16–17; 20:31; Acts 2:36).
-- **What his death means:** he gave his life as a ransom; his blood is poured out for [forgiveness](https://kingdom.ofgod.info/terms/forgiveness); Christ died for our [sins](https://kingdom.ofgod.info/darkness) (Mark 10:45; Matthew 26:28; 1 Corinthians 15:3). For more on his death and the covenant, see [The Cross](the-cross.draft.md).
+- **What his death means:** he gave his life as a ransom; his blood is poured out for [forgiveness](https://kingdom.ofgod.info/terms/forgiveness); Christ died for our [sins](https://kingdom.ofgod.info/darkness) (Mark 10:45; Matthew 26:28; 1 Corinthians 15:3).
 - **What God did next:** God raised Jesus. His resurrection is essential to the announced forgiveness and the hope of future [life](https://kingdom.ofgod.info/life) (Romans 4:24–25; 1 Corinthians 15:17, 20–23).
 - **What God offers through him:** forgiveness, peace with God, access to grace, and life in the Son’s name (Acts 10:43; Romans 5:1–2; John 20:31).
 

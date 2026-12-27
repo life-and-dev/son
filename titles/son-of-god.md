@@ -237,7 +237,7 @@ Instead, they consistently used relational titles that distinguished Jesus from 
 * "**Holy One of God**" — recognizing His unique position with God
 * "Have you come... **before the time**?" — showing they knew He acted under the Father's authority and timeline
 
-If Jesus were God Himself, why would demons — who existed in the spiritual realm before the foundation of the world (Job 38:7 (ESV)) and knew the truth about [God's nature](nature.md) — consistently use the title "Son of God" rather than simply "God"? Their involuntary confessions reveal what [Trinitarians](../trinity.md) often miss: Jesus' authority came **from** the Father, not **as** the Father.
+If Jesus were God Himself, why would demons — who existed in the spiritual realm before the foundation of the world (Job 38:7 (ESV)) and knew the truth about [God's nature](../divine.md) — consistently use the title "Son of God" rather than simply "God"? Their involuntary confessions reveal what [Trinitarians](../trinity.md) often miss: Jesus' authority came **from** the Father, not **as** the Father.
 
 #### The devil
 

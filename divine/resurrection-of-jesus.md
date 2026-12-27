@@ -9,7 +9,7 @@ The New Testament speaks of both Jesus’ willing authority over his life and Go
 
 > “I have authority to lay it down, and I have authority to take it up again. [This charge](../shema/agency.md) I have **received from my Father**.” — John 10:18 (ESV)
 
-Trinitarians rightly give full weight to John 10:18: Jesus claims authority over his resurrection. The Unitarian reading does not deny this claim. Instead, it reads Jesus’ words alongside the charge he received and the apostles’ repeated proclamation that God raised him (Acts 2:24, 32; Galatians 1:1). Jesus promises and participates in his resurrection; God the Father vindicates and raises His Messiah. See [Can Jesus Raise the Dead?](jesus-can-resurrect-the-dead.draft.md#philippians-320-21).
+Trinitarians rightly give full weight to John 10:18: Jesus claims authority over his resurrection. The Unitarian reading does not deny this claim. Instead, it reads Jesus’ words alongside the charge he received and the apostles’ repeated proclamation that God raised him (Acts 2:24, 32; Galatians 1:1). Jesus promises and participates in his resurrection; God the Father vindicates and raises His Messiah. See [Can Jesus Raise the Dead?](../shema/benefits.md#his-resurrection-is-our-hope).
 
 > [!NOTE]
 > Jesus truly has resurrection authority, yet John and the apostles also place it within [the Father’s commission and action](../shema/agency.md).

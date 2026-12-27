@@ -49,7 +49,7 @@ In the same account of redemption, Christ is the one “**whom God put forward a
 
 The Father’s initiative addresses justice without depicting a payment that made him begin to love (Romans 3:25–26; 5:8–9).
 
-These images belong to one **rescue mission** (salvation) at [the cross](the-cross.md). God warned Adam that disobedience would bring death (Genesis 2:16–17). The humans then disobeyed (Genesis 3:6). Their sin created the need for rescue, not a desire in the Father to cause pain. A firefighter may willingly risk injury to reach someone trapped. The aim is rescue, not suffering to please a commander.
+These images belong to one **rescue mission** (salvation) at the cross. God warned Adam that disobedience would bring death (Genesis 2:16–17). The humans then disobeyed (Genesis 3:6). Their sin created the need for rescue, not a desire in the Father to cause pain. A firefighter may willingly risk injury to reach someone trapped. The aim is rescue, not suffering to please a commander.
 
 ## Raised, Honoured and Followed
 

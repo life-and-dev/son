@@ -5,7 +5,7 @@ keywords: Trinity, Nicaea, Constantinople, Chalcedon, Constantine, Theodosius, i
 
 # Imperial Influence on Trinity Development
 
-Roman emperors substantially shaped fourth- and fifth-century Christian institutions. They convened councils, sponsored preferred parties, and later attached legal privileges or penalties to approved confessions. Convocation, theology, legal enforcement, and later reception must not be treated as one event. Political influence does not determine whether a doctrine is true, but it does qualify claims of effortless unanimity or unchanged public formulation. This historical review accompanies [The Trinity](../trinity.md) and [The Nature Of Jesus Christ](../nature.md).
+Roman emperors substantially shaped fourth- and fifth-century Christian institutions. They convened councils, sponsored preferred parties, and later attached legal privileges or penalties to approved confessions. Convocation, theology, legal enforcement, and later reception must not be treated as one event. Political influence does not determine whether a doctrine is true, but it does qualify claims of effortless unanimity or unchanged public formulation. This historical review accompanies [The Trinity](../trinity.md) and [The Nature Of Jesus Christ](../../divine.md).
 
 ## Documented history
 

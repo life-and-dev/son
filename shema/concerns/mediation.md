@@ -57,7 +57,7 @@ Paul also wrote:
 > [!NOTE]
 > Note the plurals that the apostles are using. *This seems to suggest that mediation or intercession is done collectively. Neither author says Jesus hears every sin separately or presents every individual's cases one by one.*
 
-What they do affirm is a **single ransom** with broad scope, **access received through [faith](faith.md)**, and the risen Jesus' **continuing intercession** for believers.
+What they do affirm is a **single ransom** with broad scope, **access received through [faith](https://word.ofgod.info/terms/faith)**, and the risen Jesus' **continuing intercession** for believers.
 
 ## What Does Mediator Mean in Terms of Jesus?
 

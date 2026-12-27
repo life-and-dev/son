@@ -177,7 +177,7 @@ However, since the prophecy identifies an Israelite prophet, it also needs to es
 
 Paul grounds death and resurrection in two men (1 Corinthians 15:21-22):
 
-> “Thus it is written, ‘The first man Adam became a living being’; [the last Adam](../human/why.md#the-last-adam-second-adam) became a **life-giving spirit**. But it is not the spiritual that is first but the natural, and then the spiritual.” — 1 Corinthians 15:45-46 (ESV)
+> “Thus it is written, ‘The first man Adam became a living being’; [the last Adam](../shema/benefits.md#restoring-humanity) became a **life-giving spirit**. But it is not the spiritual that is first but the natural, and then the spiritual.” — 1 Corinthians 15:45-46 (ESV)
 
 Romans 5:15-19 likewise contrasts Adam’s disobedience with “the one man Jesus Christ” and his obedience.
 
@@ -211,7 +211,7 @@ Paul writes:
 
 > “We know that Christ, being raised from the dead, will **never die again**; death no longer has dominion over him. For the death he died he died to sin, once for all, but the life he lives he lives to God.” — Romans 6:9-10 (ESV)
 
-Peter likewise says that the Father raised Jesus and gave him glory (1 Peter 1:21). The human Messiah who died [now possesses endless life](../human/why.md#the-firstfruits-of-resurrection).
+Peter likewise says that the Father raised Jesus and gave him glory (1 Peter 1:21). The human Messiah who died [now possesses endless life](../shema/benefits.md#his-resurrection-is-our-hope).
 
 **Objection**
 
