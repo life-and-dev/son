@@ -51,7 +51,7 @@ However, Yeshua from the Hebrew root יֵשׁוּעַ means [**"Yahweh saves"** 
 
 ### In the name of Jesus
 
-To act “in the name of Jesus” is to [act under his authority](https://word.ofgod.info/terms/name), not to use a phrase as a magic formula. Asked, “By what **power** or by what **name** did you do this?”, Peter attributed the healing to “the **name of Jesus Christ of Nazareth**” (Acts 4:7–10). Jesus likewise said, “I have come in my **Father’s name**” (John 5:43). The phrase concerns authority and representation; see the study of [name](../word/terms/name.md).
+To act “in the name of Jesus” is to [act under his authority](https://word.ofgod.info/terms/name), not to use a phrase as a magic formula. Asked, “By what **power** or by what **name** did you do this?”, Peter attributed the healing to “the **name of Jesus Christ of Nazareth**” (Acts 4:7–10). Jesus likewise said, “I have come in my **Father’s name**” (John 5:43). The phrase concerns authority and representation; see the study of [name](https://word.ofgod.info/terms/name).
 
 In prayer, Jesus told his disciples to ask the Father “in my **name**” (John 16:23–27). The believers’ prayer to God in Acts 4:24–30 likewise sought help to carry out Jesus’ commission. These examples show Father-directed prayer under Jesus’ authority, not a requirement to pronounce a particular name.
 
