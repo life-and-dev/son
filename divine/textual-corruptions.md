@@ -47,3 +47,7 @@ The earliest manuscripts and all modern English bible Translations render:
 Yet, some late Latin manuscripts render:
 
 > ... our **God** Jesus ...
+
+---
+
+*For more a comprehensive list of textual corruptions see [Debated Texts](texts.md#textual-corruptions).*
