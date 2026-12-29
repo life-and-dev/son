@@ -81,7 +81,10 @@ menu:
   - trinity:
     - development
     - witnesses
-    - godhead
+    - godhead:
+      - The Father: /shema
+      - The Son: /dual-nature
+      - The Spirit: https://ofgod.info/spirit
     - proof:
       - Prophecies: https://prophecies.ofgod.info/trinitarian
       - genesis-18
@@ -90,10 +93,6 @@ menu:
       - ephesians-4-6
       - 1-john-5-7
       - one
-    - Members of the Trinity: ===
-    - The Father: /shema
-    - The Son: /dual-nature
-    - holy-spirit
   - shema:
     - concerns:
       - antichrist

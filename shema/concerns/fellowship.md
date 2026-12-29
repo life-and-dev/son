@@ -38,7 +38,7 @@ The Father’s reach is not limited by human distance. Solomon says even the hig
 
 Paul closes one letter with “the **fellowship** of the Holy Spirit” (2 Corinthians 13:14). In another, he appeals to “**participation** in the Spirit” as he urges believers toward shared love, unity, and humility rather than rivalry (Philippians 2:1–4). The wording can draw attention both to participation in God’s Spirit and to the fellowship the Spirit produces. The phrase alone does not settle a dispute about the Spirit’s personhood.
 
-[God’s Spirit](../../trinity/holy-spirit.md) is his active presence among believers, not a replacement for Jesus or a requirement for a second private conversation. The Spirit’s gifts serve the common good, and believers are formed into one [body](https://kingdom.ofgod.info/christ/body) in one Spirit (1 Corinthians 12:7, 12–13). Paul also associates the Spirit with belonging to Christ, being led as God’s children, and awaiting inheritance with him (Romans 8:9–17). Thus fellowship of the Spirit has both a shared source and effects that neighbours can see.
+[God’s Spirit](../https://ofgod.info/spirit.md) is his active presence among believers, not a replacement for Jesus or a requirement for a second private conversation. The Spirit’s gifts serve the common good, and believers are formed into one [body](https://kingdom.ofgod.info/christ/body) in one Spirit (1 Corinthians 12:7, 12–13). Paul also associates the Spirit with belonging to Christ, being led as God’s children, and awaiting inheritance with him (Romans 8:9–17). Thus fellowship of the Spirit has both a shared source and effects that neighbours can see.
 
 ## The living Lord and prayer
 

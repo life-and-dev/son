@@ -258,7 +258,7 @@ The orthodox Trinity defines one God as three distinct, coequal and coeternal pe
 
 The [historical-continuity evidence](#was-the-trinity-israels-original-belief) also challenges the claim that Israel explicitly inherited this definition.
 
-Jesus [calls the Father his God](#jesus-was-not-god), has a [distinct and subordinate will](#jesus-has-different-will-than-his-god), [truly dies](human/limitations.md), and is [raised by God](#the-death-of-christ). [The Holy Spirit](trinity/holy-spirit.md) is described as [God's own presence and power](trinity/holy-spirit.md#the-holy-spirit-is-presence-of-god-himself), proceeding [from the Father](trinity/holy-spirit.md#jesus-taught-the-holy-spirit-comes-from-the-father), rather than as a *separate coequal God*.
+Jesus [calls the Father his God](#jesus-was-not-god), has a [distinct and subordinate will](#jesus-has-different-will-than-his-god), [truly dies](human/limitations.md), and is [raised by God](#the-death-of-christ). [The Holy Spirit](http://ofgod.info/spirit) is described as [God's own presence and power](http://ofgod.info/spirit#the-holy-spirit-is-presence-of-god-himself), proceeding [from the Father](http://ofgod.info/spirit#jesus-taught-the-holy-spirit-comes-from-the-father), rather than as a *separate coequal God*.
 
 No passage [defines God as three coequal persons or Jesus as possessing two natures](#missing-evidence). Later creed terms, including [*homoousios*](trinity/development.md#the-problem-with-homoousios), and the [dual-nature formulation](trinity/development.md#dual-nature) cannot replace explicit Scripture. If even one required claim fails, the Trinity definition fails. This article argues that all its central claims fail.
 

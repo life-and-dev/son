@@ -144,7 +144,7 @@ Some people mistakenly belief *"Christ" is [God's name](https:://ofgod.info/name
 
 > As for the word that He sent to Israel, preaching good news of peace through Jesus **Christ** (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: how **God anointed Jesus** of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, **for God was with him**. — Acts 10:36-38 (ESV)
 
-To be anointed as the king, prophet, saviour and so forth, you **need a superior authority**. **God is the superior authority of Jesus** because **God anointed Jesus**. God does not need to anoint Himself because He is already almighty. Paul explains that as God's anointed, Jesus act on behalf of God with God's power. For example Jesus was able to heal those oppressed by the devil. Then Peter explains, this is possible because **"God was with him"**. This shows that the source of this power was not Jesus independant nature, but [the Holy Spirit of God](../trinity/holy-spirit.md) working through Jesus.
+To be anointed as the king, prophet, saviour and so forth, you **need a superior authority**. **God is the superior authority of Jesus** because **God anointed Jesus**. God does not need to anoint Himself because He is already almighty. Paul explains that as God's anointed, Jesus act on behalf of God with God's power. For example Jesus was able to heal those oppressed by the devil. Then Peter explains, this is possible because **"God was with him"**. This shows that the source of this power was not Jesus independant nature, but [the Holy Spirit of God](https://ofgod.info/spirit.md) working through Jesus.
 
 Paul continues:
 

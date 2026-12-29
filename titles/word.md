@@ -265,7 +265,7 @@ John's gospel includes multiple witnesses testifying about Jesus:
 - Nathanael: "You are the Son of God; you are the King of Israel" (John 1:49). Not the "God of Israel", but the King appointed by God.
 
 > [!NOTE]
-> If the purpose of John 1 was to introduce the [Trinity](../trinity.md), he would have mentioned [the Holy Spirit](../trinity/holy-spirit.md) person too.
+> If the purpose of John 1 was to introduce the [Trinity](../trinity.md), he would have mentioned [the Holy Spirit](https://ofgod.info/spirit.md) person too.
 
 Let's now examine John 1 verse by verse.
 

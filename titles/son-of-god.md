@@ -82,7 +82,7 @@ Jesus' sinlessness qualified Him to inherit not merely as a beneficiary, but as 
 
 Believers, by contrast, do not inherit God's kingdom because of personal sinlessness. We were once among the unrighteous who could not inherit (1 Corinthians 6:9-10). But through faith in Christ, we are "washed, sanctified, justified in the name of the Lord Jesus Christ" (1 Corinthians 6:11) and **adopted as sons**:
 
-> For **all** who are led by [the Spirit of God](../trinity/holy-spirit.md) are **sons of God**. For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom **we** cry, "Abba! Father!" The Spirit himself bears witness with our spirit that **we are children of God**, and if children, then heirs — heirs of God** and **fellow heirs with Christ**, provided we suffer with him in order that we may also be glorified with him. — Romans 8:14-17 (ESV)
+> For **all** who are led by [the Spirit of God](https://ofgod.info/spirit.md) are **sons of God**. For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom **we** cry, "Abba! Father!" The Spirit himself bears witness with our spirit that **we are children of God**, and if children, then heirs — heirs of God** and **fellow heirs with Christ**, provided we suffer with him in order that we may also be glorified with him. — Romans 8:14-17 (ESV)
 
 Notice the distinction: We are **fellow heirs WITH Christ**, not independent heirs. We inherit as **participants** in the kingdom under Christ's lordship, not as lords ourselves.
 
@@ -295,7 +295,7 @@ From a scientific perspective, very little information is given about how Jesus 
 
 > When his mother Mary had been betrothed to Joseph, before they came together she was found **to be with child from the Holy Spirit**. — Matthew 1:18 (ESV); Luke 1:31-35
 
-Mary had no husband, and the Holy Spirit impregnated her. This technically makes [the Holy Spirit](../trinity/holy-spirit.md) Jesus' biological Father. This is a problem for [Trinitarians](../trinity.md) who believe the Holy Spirit is a distinct person from "the Father"; yet throughout Scripture, Jesus consistently calls a different member of the Trinity "Father", instead of the Holy Spirit.
+Mary had no husband, and the Holy Spirit impregnated her. This technically makes [the Holy Spirit](https://ofgod.info/spirit.md) Jesus' biological Father. This is a problem for [Trinitarians](../trinity.md) who believe the Holy Spirit is a distinct person from "the Father"; yet throughout Scripture, Jesus consistently calls a different member of the Trinity "Father", instead of the Holy Spirit.
 
 ### Adam: A Precedent for Divine Sonship
 

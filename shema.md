@@ -4,7 +4,7 @@ keywords: Shema, Trinity, oneness of God, Deuteronomy 6:4, echad, monotheism, on
 ---
 # The Shema (1 God = 1 Person)
 
-As a non-Jewish Christian, I struggled with a fundamental question: [How can the Trinity be one?](trinity/godhead.md) [I was taught that God is three persons](trinity.md) in one [Godhead](trinity/godhead.md). The Father is God, [the Son is God](titles/son-of-god.md), and [the Holy Spirit is God](trinity/holy-spirit.md).
+As a non-Jewish Christian, I struggled with a fundamental question: [How can the Trinity be one?](trinity/godhead.md) [I was taught that God is three persons](trinity.md) in one [Godhead](trinity/godhead.md). The Father is God, [the Son is God](titles/son-of-god.md), and [the Holy Spirit is God](http://ofgod.info/spirit).
 
 Yet we proclaim there is [only one God](shema/unitarianism.md). This seemed contradictory. If three distinct persons are each fully God, how can we honestly say God is one? I needed to understand what Scripture actually teaches about the oneness of God.
 
@@ -250,7 +250,7 @@ Paul confirms this understanding by calling [the Father](https://ofgod.info) "Go
 >
 > — Ephesians 4:4-6 (ESV)
 
-Paul lists the "one Lord" is listed separately from "one God and Father". [Trinitarians](trinity.md) would argue that the "one spirit" refers to the [Holy Spirit](trinity/holy-spirit.md), the third person of the [Godhead](trinity/godhead.md). However, Paul himself immediately explain which spirit he is referring to "just as you were called to the one hope that belongs to your call". In other words, he does not define "one spirit" as a distinct person, but instead the collective spirit of the "one body and one spirit".
+Paul lists the "one Lord" is listed separately from "one God and Father". [Trinitarians](trinity.md) would argue that the "one spirit" refers to the [Holy Spirit](http://ofgod.info/spirit), the third person of the [Godhead](trinity/godhead.md). However, Paul himself immediately explain which spirit he is referring to "just as you were called to the one hope that belongs to your call". In other words, he does not define "one spirit" as a distinct person, but instead the collective spirit of the "one body and one spirit".
 
 Paul wrote to Timothy:
 

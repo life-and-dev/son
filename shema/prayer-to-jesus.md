@@ -5,7 +5,7 @@ keywords: prayer to Jesus, prayer to the Father, Christian fellowship, Unitarian
 
 # Prayer to Jesus
 
-Prayer, asking Jesus for help, and fellowship are related, but they are not identical. If [the Father alone is Almighty God](../divine.md), Jesus is the [real human](../human.md) Christ whom God raised and exalted, and [the Spirit is God's interaction](../trinity/holy-spirit.md) with His people, how should believers relate to the living Lord Jesus?
+Prayer, asking Jesus for help, and fellowship are related, but they are not identical. If [the Father alone is Almighty God](../divine.md), Jesus is the [real human](../human.md) Christ whom God raised and exalted, and [the Spirit is God's interaction](https://ofgod.info/spirit.md) with His people, how should believers relate to the living Lord Jesus?
 
 ## Praying to Jesus
 

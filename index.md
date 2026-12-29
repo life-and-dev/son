@@ -91,7 +91,7 @@ This view too has problems:
 - Nowhere in nature does the same being have two different natures. It is a philosophical concept, not a natural one.
 - This philosophy is [very complex, difficult to understand or to explain and hard to prove](divine/texts.md).
 - Despite [the importance of the Gospel message](https://kingdom.ofgod.info/light), this philosophy is never described anywhere in the Bible.
-- [The Holy Spirit](trinity/holy-spirit.md) is never worshipped, enthroned, glorified and is always missing in visions of the Son and the Father.
+- [The Holy Spirit](http://ofgod.info/spirit) is never worshipped, enthroned, glorified and is always missing in visions of the Son and the Father.
 
 Evidence shows there were various attempts by the [church](https://church.ofgod.info) to [alter the Bible](divine/textual-corruptions.md) to eliminate biblical contradictions with their theology or to prove their view, for example, the [Johannine Comma](trinity/proof/1-john-5-7.md).
 
@@ -125,7 +125,7 @@ The [simplest solution](shema/jesus-relationships.md) is to [trust](https://word
    - To [trust](https://word.ofgod.info/terms/faith) God until [death](https://kingdom.ofgod.info/death) like [His Son](titles/son-of-god.md), [Jesus](name.md) [Christ](https://kingdom.ofgod.info/christ).
    - To proclaim [the true message of salvation](https://kingdom.ofgod.info/life/salvation) according to God's spoken and written [Word](https://word.ofgod.info).
 
-The infinite, uncreated almighty God [speaks and acts through His servants](shema/agency.md) like Moses, the prophets and Jesus (Deuteronomy 18:15-19; Acts 3:22) by equipping them with His [Spirit](trinity/holy-spirit.md) to do wonders (Acts 2:22; 10:38) so that His servants may be the [light](https://kingdom.ofgod.info/light) in the [darkness](https://kingdom.ofgod.info/darkness) of this world.
+The infinite, uncreated almighty God [speaks and acts through His servants](shema/agency.md) like Moses, the prophets and Jesus (Deuteronomy 18:15-19; Acts 3:22) by equipping them with His [Spirit](http://ofgod.info/spirit) to do wonders (Acts 2:22; 10:38) so that His servants may be the [light](https://kingdom.ofgod.info/light) in the [darkness](https://kingdom.ofgod.info/darkness) of this world.
 
 ## Belief
 
