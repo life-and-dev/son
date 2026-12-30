@@ -3,28 +3,52 @@ description: Bible passages used for and against claims about God the Father, Je
 keywords: classifications, Trinity, Yahweh, Father, proof texts, identity claims, biblical Unitarianism, LSB
 ---
 
-# Classifications
+# Debated Texts
 
-This guide examines Bible passages used for and against 16 distinct claims about God the Father, Jesus, the Holy Spirit and the Trinity. It lists passages in canonical order with a relevant clause, a brief reason, a classification and a link to related discussion. Translation variants are quoted only when the case depends on them.
+The greatest debates in church history was about the divinity of Jesus Christ in monotheistic Christianity.
 
-The citation table counts 386 passage occurrences, not a count of unique Bible references. A passage used for different claims is counted separately for each claim. One additional pronoun pattern is discussed separately and is not included in the citation table. Counts describe the material listed; they are not a verdict on the claims.
+Those who believe Jesus Christ is divine need to explain:
 
-The claim that God the Father equals Jesus asks whether they are the same person, not whether they share divinity. *Divine* means divine by nature, and *God's human body* means literal bodily embodiment, not representation. The Spirit identity claims distinguish God's own active presence from a distinct person; a distinct person is not inherently another god. *Trinity* means one God in three persons, not three gods. A statement may directly support a narrower claim while supporting another claim only by inference.
+1. **How both Jesus and the Father can be God** if the Bible is clear that there is **only 1 God**. Some churches resolve this paradox with philosophies like Modalism, Partialism, Subordinationism and Trinitarianism of which the latter is the most popular philosophy, because most modern churches condemn the other philosophies as herecies.
+2. **How Jesus and the Father are distinct persons** if they are the **same God**. They have interaction, distinct wills, which implies different minds or personalities, different natures, can be separated and reunited. This refutes Modalism, but other philosophies allow the same God to have multiple personalities.
+3. **Genuine human blood and death is required** for Christ's sacrifice while **God is immortal and argubly not human**. Furthermore, **Christ took the sin upon himself** while **God remains guiltless, holy and uncontaminated**. This refutes Partialism, but Subordinationist and Trinitarians defend that "the Son" person in the Godhead has was a real distinct human which allow the other persons in the Godhead to continue being immortal, spirit and holy.
+4. **No human is eternal by nature or have divine abilities like immortality, omniscience, omnipotence, etc.** This would mean Jesus would had to be a super-human or demi-god which supports the Subordinationist view. Trinitarians defend that Jesus is a special case with two simultaneous natures allowing him to be both divine and human simultaneously. Logically this would render 2 distinct Jesuses, but according to the philosophy's definition they view it as 1 person with 2 natures. According to this philosophy, it allows Jesus to be genuine human in his human nature without losing his divine abilities in his divine nature.
+5. **Who is YHWH (Yahweh or the LORD)?** Even among Trinitarians, there are **no consistent explanation** who Yahweh is:
+   - If Yahweh is the Father, then Jesus is absent in the Old Testament. Some resolve this by claiming the angel of the LORD is Jesus which is the Subordinationism heresy.
+   - If Yahweh is Jesus, then the Father is absent in the Old Testament. Some resolve this by claiming Jesus is the Father which is the Modalism heresy.
+   - If Yahweh is a collection of all divine personalities then all Bibles are incorrectly transted with singular pronouns refering to a multi-personal God.
+   - If Yahweh is only a divine title which could be applied to any single divine persons, then the God of Israel has no identity or name which is argubly a blasphemous view and contradicting multiple Scriptures.
+6. **Who or what is the Holy Spirit?** Trinitarians also need to proof that the Holy Spirit is the third divine person, distinct from the Father and the Son, otherwise the fundamental Trinitarian formula fails to identify 3 divine persons and that would be devastating to the Trinitarian philosophy.
+
+Those who believe Jesus Christ is genuinely human and not divine needs no later church philosphies to explain their position. Their view is easy to understand and consistent:
+
+1. **Only the Father is God**, as **Yahweh**, as 1 divine person, Who is immortal, omniscient, omnipotent, eternal, etc. No multi-person ontology, incarnation or dual-nature philosophies are needed to explain God.
+2. **Jesus is the Christ**, not God. This also benefits the Gospel message:
+   - This allows him to be genuinely human with blood, experience real suffering and true death. This is much more honorable than a divine being limiting himself to put up a show.
+   - The fact that Jesus voluntarily, as a distinct person which no backup divine power, choose to suffer and give up his life bring honor and glory to both himself (because of his choice) and God (who did not force him).
+   - This view allows the distinct immortal God to resurrected the mortal Jesus to demonstrate that humanity is saved.
+   - This view explains why God had to anoint him as the Christ, glorify him as His Son and to exalt him above all authority. No almighty God needs to anoint, glorify or exalt Himself into a position.
+   - This places Jesus, the anointed King of God (Christ), into a position to represent humanity before God as well as to fairly judge humanity as a human.
+3. **The Spirit of God is God's own Spirit**, instead of another god or distinct divine person. Under this view, the Spirit could be understood how we perceive an infinite uncreated God's interaction with His creation. As we do things with our hands, God also do things with His Spirit. Therefore when something was done by the Spirit of God, it means God Himself did it.
 
 > [!TIP]
 > The Legacy Standard Bible, a relatively formal translation, is the default unless an argument depends on another wording. In the Old Testament it uses “Yahweh” for YHWH. Other translations commonly use “LORD” for the divine name which could be confused with the “Lord” title of Jesus.
 >
 > Classify the argument for the specific claim, not the passage in isolation. Decisively faulty or late wording belongs under *Translation*; reputable competing readings belong under *Ambiguous* when the passage alone cannot resolve them. An actual contradiction in the immediate context belongs under *Weak*; an argument that needs an additional premise or further evidence belongs under *Implicit* when it does not violate the context.
 >
-> - *Weak*: The immediate context disproves the argument, so the phrase must be taken out of context, or the argument relies on an unbiblical assumption, such as a later developed Christology, philosophy or mythology.
+> - *Weak*: The immediate context disproves the argument, so the phrase must be taken out of context, or the argument relies on an unproven assumption or unbiblical evidence such as a later developed Christology, philosophy or mythology.
 > - *Translation*: The argument depends on a late or specific manuscript or a biased translation, where earlier manuscripts refute the argument or the translation is demonstrably erroneous.
-> - *Ambiguous*: The context may favour the argument, but the same passage and context can also support an opposing view. This includes difficult translation, multiple meanings of words or phrases, reputable manuscript disagreements, punctuation that changes meaning when the source texts lacked punctuation, different definitions of a concept, unclear pronoun references or subjects, and literal versus figurative readings, including idioms. Symbolic passages such as prophecies may also have multiple interpretations; fulfilment is needed to establish an interpretation.
-> - *Implicit*: The argument may fit the context but requires interpretation, reasoning or further evidence rather than being directly stated. This includes assuming the author's agreement with a theory being tested in an unrelated dialogue, event or statement; a reading contradicted at least twice elsewhere in the same book and requiring explanation; and reasoning not based on a direct scriptural statement but indirectly supported by the Bible, such as statistics or patterns.
-> - *Explicit*: The argument is directly supported by both the scripture and its context, without ambiguity, contradictions or translation disputes.
+> - *Ambiguous*: The scripture addresses the disputed point, but an unresolved uncertainty in its wording or textual variant also allows it to support an opposing claim. This may result from unclear pronoun references, grammar, punctuation, word meanings, figurative or idiomatic language. Alternative explanations of a statement or competing deductions from it do not establish ambiguity.
+> - *Implicit*: The scripture does not directly state the disputed claim. Establishing it requires additional reasoning, assumptions or supporting evidence, regardless of whether opposing explanations exist.
+> - *Explicit*: The scripture directly states the disputed claim in context, regardless of whether an opposing view can explain or reconcile the statement.
 
 ## Yahweh = the Trinity
 
-This view understands Yahweh as the name of the Father, Son and Holy Spirit collectively as one God, rather than of only one of them.
+This view understands that the Trinity exists and that Yahweh is collectively one God in three persons, namely the Father, the Son and the Spirit.
+
+### Weak
+
+1. **Revelation 1:4-5** — “from the **seven Spirits** who are before His throne, and from Jesus Christ”. A sevenfold Spirit reading can support a triadic pattern, but it relies on unbiblical philosophies.
 
 ### Translation
 
@@ -32,28 +56,26 @@ This view understands Yahweh as the name of the Father, Son and Holy Spirit coll
 
 ### Ambiguous
 
-1. **Genesis 1:26** — “Let Us make man in **Our image**”. Some hear [divine persons speaking, while others hear God addressing his heavenly court or speaking to Adam and Eve](divine/creator.md#genesis-126-man-in-our-image). The reading do not identify three persons.
-2. **Genesis 3:22** — “the man has become like **one of Us** to know good and evil”. The plural may address [divine persons or heavenly beings](trinity/proof.md#genesis-322), so it does not settle the Trinity claim.
-3. **Genesis 11:7** — “Come, let **Us** go down and there confuse their language”. The plural may refer to [divine persons or the heavenly court](trinity/proof.md#genesis-117), without identifying three persons.
-4. **Isaiah 6:8** — “Whom shall **I** send, and who will go for **Us**?”. Some read the singular and plural as [divine plurality, while the heavenly beings in the vision offer another audience](trinity/proof.md#isaiah-68) for the plural.
-5. **Isaiah 48:16** — “So now Lord Yahweh has sent **Me**, and His Spirit”. [The speaker's identity and the Spirit's role are disputed](trinity/proof.md#father-son-and-spirit-is-god), so naming three does not settle their identity as the Trinity.
-6. **Ephesians 4:4-6** — “one **Spirit** ... one Lord ... one God and Father of all”. Their coordinated place can support a triadic pattern, but the passage does [not explicitly equate all three with Yahweh](trinity/proof/ephesians-4-6.md#ephesians-46-1-god-and-father).
-7. **Revelation 1:4-5** — “from the **seven Spirits** who are before His throne, and from Jesus Christ”. A sevenfold Spirit reading can support a triadic pattern, but the symbolic seven spirits admit [other interpretations](trinity/proof.md#father-son-and-spirit-is-god).
+1. **Ephesians 4:4-6** — “one **Spirit** ... one Lord ... one God and Father of all”. Their coordinated place can support a triadic pattern, but the passage does [not explicitly equate all three with Yahweh](trinity/proof/ephesians-4-6.md#ephesians-46-1-god-and-father). The opposing view understand that "one God" is the "Father of all" instead of the Trinity.
 
 ### Implicit
 
 1. **Genesis 1:1-2** — “the **Spirit of God** was hovering over the surface of the waters”. Reading the Spirit as a distinct divine person requires further evidence, since [God's own Spirit](https://ofgod.info/spirit) can also be in view.
-2. **Matthew 3:16-17** — “the **Spirit of God** descending like a dove”. The heavenly voice identifies Jesus as "Son". Although all 3 persons of the Trinity appear in the same passage, they [appear distinct instead of as 1 God](divine/similarities.md#jesus-is-a-different-person-from-his-father).
-3. **Matthew 28:19** — “baptizing them in the **name** of the Father and the Son and the Holy Spirit”. The shared formula can support a triadic inference, but [a joint name does not by itself define the three as one God](trinity/proof/matthew-28-19.md#matthew-2819-baptism-formula).
-4. **John 14:16-17** — “I will ask the Father, and He will give you another **[Advocate](https://ofgod.info/spirit)**”. The distinction can fit three-person theology, but the passage does not explicitly define all three as Yahweh.
-5. **John 15:26** — “the **[Advocate](http://ofgod.info/spirit)** comes, whom I will send to you from the Father”. The Spirit's activity can support a distinct-person reading, but the threefold relationship alone does not establish the Trinity.
-6. **1 Corinthians 12:4-6** — “the same **Spirit** ... the same Lord ... the same God”. Their coordinated activity can [support a triadic pattern](trinity/proof.md#father-son-and-spirit-is-god), but shared work does not by itself establish strict divine identity.
-7. **2 Corinthians 13:14** — “the love of God, and the **fellowship of the Holy Spirit**”. The [threefold blessing](trinity/proof.md#pauls-closing) fits a Trinitarian reading, but does not define the three as one God.
-8. **1 Peter 1:2** — “God the Father ... the Spirit ... **Jesus Christ**”. The [threefold roles](trinity/witnesses.md#peter) can fit Trinitarian belief, but a shared saving work does not alone define their identity as one God.
+2. **Genesis 1:26** — “Let Us make man in **Our image**”. Some hear [divine persons speaking, while others hear God addressing his heavenly court or speaking to Adam and Eve](divine/creator.md#genesis-126-man-in-our-image). The reading do not identify three persons.
+3. **Genesis 3:22** — “the man has become like **one of Us** to know good and evil”. The plural may address [divine persons or heavenly beings](trinity/proof.md#genesis-322), so it does not settle the Trinity claim.
+4. **Genesis 11:7** — “Come, let **Us** go down and there confuse their language”. The plural may refer to [divine persons or the heavenly court](trinity/proof.md#genesis-117), without identifying three persons.
+5. **Isaiah 6:8** — “Whom shall **I** send, and who will go for **Us**?”. Some read the singular and plural as [divine plurality, while the heavenly beings in the vision offer another audience](trinity/proof.md#isaiah-68) for the plural.
+6. **Matthew 3:16-17** — “the **Spirit of God** descending like a dove”. The heavenly voice identifies Jesus as "Son". Although all 3 persons of the Trinity appear in the same passage, they [appear distinct instead of as 1 God](divine/similarities.md#jesus-is-a-different-person-from-his-father).
+7. **Matthew 28:19** — “baptizing them in the **name** of the Father and the Son and the Holy Spirit”. The shared formula can support a triadic inference, but [a joint name does not by itself define the three as one God](trinity/proof/matthew-28-19.md#matthew-2819-baptism-formula).
+8. **John 14:16-17** — “I will ask the Father, and He will give you another **[Advocate](https://ofgod.info/spirit)**”. The distinction can fit three-person theology, but the passage does not explicitly define all three as Yahweh.
+9. **John 15:26** — “the **[Advocate](http://ofgod.info/spirit)** comes, whom I will send to you from the Father”. The Spirit's activity can support a distinct-person reading, but the threefold relationship alone does not establish the Trinity.
+10. **1 Corinthians 12:4-6** — “the same **Spirit** ... the same Lord ... the same God”. Their coordinated activity can [support a triadic pattern](trinity/proof.md#father-son-and-spirit-is-god), but shared work does not by itself establish strict divine identity.
+11. **2 Corinthians 13:14** — “the love of God, and the **fellowship of the Holy Spirit**”. The [threefold blessing](trinity/proof.md#pauls-closing) fits a Trinitarian reading, but does not define the three as one God.
+12. **1 Peter 1:2** — “God the Father ... the Spirit ... **Jesus Christ**”. The [threefold roles](trinity/witnesses.md#peter) can fit Trinitarian belief, but a shared saving work does not alone define their identity as one God.
 
 ## Yahweh ≠ the Trinity
 
-This view holds that Yahweh is one God with one personality, instead of a composition of three divine persons.
+This view holds that the Trinity does not exist and that Yahweh is one God with one personality, instead of a composition of three divine persons.
 
 ### Ambiguous
 
@@ -61,13 +83,16 @@ This view holds that Yahweh is one God with one personality, instead of a compos
 
 ### Implicit
 
-1. **Deuteronomy 32:39** — “I, I am He ... there is **no god** besides Me”. The speaker claims exclusive divine identity in a singular voice. Reading that speaker as one person supports the claim, but a triune God or one person speaking for God could also use singular language. See [God in the Old Testament](shema.md#god-in-the-old-testament).
-2. **Isaiah 43:10-11** — “there is **no savior** besides Me”. Yahweh calls witnesses to recognise the singular speaker as God and sole saviour. This can contribute to a one-person reading, but singular speech alone does not rule out a triune God or one person speaking for God. See [God in the Old Testament](shema.md#god-in-the-old-testament).
-3. **Isaiah 44:6-8** — “I am the **first**, and I am the last”. Yahweh speaks as the first and last and calls witnesses to the absence of another God. A one-person reading of the speaker supports the claim, but a triune God or one person speaking for God could also use this language. See [God in the Old Testament](shema.md#god-in-the-old-testament).
-4. **John 17:3** — “You, the **only true God**, and Jesus Christ whom You have sent”. Jesus addresses the Father as the only true God and distinguishes the sender from himself. The argument that this identifies God as one person requires further inference; Trinitarians distinguish the persons without excluding the Son from divine nature. See [God in the New Testament](shema.md#god-in-the-new-testament).
-5. **Galatians 3:20** — “a mediator is not for one person only, whereas **God is one**”. This could be interpreted that [God only has one personality](trinity/proof/one.md#defining-one) or there is [only one God distinct from the mediator, Jesus](trinity/proof/one.md#defining-one). Either way the Trinity is refuted such that Yahweh cannot be it.
-6. **1 Timothy 2:5** — “one God, and one **mediator** also between God and men, the man Christ Jesus”. The distinction between God and the mediator can support a one-person reading of God, but the passage does not state a number of divine persons; Trinitarians distinguish the mediator's person without denying divine nature. See [Mediator](human.md#mediator).
-7. **Pronoun pattern** — Singular pronouns repeatedly portray God as a single speaker or addressee. This cumulative pattern can support a one-person reading, but singular language alone does not disprove a triune God or exclude one person speaking for God.
+1. **Isaiah 43:10-11** — “there is **no savior** besides Me”. Yahweh calls witnesses to recognise [the singular speaker as God and sole saviour](shema.md#god-in-the-old-testament). This can contribute to a one-person reading, but singular speech alone does not rule out a triune God or one person speaking for God.
+2. **Isaiah 44:6-8** — “I am **the first, and I am the last**”. Yahweh speaks as the first and last and calls witnesses to the [absence of another God](shema.md#god-in-the-old-testament). A one-person reading of the speaker supports the claim, but a triune God or one person speaking for God could also use this language.
+
+### Explicit
+
+1. **Deuteronomy 32:39** — “See now that I, **I am He *[Yahweh]***, and there is **no god besides Me**; It is I who put to death and give life.” [The speaker claims exclusive divine identity in a singular voice claiming there are no other gods](shema.md#god-in-the-old-testament) Reading that speaker as one person supports the claim, but a triune God or one person speaking for God could also use singular language.
+2. **John 17:3** — “You, the **only true God**, and Jesus Christ whom You have sent”. Jesus addresses the Father as [the only true God and distinguishes the sender from himself](shema.md#god-in-the-new-testament).
+3. **Galatians 3:20** — “a mediator is not for one person only, whereas **God is one**”. This could be interpreted that [God only has one personality](trinity/proof/one.md#defining-one) or there is [only one God distinct from the mediator, Jesus](trinity/proof/one.md#defining-one). Either way the Trinity is refuted such that Yahweh cannot be it.
+4. **1 Timothy 2:5** — “one God, and one **mediator** also between God and men, the man Christ Jesus”. The [distinction between God and the mediator](human.md#mediator) can support a one-person reading of God, but the passage does not state a number of divine persons. Trinitarians also distinguish the mediator's person without denying divine nature of the mediator, however the text does not explicitly say that.
+5. **Pronoun pattern** — Singular pronouns repeatedly portray God as a single speaker or addressee. This cumulative pattern support a one-person reading. Although philosophical explanations exist why the Triune God could be addressed with singular pronouns, the natural Hebrew, Greek and English readings are that a singular pronoun refers to a single person.
 
 ## Yahweh = the Father or Spirit
 
@@ -75,38 +100,38 @@ This view regard Yahweh as God the Father alone. Scriptures mentioning the Spiri
 
 ### Ambiguous
 
-1. **Malachi 2:10** — “Do we not all have **one father**? Has not one God created us?”. The [one father](shema.md#god-in-the-old-testament) may be God or a common ancestor. Creation by one God supports the former, but does not require both phrases to have the same referent; neither reading directly establishes exclusive name scope.
-2. **Ephesians 4:6** — “one **God and Father** of all”. The one God and Father can be linked to Yahweh, but Trinitarians [limit the scope of the Father person in the Godhead](trinity/proof/ephesians-4-6.md#ephesians-46-1-god-and-father) and may even identify the other roles "spirit" and "lord" as the other Trinity persons.
+1. **1 Chronicles 29:10** — “Blessed are You, O **Yahweh, the God of Israel our Father**, from everlasting to everlasting. Defenders would argue the phrase may call [Israel "our father" rather than Yahweh](shema.md#god-in-the-old-testament).
+2. **Malachi 2:10** — “Do we not all have **one father**? Has not **one God** created us?”. The [one father](shema.md#god-in-the-old-testament) may be God o a common ancestor.
+3. **Ephesians 4:6** — “one **God and Father** of all”. The one God and Father can be linked to Yahweh, but Trinitarians [limit the scope of the Father person in the Godhead](trinity/proof/ephesians-4-6.md#ephesians-46-1-god-and-father) and may even identify the other roles "spirit" and "lord" as the other Trinity persons.
 
 ### Implicit
 
-1. **Deuteronomy 32:6** — “Is not He your **Father** who has bought you?”. Moses addresses Israel about [Yahweh as the Father](shema.md#god-in-the-old-testament) Who acquired His people.
+1. **Deuteronomy 32:6** — “Do you thus repay **Yahweh** ... **Is not He your Father** who has bought you?”. Moses addresses Israel about [Yahweh as the Father](shema.md#god-in-the-old-testament) Who acquired His people. Since this is a rhetorical question, the context need to be understood to find the answer to the question.
 2. **2 Samuel 7:14** — “I will be a **father** to him and he will be a son to Me”. [Yahweh promises fatherhood](shema.md#god-in-the-old-testament) to David's heir. Hebrews 1:5 corroborates its application to the Messiah, but neither passage asserts that the name identifies the Father alone.
-3. **1 Chronicles 29:10** — “Blessed are You, O **Yahweh, the God of Israel our Father**, from everlasting to everlasting. Defenders would argue the phrase may call [Israel "our father" rather than Yahweh](shema.md#god-in-the-old-testament). However, the title "from everlasting to everlasting" is a divine title that does not apply to Israel.
-4. **Jeremiah 3:4** — “**My Father**, You are the close companion of my youth”. Israel's voiced appeal [addresses Yahweh as Father](shema.md#god-in-the-old-testament) despite its unfaithfulness. The address only implies that Yahweh is the Father.
-5. **Jeremiah 31:9** — “I am a **father** to Israel”. Yahweh declares his fatherhood to Israel in the promise of restoration, but the covenant relationship does not itself delimit his name to the Father alone. See [God in the Old Testament](shema.md#god-in-the-old-testament).
-6. **Malachi 1:6** — “if I am a **father**, where is My honor?”. [Yahweh uses a father's honor](shema.md#god-in-the-old-testament) to challenge the priests. The analogy supports His fatherhood, not an explicit limitation of His name's scope.
-7. **Matthew 5:45** — "so that you may be sons of your **Father Who is in heaven**; for **He causes His sun to rise** on the evil and the good...". Matthew link the Father to God who should be Yahweh under the 1 Person God view.
-8. **Matthew 5:48** — "Therefore you are to be perfect, as your **heavenly Father is perfect**." Matthew link the Father with the perfect God who is Yahweh (Deuteronomy 32:4; 2 Samuel 22:31; Psalm 18:30; Job 37:16).
-9. **Matthew 6:8-18** — “**Our Father** who is in heaven”. Linking [the Father addressed in prayer](shema.md#god-in-the-new-testament) to Israel's God supports identification with Yahweh.
-10. **Matthew 11:25** — “At that time Jesus said, 'I praise You, **Father, Lord of heaven and earth**...'". The Old Testament shows that Yahweh is the Lord of heaven and earth (Genesis 14:19,22; Deuteronomy 10:14; Psalms 115:15-16)
-11. **Matthew 23:9** — “One is your **Father**, He who is in heaven”. The one heavenly Father can be [identified with Israel's God](shema.md#god-in-the-new-testament).
-12. **Luke 10:21** — Jesus said: “I praise You, O **Father, Lord of heaven and earth**...". The Old Testament shows that Yahweh is the Lord of heaven and earth (Genesis 14:19,22; Deuteronomy 10:14; Psalms 115:15-16)
-13. **Luke 11:2** — Jesus said: “When you pray, say: ‘**Father**, hallowed be Your name. Your kingdom come." Jesus prayed to the Father as his own God. This implies the Father is God, which implies only the Father can be Yahweh.
-14. **John 4:23** — Jesus said: "the true worshipers will **worship the Father** in spirit and truth; for such people the **Father** seeks to be His worshipers." Worshipping any other god other than Yahweh is prohibited. Therefore it implies the Father must be Yahweh.
-15. **John 6:27** — Jesus said: "for on Him **the Father God**, set His seal.”. Jesus directly name the Father "God". However, to satisfy the requirement that only Yahweh is God, it implies that the Father is Yahweh.
-16. **John 8:41** — The Jews told Jesus: "we have **one Father: God**.” Jesus did not correct them on their theology, but challenged their inheritance instead (John 9:42). This implies Jesus acknowledge the the Father is the "one God" which could be linked to the [Shema](shema.md) which identifies Yahweh as the "one God".
-17. **John 17:1-3** — “You, the **only true God**, and Jesus Christ whom You have sent”. [Jesus directly calls the Father the only true God.](shema.md#god-in-the-new-testament) This statement eliminate Jesus himself as he is the prayer and the Holy Spirit was not mentioned.
-18. **John 20:17** — “My **Father** and your Father, and My God and your God”. [Jesus calls the Father his God](human.md#evidence-risen-jesus-calls-god-his-god). This implies that the Father must be Yahweh, the only God of the Old Testament.
-19. **1 Corinthians 8:6** — “one **God, the Father** ... and one Lord, Jesus Christ”. The paired titles can be read as [identifying one personal God apart from Jesus](shema.md#god-according-to-paul). Trinitarians understands this as a *restatement* of the [Shema](shema.md) where "one God" described as "the Father ... and one Lord, Jesus Christ". However, because the Spirit is missing from this *formula* this scripture lean more towards the "one God the Father" view distinct from the "one Lord Jesus Christ".
-20. **2 Corinthians 1:3** — “the **God and Father** of our Lord Jesus Christ”. Linking Jesus' God to Israel's God [supports identifying the Father as Yahweh](shema.md#god-in-the-new-testament).
-21. **Galatians 1:1** — “**God the Father**, who raised Him from the dead”. The Father's act distinguishes Him from Jesus. [This implies the Father alone is God, which is how Yahweh was identified](galatians-1-1.md#galatians-11-not-man-but-jesus).
-22. **Ephesians 1:3** — “the **God and Father** of our Lord Jesus Christ”. Linking Jesus' God to the Father [supports identifying the Father as Yahweh](shema.md#god-in-the-new-testament).
-23. **Philippians 1:2** — “**God our Father** and the Lord Jesus Christ”. The greeting distinguishes Father and Lord. The Father is God but Jesus is only Lord. This implies [the Father alone is God which is also how Yahweh was described.](shema.md#god-according-to-paul).
-24. **Colossians 1:2-3** — “God, the **Father** of our Lord Jesus Christ”. Linking Jesus' God to the Father [supports identifying the Father as Yahweh](shema.md#god-according-to-paul).
-25. **1 Peter 1:3** — “the **God and Father** of our Lord Jesus Christ”. Linking Jesus' God to the Father [supports identifying the Father as Yahweh](shema.md#god-in-the-new-testament).
-26. **2 John 1:3** — “**God the Father** and from Jesus Christ, the Son of the Father”. The Father-Son distinction supports the argument when [the Father is identified with Israel's God](trinity.md#john-names-only-2-members-of-the-trinity).
-27. **Jude 1:1** — “beloved in **God the Father**, and kept for Jesus Christ”. The wording distinguishes Father and Son which implies [the Father should be Yahweh](trinity.md#jude-names-only-2-members-of-the-trinity), because only the Father is called "God" while Jesus is only called "Christ" which means anointed one. Anointed ones receives authority from a higher authority.
+3. **Jeremiah 3:4** — “**My Father**, You are the close companion of my youth”. Israel's voiced appeal [addresses Yahweh as Father](shema.md#god-in-the-old-testament) despite its unfaithfulness. The address only implies that Yahweh is the Father.
+4. **Jeremiah 31:9** — “I am a **father** to Israel”. Yahweh declares his fatherhood to Israel in the promise of restoration, but the covenant relationship does not itself delimit his name to the Father alone. See [God in the Old Testament](shema.md#god-in-the-old-testament).
+5. **Malachi 1:6** — “if I am a **father**, where is My honor?”. [Yahweh uses a father's honor](shema.md#god-in-the-old-testament) to challenge the priests. The analogy supports His fatherhood, not an explicit limitation of His name's scope.
+6. **Matthew 5:45** — "so that you may be sons of your **Father Who is in heaven**; for **He causes His sun to rise** on the evil and the good...". Matthew link the Father to God who should be Yahweh under the 1 Person God view.
+7. **Matthew 5:48** — "Therefore you are to be perfect, as your **heavenly Father is perfect**." Matthew link the Father with the perfect God who is Yahweh (Deuteronomy 32:4; 2 Samuel 22:31; Psalm 18:30; Job 37:16).
+8.  **Matthew 6:8-18** — “**Our Father** who is in heaven”. Linking [the Father addressed in prayer](shema.md#god-in-the-new-testament) to Israel's God supports identification with Yahweh.
+9. **Matthew 11:25** — “At that time Jesus said, 'I praise You, **Father, Lord of heaven and earth**...'". The Old Testament shows that Yahweh is the Lord of heaven and earth (Genesis 14:19,22; Deuteronomy 10:14; Psalms 115:15-16)
+10. **Matthew 23:9** — “One is your **Father**, He who is in heaven”. The one heavenly Father can be [identified with Israel's God](shema.md#god-in-the-new-testament).
+11. **Luke 10:21** — Jesus said: “I praise You, O **Father, Lord of heaven and earth**...". The Old Testament shows that Yahweh is the Lord of heaven and earth (Genesis 14:19,22; Deuteronomy 10:14; Psalms 115:15-16)
+12. **Luke 11:2** — Jesus said: “When you pray, say: ‘**Father**, hallowed be Your name. Your kingdom come." Jesus prayed to the Father as his own God. This implies the Father is God, which implies only the Father can be Yahweh.
+13. **John 4:23** — Jesus said: "the true worshipers will **worship the Father** in spirit and truth; for such people the **Father** seeks to be His worshipers." Worshipping any other god other than Yahweh is prohibited. Therefore it implies the Father must be Yahweh.
+14. **John 6:27** — Jesus said: "for on Him **the Father God**, set His seal.”. Jesus directly name the Father "God". However, to satisfy the requirement that only Yahweh is God, it implies that the Father is Yahweh.
+15. **John 8:41** — The Jews told Jesus: "we have **one Father: God**.” Jesus did not correct them on their theology, but challenged their inheritance instead (John 9:42). This implies Jesus acknowledge the the Father is the "one God" which could be linked to the [Shema](shema.md) which identifies Yahweh as the "one God".
+16. **John 17:1-3** — “You, the **only true God**, and Jesus Christ whom You have sent”. [Jesus directly calls the Father the only true God.](shema.md#god-in-the-new-testament) This statement eliminate Jesus himself as he is the prayer and the Holy Spirit was not mentioned.
+17. **John 20:17** — “My **Father** and your Father, and My God and your God”. [Jesus calls the Father his God](human.md#evidence-risen-jesus-calls-god-his-god). This implies that the Father must be Yahweh, the only God of the Old Testament.
+18. **1 Corinthians 8:6** — “one **God, the Father** ... and one Lord, Jesus Christ”. The paired titles can be read as [identifying one personal God apart from Jesus](shema.md#god-according-to-paul). Trinitarians understands this as a *restatement* of the [Shema](shema.md) where "one God" described as "the Father ... and one Lord, Jesus Christ". However, because the Spirit is missing from this *formula* this scripture lean more towards the "one God the Father" view distinct from the "one Lord Jesus Christ".
+19. **2 Corinthians 1:3** — “the **God and Father** of our Lord Jesus Christ”. Linking Jesus' God to Israel's God [supports identifying the Father as Yahweh](shema.md#god-in-the-new-testament).
+20. **Galatians 1:1** — “**God the Father**, who raised Him from the dead”. The Father's act distinguishes Him from Jesus. [This implies the Father alone is God, which is how Yahweh was identified](galatians-1-1.md#galatians-11-not-man-but-jesus).
+21. **Ephesians 1:3** — “the **God and Father** of our Lord Jesus Christ”. Linking Jesus' God to the Father [supports identifying the Father as Yahweh](shema.md#god-in-the-new-testament).
+22. **Philippians 1:2** — “**God our Father** and the Lord Jesus Christ”. The greeting distinguishes Father and Lord. The Father is God but Jesus is only Lord. This implies [the Father alone is God which is also how Yahweh was described.](shema.md#god-according-to-paul).
+23. **Colossians 1:2-3** — “God, the **Father** of our Lord Jesus Christ”. Linking Jesus' God to the Father [supports identifying the Father as Yahweh](shema.md#god-according-to-paul).
+24. **1 Peter 1:3** — “the **God and Father** of our Lord Jesus Christ”. Linking Jesus' God to the Father [supports identifying the Father as Yahweh](shema.md#god-in-the-new-testament).
+25. **2 John 1:3** — “**God the Father** and from Jesus Christ, the Son of the Father”. The Father-Son distinction supports the argument when [the Father is identified with Israel's God](trinity.md#john-names-only-2-members-of-the-trinity).
+26. **Jude 1:1** — “beloved in **God the Father**, and kept for Jesus Christ”. The wording distinguishes Father and Son which implies [the Father should be Yahweh](trinity.md#jude-names-only-2-members-of-the-trinity), because only the Father is called "God" while Jesus is only called "Christ" which means anointed one. Anointed ones receives authority from a higher authority.
 
 ### Explicit
 
@@ -639,9 +664,11 @@ The following passages distinguish God the Father from the human offering He pro
 | Jesus ≠ God's Human Body         |    0 |           0 |         3 |       18 |        0 |    21 |
 | Total                            |   33 |           5 |        99 |      212 |       37 |   386 |
 
-### Implicit and Explicit Comparison
+### Biblical Support of Views
 
-The chart combines Implicit and Explicit scripture occurrences in the six named sections for each group. Trinitarian: 34 Implicit + 0 Explicit = **34**. Unitarian: 150 Implicit + 37 Explicit = **187**.
+The chart combines only the Implicit and Explicit scripture occurrences.
+
+Trinitarian: 34 Implicit + 0 Explicit = **34**. Unitarian: 150 Implicit + 37 Explicit = **187**.
 
 ```mermaid
 pie showData
