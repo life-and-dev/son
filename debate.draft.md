@@ -42,9 +42,42 @@ Those who believe Jesus Christ is genuinely human and not divine needs no later 
 > - *Implicit*: The scripture does not directly state the disputed claim. Establishing it requires additional reasoning, assumptions or supporting evidence, regardless of whether opposing explanations exist.
 > - *Explicit*: The scripture directly states the disputed claim in context, regardless of whether an opposing view can explain or reconcile the statement.
 
-## Yahweh = the Trinity
+## Jesus Serves a Greater God
 
-This view understands that the Trinity exists and that Yahweh is collectively one God in three persons, namely the Father, the Son and the Spirit.
+This view understand that Jesus is not the Almighty God and that he serves another greater Almighty God. Modalists rejects this view, Trinitarians defend that only Jesus human nature are subject to God and Subordinationists and Unitarians accept this view.
+
+These passage only argue for the authority of Jesus. Different sections argue for the [divinity of Jesus](#jesus-is-a-divine-being) or [non-divinity of Jesus](#jesus-is-not-divine).
+
+3. **John 5:17-18** — “making Himself **equal** with God”. Some view equality as an [identity while other view it in regard of authority](trinity/proof/john-5-18.md#john-518-equal-with-god). Either way these are the words of Jesus' opponents and not an established doctrine.
+5. **John 8:29** — “He who **sent** Me is with Me”. Their closeness is used for identity, but [sender and sent are distinguished](divine/similarities.md#jesus-equality-with-god).
+
+## God is only 1 Person
+
+This Unitarian view holds that the Trinity does not exist and that there is only 1 Almighty God, Who is only 1 person, instead of a composition of 3 divine persons. Evidence that [identify Yahweh as the Father](#yahweh-is-the-name-of-the-father), or that [identify Yahweh as Jesus](#yahweh-is-the-name-of-jesus) or that [identify Yahweh as the Holy Spirit](#yahweh-is-the-name-of-the-holy-spirit) is deliberately excluded to avoid duplicates.
+
+### Ambiguous
+
+1. **Ephesians 4:6** — “one **God and Father** of all”. The list in verses 4-6 distinguishes the one God and Father from the one Lord and the one Spirit. This may suggest one personal God, but a Trinitarian reading understands the list as distinguishing [persons and roles within the one God](trinity/proof/ephesians-4-6.md#ephesians-46-1-god-and-father).
+
+### Implicit
+
+1. **Isaiah 43:10-11** — “there is **no savior** besides Me”. Yahweh calls witnesses to recognise [the singular speaker as God and sole saviour](shema.md#god-in-the-old-testament). This can contribute to a one-person reading, but singular speech alone does not rule out a triune God or one person speaking for God.
+2. **Isaiah 44:6-8** — “I am **the first, and I am the last**”. Yahweh speaks as the first and last and calls witnesses to the [absence of another God](shema.md#god-in-the-old-testament). A one-person reading of the speaker supports the claim, but a triune God or one person speaking for God could also use this language.
+3. **Malachi 2:10** — “Has not **one God** created us?”. The "one God" could also be considered the Trinity.
+
+### Explicit
+
+1. **Deuteronomy 32:39** — “See now that I, **I am He *[Yahweh]***, and there is **no god besides Me**; It is I who put to death and give life.” [The speaker claims exclusive divine identity in a singular voice claiming there are no other gods](shema.md#god-in-the-old-testament) Reading that speaker as one person supports the claim, but a triune God or one person speaking for God could also use singular language.
+2. **John 17:3** — “You, the **only true God**, and Jesus Christ whom You have sent”. Jesus addresses the Father as [the only true God and distinguishes the sender from himself](shema.md#god-in-the-new-testament).
+3. **Galatians 3:20** — “a mediator is not for one person only, whereas **God is one**”. This could be interpreted that [God only has one personality](trinity/proof/one.md#defining-one) or there is [only one God distinct from the mediator, Jesus](trinity/proof/one.md#defining-one). Either way the Trinity is refuted such that Yahweh cannot be it.
+4. **1 Timothy 2:5** — “one God, and one **mediator** also between God and men, the man Christ Jesus”. The [distinction between God and the mediator](human.md#mediator) can support a one-person reading of God, but the passage does not state a number of divine persons. Trinitarians also distinguish the mediator's person without denying divine nature of the mediator, however the text does not explicitly say that.
+5. **Pronoun pattern** — Singular pronouns repeatedly portray God as a single speaker or addressee. This cumulative pattern support a one-person reading. Although philosophical explanations exist why the Triune God could be addressed with singular pronouns, the natural Hebrew, Greek and English readings are that a singular pronoun refers to a single person.
+
+## God is 3 Persons
+
+This is Trinitarian view that God is a composition of 3 divine persons. [Biblical Unitarians](shema/unitarianism.md) reject this view.
+
+These scriptures count the number of persons of God in general. Scriptures that specifically link [the name Yahweh with the Trinity](#yahweh-is-the-name-of-all-3-divine-persons) belongs in a different section.
 
 ### Weak
 
@@ -73,30 +106,78 @@ This view understands that the Trinity exists and that Yahweh is collectively on
 11. **2 Corinthians 13:14** — “the love of God, and the **fellowship of the Holy Spirit**”. The [threefold blessing](trinity/proof.md#pauls-closing) fits a Trinitarian reading, but does not define the three as one God.
 12. **1 Peter 1:2** — “God the Father ... the Spirit ... **Jesus Christ**”. The [threefold roles](trinity/witnesses.md#peter) can fit Trinitarian belief, but a shared saving work does not alone define their identity as one God.
 
-## Yahweh ≠ the Trinity
+## God Has a Human Body
 
-This view holds that the Trinity does not exist and that Yahweh is one God with one personality, instead of a composition of three divine persons.
+This view understand that God has or had a human body (commonly seen as Jesus).
+
+These passages are concerned about the identification of God's human body. A different section argue for [the divinity of Jesus](#jesus-is-a-divine-being).
+
+1. **John 14:9** — “He who has seen Me has **seen the Father**”. Jesus' statement is used to identify him with God the Father, but the following verses describe the Father working in him. Seeing the Father in Jesus can express [representation](shema/agency.md#jesus-represents-his-father) without making Jesus another name for the Father.
+
+### Translation
+
+1. **1 Timothy 3:16** — “He who was **manifested in the flesh**”. The KJV reads “God was manifest in the flesh,” following a [later Greek reading](divine/body-of-god.md#1-timothy-316-god-manifested-in-flesh) of “God” rather than the pronoun rendered “He who” in LSB. Even that reading does not directly identify Jesus as God's own body or establish a distinct will.
 
 ### Ambiguous
 
-1. **Ephesians 4:6** — “one **God and Father** of all”. The list in verses 4-6 distinguishes the one God and Father from the one Lord and the one Spirit. This may suggest one personal God, but a Trinitarian reading understands the list as distinguishing [persons and roles within the one God](trinity/proof/ephesians-4-6.md#ephesians-46-1-god-and-father).
+1. **Isaiah 9:6** — “His name will be called Wonderful Counselor, **Mighty God**”. The child's title is used to argue that God is embodied as the child. The title's application and meaning are disputed, and it specifies neither God's ownership of the child's body nor a distinct will. See [Deity Interpretations](divine/texts.md#deity-interpretations).
+2. **John 1:14** — “the **Word became flesh**, and dwelt among us”. Read with John 1:1, where the Word is called God, and 1:17, where Jesus Christ is named, this is used to argue for God's literal embodiment. Whether the Word is God himself or God's self-expression requires interpretation of the prologue; the passage does not directly state the full claim about body and will. See [John 1:1-18 The Word Becoming Flesh](divine/body-of-god.md#john-11-18-the-word-becoming-flesh).
+3. **John 10:38** — “the **Father is in Me, and I in the Father**”. Mutual indwelling is used to claim that Jesus is God's body. The language can also describe relationship and agency rather than God's ownership of Jesus' body; it does not establish the distinct-will claim. See [Jesus Represents His Father](shema/agency.md#jesus-represents-his-father).
+4. **John 14:9-11** — “He who has **seen Me has seen the Father**”. Seeing Jesus and the Father's indwelling are used to claim Jesus is God's literal body. The context also permits seeing the Father through Jesus' words and works; neither reading directly supplies God's body and a distinct will. See [Jesus Represents His Father](shema/agency.md#jesus-represents-his-father).
+5. **Acts 20:28** — “the church of God which He purchased with **His own blood**”. God's own blood is used to argue that Jesus' body is God's. The Greek genitive also permits the blood of God's own one; neither reading directly establishes both bodily ownership and a distinct will. See [Acts 20:28 God's Own Blood](divine/body-of-god.md#acts-2028-gods-own-blood).
+6. **2 Corinthians 5:19** — “God was **in Christ reconciling** the world to Himself”. God's being in Christ is used to argue for literal embodiment. The phrase can describe God's presence in Christ or the means through which God reconciles; neither reading establishes ownership of Jesus' body or his distinct will. See [Is Jesus God's Body](divine/body-of-god.md#is-jesus-gods-body).
+7. **Philippians 2:6-8** — “existing in the **form of God** ... being made in the **likeness of men**”. The same subject takes human likeness and humbles himself in obedience, which is used to argue that God took a human body while Jesus exercised his own will. The meaning of form and the identity and status of the subject are disputed; obedience alone does not establish God's ownership of the body or a distinct will. See [Philippians 2:6-8 Form of God, Likeness of Men](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men).
+8. **Colossians 1:19-20** — “in Him all the **fullness of God** was pleased to dwell”. All fullness dwelling in Christ is used to argue for God's literal embodiment. Whether fullness identifies Christ as God's body or describes what God causes to dwell in him requires interpretation; the passage does not directly state the distinct-will claim. See [Colossians 2:9 God in a Human Body](divine/body-of-god.md#colossians-29-god-in-a-human-body).
+9. **Colossians 2:9** — “in Him all the **fullness of Deity dwells bodily**”. Bodily dwelling is used to argue that Jesus' body is God's own. It can also describe divine fullness dwelling in Christ without identifying his body as God's own; it does not directly state a distinct will. The NLT paraphrases this as “in a human body,” but that wording does not establish ownership either. See [Colossians 2:9 God in a Human Body](divine/body-of-god.md#colossians-29-god-in-a-human-body).
 
 ### Implicit
 
-1. **Isaiah 43:10-11** — “there is **no savior** besides Me”. Yahweh calls witnesses to recognise [the singular speaker as God and sole saviour](shema.md#god-in-the-old-testament). This can contribute to a one-person reading, but singular speech alone does not rule out a triune God or one person speaking for God.
-2. **Isaiah 44:6-8** — “I am **the first, and I am the last**”. Yahweh speaks as the first and last and calls witnesses to the [absence of another God](shema.md#god-in-the-old-testament). A one-person reading of the speaker supports the claim, but a triune God or one person speaking for God could also use this language.
+1. **Hebrews 10:5-10** — “a **body You have prepared for Me**”. The speaker receives a prepared body and comes to do God's will, linking the body and submission in one passage. Identifying that body as [God's own avatar](divine/body-of-god.md#is-jesus-gods-body) requires an additional premise, and submitted obedience alone does not establish a separate will; compare Matthew 26:39. This is limited corroboration, not direct evidence of the whole claim.
 
-### Explicit
+## God Is Not Human
 
-1. **Deuteronomy 32:39** — “See now that I, **I am He *[Yahweh]***, and there is **no god besides Me**; It is I who put to death and give life.” [The speaker claims exclusive divine identity in a singular voice claiming there are no other gods](shema.md#god-in-the-old-testament) Reading that speaker as one person supports the claim, but a triune God or one person speaking for God could also use singular language.
-2. **John 17:3** — “You, the **only true God**, and Jesus Christ whom You have sent”. Jesus addresses the Father as [the only true God and distinguishes the sender from himself](shema.md#god-in-the-new-testament).
-3. **Galatians 3:20** — “a mediator is not for one person only, whereas **God is one**”. This could be interpreted that [God only has one personality](trinity/proof/one.md#defining-one) or there is [only one God distinct from the mediator, Jesus](trinity/proof/one.md#defining-one). Either way the Trinity is refuted such that Yahweh cannot be it.
-4. **1 Timothy 2:5** — “one God, and one **mediator** also between God and men, the man Christ Jesus”. The [distinction between God and the mediator](human.md#mediator) can support a one-person reading of God, but the passage does not state a number of divine persons. Trinitarians also distinguish the mediator's person without denying divine nature of the mediator, however the text does not explicitly say that.
-5. **Pronoun pattern** — Singular pronouns repeatedly portray God as a single speaker or addressee. This cumulative pattern support a one-person reading. Although philosophical explanations exist why the Triune God could be addressed with singular pronouns, the natural Hebrew, Greek and English readings are that a singular pronoun refers to a single person.
+This Unitarian view argue that God never was, is or plan to become a human.
 
-## Yahweh = the Father or Spirit
+This section focus on argueing that God's attributes are incompatible with human attributes. A different section addresses [the distinction between God and Jesus](#god-the-father-and-jesus-are-distinct-persons).
 
-This view identify Yahweh as the name of God the Father.
+### Ambiguous
+
+1. **Numbers 23:19:** God is **“not a man, that He should lie”**. The immediate point is God's faithfulness, unlike human unreliability. The contrast is relevant to whether God is human, but readers differ over whether it excludes God taking a human body.
+2. **1 Samuel 15:29:** “He is **not a man** that He should have regret”. Yahweh's constancy in the context of kingship does not by itself settle whether He can take a human body. See [biblical distinctions between God and humanity](human.md#biblical-distinctions-between-god-and-humanity).
+3. **Hosea 11:9:** God the Father says, **“I am God and not man”**, explaining His mercy towards Ephraim. The contrast concerns His response to His people; its application to divine embodiment is disputed.
+
+### Implicit
+
+1. **Leviticus 17:11:** God the Father says, **“the life of the flesh is in the blood”** and **“I have given it to you on the altar”** for atonement. He provides the blood used in sacrifice; the text does not say it is His own blood. See [blood requirement](shema/concerns/price.md#blood-requirement).
+2. **Isaiah 53:3-12:** God's servant is **“A man of sorrows”**, bears iniquities and is cut off from the living. God the Father appoints him in connection with a **“guilt offering”** (verses 10-11). Acts 8:32-35 applies this passage to Jesus. The distinction between God and His suffering servant supports, but does not by itself establish, the conclusion that the servant is not God's human body. See [human servant](shema/concerns/price.md#human-servant).
+3. **Matthew 26:28:** Jesus calls the covenant blood **“My blood of the covenant”**, poured out for forgiveness. The blood is his; God the Father is the covenant-maker (Jeremiah 31:31-34). The distinction supports the argument without stating that Jesus could not be God's human body.
+4. **Mark 10:45:** The Son of Man came **“to give His life a ransom for many”**. Jesus gives his own life voluntarily. This identifies the offering as his life, but does not directly rule on divine embodiment.
+5. **John 1:29:** Jesus is called **“the Lamb of God”** who takes away the world's sin. The image presents him as God's offering, but does not explicitly decide whether he is God's human body.
+6. **John 3:16-17:** God the Father **“gave His only begotten Son”** and sent him so that the world might be saved through him. God provides the Son; the passage does not directly address whether the Son is God's human body.
+7. **John 4:24:** **“God is spirit”**. Alongside Leviticus 17:11, this supports the inference that God the Father has no inherent blood: blood belongs to the life of flesh. Neither text states that conclusion directly. Luke 24:39 corroborates the distinction between spirit and flesh, saying a spirit does not have **“flesh and bones”**; it does not mention blood or rule on every account of embodiment.
+8. **Acts 3:13:** The God of the patriarchs “has glorified His **Servant Jesus**”; Acts 3:15 corroborates that God raised him, and Exodus 3:15 explicitly gives God's covenant name. The servant fits the human offering in Isaiah 53, but this distinction in roles does not by itself prove Jesus is not God's human body. See [apostolic witnesses](human/serve-god.md#apostolic-witnesses).
+9. **Acts 5:30-31:** “The God of our fathers **raised up Jesus**”. Verse 30 says people put Jesus to death. The immortal God of the patriarchs raises the one who died, aligning with the atonement contrast, but this does not by itself deny incarnation. See [God resurrected Jesus](human/distinct.md#god-resurrected-jesus).
+10. **Romans 3:25-26:** God the Father displayed Christ publicly as a propitiation **“in His blood”**. God provides the means of atonement through Christ's blood. The distinction between provider and offering supports the conclusion, but is not itself an explicit denial of incarnation.
+11. **Romans 5:15-19:** Paul contrasts Adam's disobedience with the obedience of **“the one Man, Jesus Christ”**. Jesus acts on behalf of many as the human counterpart to Adam. This representative role supports the need for a human offering, but does not directly exclude a two-natures reading. See [how human sacrifice is sufficient](shema/concerns/price.md#how-human-sacrifice-is-sufficent).
+12. **1 Corinthians 15:3-4,15:** Christ died for sins, was buried and was raised; verse 15 identifies God as the one who raised him. His actual death contrasts with God's immortality. This contrast supports the distinction, though the passage does not directly address divine embodiment. See [resurrection of Jesus Christ](shema/concerns/price.md#resurrection-of-jesus-christ).
+13. **1 Corinthians 15:21-22:** **“by a man came death”** and **“by a man also came the resurrection of the dead”**. Adam and Christ stand as human counterparts in death and resurrection. The passage supports human representation, while the conclusion about God's own body remains an inference.
+14. **Ephesians 5:2:** Christ **“gave Himself up for us”** as **“an offering and a sacrifice to God”**. God provides the offering, and Jesus voluntarily offers himself to God. The distinction between offerer and recipient supports, but does not explicitly establish, the conclusion that Jesus is not God's human body.
+15. **1 Timothy 1:17:** God the Father is described as **“immortal”**. This contrasts with Jesus' actual death, not merely a difference in roles. The further conclusion that Jesus is not God's human body is an inference; classical two-natures teaching also affirms that Jesus truly died. See [Christ's death and God's immortality](human.md#evidence-christs-death-and-gods-immortality).
+16. **1 Timothy 2:5-6:** The mediator between God and humanity is **“the man Christ Jesus”**, who **“gave Himself as a ransom for all”**. The text names a human mediator, rather than saying that God Himself is the human offering. Its exclusion of incarnation remains an inference. See [mediating](shema/concerns/price.md#mediating).
+17. **Hebrews 2:14-17:** Jesus shared **“flesh and blood”** and **“had to be made like His brothers”** to become a faithful high priest in matters concerning God. This corroborates the need for a genuinely human representative who could die, without directly ruling out incarnation.
+18. **Hebrews 9:14:** Christ **“offered Himself without blemish to God”**. This corroborates that Jesus voluntarily offered himself to God the Father, not that Jesus failed to offer his own body. The distinction supports the cumulative argument but does not explicitly settle divine embodiment.
+
+## Yahweh is the Name of All 3 Divine Persons
+
+This Trinitarian view understands that the Trinity exists and that Yahweh is collectively name of the three persons, namely the Father, the Son and the Spirit.
+
+These scriptures specifically link the name Yahweh with the Trinity. Scriptures that proof that [God is 3 Persons](#god-is-3-persons) belongs to another section.
+
+***No bible scripture found!***
+
+## Yahweh is the Name of the Father
+
+This view identify Yahweh as the name of God the Father. Unitarians support the view as well as some Trinitarians who do not consider [Yahweh as the collective name of the 3 divine persons](#yahweh-is-the-name-of-all-3-divine-persons).
 
 > [!IMPORTANT]
 > It is unlikely that anyone would be able to explicitly proof that Yahweh is the Father using only New Testament scriptures, because the sacred name YHWH (Yahweh) was removed from the New Testament.
@@ -142,16 +223,15 @@ This view identify Yahweh as the name of God the Father.
 4. **Jeremiah 3:19** — “You shall call Me, '**My Father**'". [Yahweh describes the address He expected from His people](shema.md#god-in-the-old-testament).
 5. **Jeremiah 31:9** — “I am a **father** to Israel”. [Yahweh declares His fatherhood](shema.md#god-in-the-old-testament) to Israel in the promise of restoration.
 
-## Yahweh = Jesus
+## Yahweh is the Name of Jesus
 
-This view understand that Yahweh is just another name for Jesus and that Jesus is the Almighty God Himself. This view understand there are no authority or power higher than Jesus himself.
+This modalistic view understand that Yahweh is the name of Jesus in the Old Testament or that "the LORD" is simply the title of Jesus. Because Yahweh or "the LORD" is identified as the almighty God Himself, this view automatically regard Jesus as the almighty God such that there is no authority or power higher than Jesus himself. [Biblical Unitarians](shema/unitarianism.md) as well as some Trinitarians find this view problematic.
 
-The passages below concern arguments identifying Jesus with Yahweh or the one Almighty God, rather than divine status or pre-existence alone.
+The passages below concern arguments identifying Jesus with Yahweh or the supreme almighty God, rather than arguing for his [divine status or pre-existence](#jesus-is-a-divine-being).
 
 ### Weak
 
-1. **John 14:9** — “He who has seen Me has **seen the Father**”. Jesus' statement is used to identify him with God the Father, but the following verses describe the Father working in him. Seeing the Father in Jesus can express [representation](shema/agency.md#jesus-represents-his-father) without making Jesus another name for the Father.
-2. **John 20:28** — “My Lord and **my God**!”. Thomas addresses Jesus personally and without qualification as his Lord and God, supporting the claim that Jesus is Yahweh. The confession does not use the word Almighty, and Jesus calls the Father “my God” in John 20:17. This shows that [Jesus is a god in the sense of a king, but not the Almighty God or Yahweh](divine/texts/john-20-28.md#john-2028-thomass-confession). This interpretation needs to explain why the same author identified God the Father as the Father and God of Jesus (John 20:17) and concluded that Jesus is instead "the **Son** of God" (John 20:31) instead of the LORD God or Yahweh.
+1. **John 20:28** — “My Lord and **my God**!”. Thomas addresses Jesus personally and without qualification as his Lord and God, supporting the claim that Jesus is "the LORD", the modern name for Yahweh. The confession does not use the word Almighty, and Jesus calls the Father “my God” in John 20:17. This shows that [Jesus is a god in a different sense, but not as the Almighty God or Yahweh Himself](divine/texts/john-20-28.md#john-2028-thomass-confession). This interpretation needs to explain why the same author identified God the Father as the Father and God of Jesus (John 20:17) and concluded that Jesus is instead "the **Son** of God" (John 20:31) instead of the LORD God or Yahweh.
 
 ### Ambiguous
 
@@ -169,9 +249,11 @@ The passages below concern arguments identifying Jesus with Yahweh or the one Al
 4. **Revelation 1:8** — “I am the **Alpha and the Omega**”. The speaker, the Lord God, is explicitly called the Almighty. Linking this title with titles associated elsewhere with Jesus supports an identity argument, but this [verse does not explicitly identify Jesus as the speaker](divine/first-last.md#alpha-and-omega), and shared titles alone do not establish identity.
 5. **Revelation 1:17-18** — “I am the **first and the last**”. The risen Jesus' title [echoes Yahweh's first-and-last language in Isaiah 44:6](divine/first-last.md#the-first-and-last), supporting an identity argument. The title can also apply to Jesus in a distinct or delegated sense.
 
-## Yahweh = the Holy Spirit
+## Yahweh is the Name of the Holy Spirit
 
-This view regard the Holy Spirit as a distinct divine person from God the Father and that Yahweh is simply this Holy Spirit person's name.
+This view regard consider Yahweh as the name for the Holy Spirit divine person. Unitarians reject this view because they do not believe the Holy Spirit is a distinct divine person from God the Father.
+
+The passages below are concerned about identifying Yahweh with the Holy Spirit person. Evidence about [the existence of a third divine person](#god-the-father--the-holy-spirit) is moved to another section.
 
 ### Ambiguous
 
@@ -184,19 +266,16 @@ This view regard the Holy Spirit as a distinct divine person from God the Father
 3. **Hebrews 3:7-12** — “the **Holy Spirit says**”. As corroboration of the speech arguments above, Hebrews attributes the warning of Psalm 95:7-11 to the Spirit. The psalm identifies Yahweh as God and recounts Israel's testing of Him. Taking Yahweh as the Spirit's personal name requires identifying the speakers rather than understanding [the Spirit to communicate God's words](http://ofgod.info/spirit).
 4. **Hebrews 10:15-17** — “the **Holy Spirit** also testifies to us”. As further corroboration, Hebrews attributes to the Spirit the covenant promise that Jeremiah 31:31-34 expressly attributes to Yahweh. The testimony supports a personal name identification only if [the Spirit is inferred to be the speaker named Yahweh, rather than communicating Yahweh's promise](http://ofgod.info/spirit).
 
-## God the Father = Jesus
+## God the Father and Jesus is the Same Person
 
-This view regard God the Father and Jesus as the same divine person.
+This is Modalistic view regard God the Father and Jesus as the same divine person. This is not to be confused with the Trinitarian view that God the Father and the Son share the same essence. The passages below concern the identification rather than arguing for [the divinity of Jesus](#jesus-is-a-divine-being).
 
 ### Weak
 
 1. **Matthew 11:27** — “no one knows the **Son** except the Father”. This is used for same-person identity, but [mutual knowledge describes two participants](divine/claims/yoke.md#exclusive-knowledge).
 2. **Luke 10:22** — “no one knows who the **Son** is except the Father”. This is used for identity, but [each knows the other and the Son reveals the Father](divine/claims/yoke.md#exclusive-knowledge).
-3. **John 5:17-18** — “making Himself **equal** with God”. Some view equality as an [identity while other view it in regard of authority](trinity/proof/john-5-18.md#john-518-equal-with-god). Either way these are the words of Jesus' opponents and not an established doctrine.
 4. **John 8:19** — “if you knew Me, you would know My **Father** also”. This is used for identity, but Jesus speaks of knowing [two relationally identified subjects](shema/agency.md#jesus-represents-his-father).
-5. **John 8:29** — “He who **sent** Me is with Me”. Their closeness is used for identity, but [sender and sent are distinguished](divine/similarities.md#jesus-equality-with-god).
 6. **John 10:30** — “I and the Father are **one**”. This is used for identity, but the surrounding account distinguishes [the Father who gives and the Son who receives](divine/claims/1-with-father.md#john-1030-1-with-father).
-7. **John 10:33** — “You, being a man, make Yourself **God**”. Their accusation is used for identity with the Father, but it does not establish that Jesus is the Father and [Jesus speaks of being sent by Him](shema/concerns/blasphemy.md#the-accusation-in-john-10).
 8. **John 12:44-45** — “he who **sees** Me sees the One who sent Me”. This is used for identity, but [Jesus distinguishes himself from His sender](shema/agency.md#jesus-represents-his-father).
 9. **John 14:7-11** — “He who has seen Me has seen the **Father**”. This is used for identity, but [Jesus also distinguishes himself from the Father who dwells and works *in* him](shema/agency.md#jesus-represents-his-father).
 10. **John 15:23** — “He who hates Me hates My **Father** also”. This is used for identity, but shared treatment [does not make the two objects of hatred one person](shema/agency.md#jesus-represents-his-father).
@@ -215,9 +294,9 @@ This view regard God the Father and Jesus as the same divine person.
 
 1. **Isaiah 9:6** — “**Eternal Father**, Prince of Peace”. This [title](divine/texts.md#textual-corruptions) is used to identify Jesus with the Father, but it can describe a ruler's enduring fatherly role rather than personal identity with God the Father.
 
-## God the Father ≠ Jesus
+## God the Father And Jesus are Distinct Persons
 
-This view regard God the Father distinct from Jesus.
+This view regard God the Father and Jesus as distinct persons. This view is devestating to Modalists.
 
 ### Ambiguous
 
@@ -293,8 +372,15 @@ This view regard God the Father distinct from Jesus.
 25. **Philippians 1:2** — “God our **Father** and the Lord Jesus Christ”. The greeting names the Father and Jesus separately. See [God According to Paul](shema.md#god-according-to-paul).
 26. **Colossians 1:2-3** — “God, the **Father** of our Lord Jesus Christ”. The named Father and Jesus are distinguished by their relationship. See [God According to Paul](shema.md#god-according-to-paul).
 27. **1 Peter 1:3** — “the God and **Father** of our Lord Jesus Christ”. The Father and Jesus are identified through their distinct relationship. See [God in the New Testament](shema.md#god-in-the-new-testament).
+-->
 
-## God the Father = the Holy Spirit
+## The Holy Spirit is a Distinct Divine Person
+
+This view regard the Holy Spirit as a distinct divine person, instead of being [the Father's own spirit](#the-holy-spirit-is-the-father-himself) or being [Jesus' own Spirit](#the-holy-spirit-is-jesus-himself).
+
+## The Holy Spirit is the Father Himself
+
+This Unitarian view regard the Holy Spirit as God the Father's interaction with His creation, instead of [being a distinct divine person](#the-holy-spirit-is-a-distinct-divine-person).
 
 ### Weak
 
@@ -327,46 +413,9 @@ This view regard God the Father distinct from Jesus.
 11. **1 Corinthians 6:19-20** — “your body is a sanctuary of the **Holy Spirit**”. The body is called the Spirit's temple, and believers are told to glorify God in it. Identifying the Spirit with the Father's own presence requires interpreting that temple relationship. See [The Holy Spirit Is Presence of God Himself](http://ofgod.info/spirit#the-holy-spirit-is-presence-of-god-himself).
 12. **2 Peter 1:21** — “men being moved by the **Holy Spirit** spoke from God”. Prophets speak from God as the Holy Spirit carries them along. The Father's own prophetic operation is a compatible inference, but the Spirit's role as carrier does not itself settle personal distinction. See [The Holy Spirit Speaks God's Words](http://ofgod.info/spirit#the-holy-spirit-speaks-gods-words).
 
-## God the Father ≠ the Holy Spirit
+## The Holy Spirit is Jesus Himself
 
-This view understand that the Holy Spirit is a distinct divine person from God the Father with His own personality, will, authority and power.
-
-The claim concerns personal distinction from God the Father, not the Spirit's name or a second god. Authority exercised in a commission need not be independent of the Father. No passage below establishes the entire claim by itself.
-
-### Weak
-
-1. **1 Corinthians 2:11** — “the spirit of the man **which is in him**”. The analogy itself does not prove a [separate person](http://ofgod.info/spirit#the-holy-spirits-personality): Paul compares the Spirit with a man's own spirit. This limitation does not erase the Spirit's knowledge of God's depths.
-
-### Translation
-
-1. **1 John 5:7-8** — “the Father, the Word, and the Holy Ghost: and these three are **one**” (KJV). The [Johannine Comma](trinity/proof/1-john-5-7.md#1-john-57-8-johannine-comma) rests on a late textual base and is absent from the earliest Greek witnesses. Even this wording does not define personal distinction or divine nature.
-
-### Ambiguous
-
-1. **Isaiah 48:16** — “So now Lord Yahweh has sent Me, and **His Spirit**”. The speaker and whether the Spirit is a sender or also sent are debated. Neither reading alone establishes a divine person distinct from God the Father.
-2. **Isaiah 63:10** — “grieved **His Holy Spirit**”. Grief can suggest a personal Spirit, but can also describe God the Father's own response through His Spirit.
-3. **John 14:26** — “the Holy Spirit, whom the Father will **send** in My name, He will **teach** you all things”. The Father sends and the Spirit teaches, suggesting a distinct teacher; alternatively, the teaching may be God the Father's own activity through His Spirit. Divine nature requires further evidence. See [By Jesus Himself](http://ofgod.info/spirit#by-jesus-himself).
-4. **John 16:13** — “whatever He **hears**, He will **speak**”. Hearing and speaking can suggest a personal messenger, or God the Father communicating through His Spirit. The Spirit does not speak from Himself; this does not establish independence from the Father, and masculine pronouns alone do not prove personality. See [The Holy Spirit's Personality](http://ofgod.info/spirit#the-holy-spirits-personality).
-5. **Acts 5:3-4** — “lie to the **Holy Spirit**” and “lied to men but to **God**”. The parallel may support the Spirit's deity, or describe a lie to God the Father through His representative. Neither reading alone proves personal distinction. See [Lying to the Holy Spirit](http://ofgod.info/spirit#lying-to-the-holy-spirit).
-6. **Acts 5:29-32** — “so is the **Holy Spirit**, whom God **gave** to those who obey Him”. The Spirit witnesses alongside the apostles and is given by God, suggesting a commissioned witness distinct from the giver. The passage does not settle whether the Spirit is a distinct person or establish divine nature by witnessing alone.
-7. **Acts 10:19-20** — “the Spirit said to him” and “I have **sent** them Myself”. First-person speech and sending suggest personal exercise of authority; God the Father speaking and acting through His Spirit remains possible. The commission does not exclude the Father's will.
-8. **Acts 13:2** — “the Holy Spirit said, ‘**Set apart for Me** Barnabas and Saul’”. First-person speech can suggest a distinct personal speaker, but could be God the Father's own voice through His Spirit. Divine nature and personal distinction require further evidence.
-9. **Acts 15:28** — “it seemed good to the **Holy Spirit** and to us”. The Spirit is associated with the apostles' decision, suggesting personal participation in a commission. God the Father's guidance through His Spirit is also possible; the decision alone does not establish deity.
-10. **Romans 8:26-27** — “the Spirit Himself **intercedes**” and “the **mind of the Spirit**”. God knows the Spirit's mind, and the Spirit intercedes according to God's will. This may suggest personal distinction, or God the Father helping believers through His own Spirit; divine nature requires further evidence. See [The Holy Spirit's Intercession](http://ofgod.info/spirit#the-holy-spirits-intercession).
-11. **1 Corinthians 6:19** — “a **sanctuary of the Holy Spirit** who is in you, whom you have **from God**”. The Spirit's sanctuary and reception from God support an argument for divine status and distinction. The wording can also describe God the Father's own indwelling through His Spirit.
-12. **1 Corinthians 12:11** — “the same Spirit **works** all these things, distributing to each one individually just as He **wills**”. The Spirit works and wills the distribution of gifts; verses 4-6 also say God works all things. This may indicate a personal agent, or God the Father's own will exercised through His Spirit, not competing gods.
-13. **2 Corinthians 13:14** — “the love of **God**, and the **fellowship of the Holy Spirit**”. Fellowship may mean communion with the Spirit or fellowship supplied by the Spirit. The phrase alone does not establish personal distinction or divine nature.
-
-### Implicit
-
-1. **Matthew 3:16-17** — “the **Spirit of God descending** like a dove” and “This is My beloved **Son**”. The Spirit and the heavenly voice have distinguishable roles. Different manifestations alone do not establish a distinct divine person.
-2. **Matthew 28:19** — “the name of the **Father** and the **Son** and the **Holy Spirit**”. The baptismal commission names the Father and Spirit together; personal distinction and the Spirit's divine nature require further evidence. See [Father, Son and Spirit Is God](trinity/proof.md#father-son-and-spirit-is-god).
-3. **John 14:16-17** — “I will ask the Father, and He will give you **another Advocate**”. The Father gives the Advocate, identified as the Spirit of truth. Taking the Spirit as a distinct person divine by nature requires further evidence. See [By Jesus Himself](http://ofgod.info/spirit#by-jesus-himself).
-4. **John 15:26** — “the Advocate comes, whom **I will send** to you from the Father”. The Spirit comes from the Father and bears witness, distinguishing their roles. Personal distinction and divine nature require further evidence. See [Jesus Taught the Holy Spirit Comes From the Father](http://ofgod.info/spirit#jesus-taught-the-holy-spirit-comes-from-the-father).
-5. **Acts 10:38** — “God **anointed** Him with the **Holy Spirit** and with **power**”. God is the anointer, while Spirit and power are associated with Jesus' ministry. The wording does not establish the Spirit's independent power, personal distinction, or whether Spirit and power are identical.
-6. **Ephesians 4:4-6** — “one **Spirit**” and “one **God and Father of all**”. The series distinguishes the terms Spirit and Father; a distinct person and divine nature remain inferences requiring further evidence.
-
-## Jesus = the Holy Spirit
+This modalistic view understand that the Holy Spirit is the divine nature of Jesus Christ, instead of [identifying the Holy Spirit as a distinct divine person](#the-holy-spirit-is-a-distinct-divine-person).
 
 ### Weak
 
@@ -392,7 +441,11 @@ The claim concerns personal distinction from God the Father, not the Spirit's na
 6. **Philippians 1:19** — “the **Spirit of Jesus Christ**”. The Spirit of Jesus Christ is used as an identity claim. The possessive wording also permits a relationship between Jesus and the Spirit. See [Spirit of Christ](http://ofgod.info/spirit#spirit-of-christ).
 7. **1 Peter 1:11** — “the **Spirit of Christ** within them”. The Spirit of Christ in the prophets is used to equate Christ with the Spirit. The phrase alone does not rule out the Spirit acting on Christ's behalf. See [Spirit of Christ](http://ofgod.info/spirit#spirit-of-christ).
 
-## Jesus ≠ the Holy Spirit
+## The Holy Spirit is Not Jesus
+
+This view understand that the Holy Spirit is not Jesus himself. Different section address how they are distinct. Some believe [the Holy Spirit is a distinct divine person](#the-holy-spirit-is-a-distinct-divine-person), while others believe [the Holy Spirit is the Spirit of God the Father](#the-holy-spirit-is-the-father-himself).
+
+To avoid duplication, these passages only argue that the Holy Spirit is not Jesus himself.
 
 ### Weak
 
@@ -441,9 +494,11 @@ The claim concerns personal distinction from God the Father, not the Spirit's na
 
 ## Jesus is a Divine Being
 
-This view regard Jesus to have preexisted, was supernaturally created or have an independant divine nature by himself unlike any ordinary human being.
+This view understand that Jesus has a divine nature by himself unlike any ordinary human being. [Biblical Unitarians](shema/unitarianism.md) reject this view because it contradicts [the human descriptions of Jesus](human.md). Trinitarians defend that Jesus had [both divine and human natures](#jesus-is-both-divine-and-human).
 
-A [pre-existent angel](titles/son-as-angel.md#interpretations-supporting-jesus-as-the-angel) and an independent uncreated deity are distinct hypotheses; neither entails the other. An angel or messenger role, a term that can also describe a human, or the highest rank received does not establish that Jesus is the sole God or has an independent divine nature.
+Arguments debating that Jesus is [Yahweh or the Almighty God Himself](#yahweh-is-the-name-of-jesus) is moved to another section to avoid duplication.
+
+7. **John 10:33** — “You, being a man, make Yourself **God**”. Their accusation is used for identity with the Father, but it does not establish that Jesus is the Father and [Jesus speaks of being sent by Him](shema/concerns/blasphemy.md#the-accusation-in-john-10).
 
 ### Translation
 
@@ -489,9 +544,38 @@ A [pre-existent angel](titles/son-as-angel.md#interpretations-supporting-jesus-a
 9. **John 1:3** “All things came into being **through Him**” — Creation through the Word is cited for Jesus' divine nature. The argument must first identify the Word personally with the pre-existent Son and then show that creation through the Word establishes deity rather than agency. See [John 1:3 All Things Were Made Through It](titles/word.md#john-13---all-things-were-made-through-it).
 10. **Hebrews 1:3** “the **radiance** of His glory and the exact representation of His nature” — The Son's radiance and exact representation of God's nature are cited as corroboration for deity. Moving from perfect representation of God to the Son's own possession of deity by nature requires further reasoning. See [Radiance and Exact Imprint](hebrews-1.draft.md#radiance-and-exact-imprint).
 
+## Jesus is Both Divine And Human
+
+Nicene and Chalcedonian Christians understand Jesus as one person with two natures, 100% human and 100% divine at the same time. The following passages are considered as arguments for that claim, not as quotations that all expressly define later two-natures terminology.
+
+### Weak
+
+1. **Romans 1:3-4**: Jesus is “born of the seed of David **according to the flesh**” and “designated as the **Son of God in power**” by resurrection. His Davidic descent establishes humanity, but Sonship and resurrection power do not expressly establish an inherently divine nature alongside it.
+
+### Translation
+
+1. **1 Timothy 3:16**: The KJV reading “**God was manifest in the flesh**” is used to join deity and humanity in one subject, but the LSB reads “**He who was manifested in the flesh**.” The God reading depends on a [textual variant](divine/body-of-god.md#1-timothy-316-god-manifested-in-flesh), and even that wording does not itself define two natures.
+
+### Ambiguous
+
+1. **Acts 20:28**: God purchased the church “with **His own blood**,” which can be read as attributing human blood to the divine person Jesus. Another reading understands the [blood as that of God's own one](divine/body-of-god.md#acts-2028-gods-own-blood), and some manuscripts read “Lord” rather than “God”.
+2. **Romans 9:5**: Paul speaks of “the Christ **according to the flesh, who is God over all**,” a reading that connects Christ's humanity and deity. An [alternative punctuation](romans-9-5.md#romans-95) takes the final words as a separate blessing of God rather than a description of Christ.
+
+### Implicit
+
+1. **John 1:1-14**: “the Word was **God**” and “the Word **became flesh**,” and John 1:17 identifies Jesus Christ in the context. The incarnational reading holds that the Word remained divine while becoming human; an alternative understands the Word as [God's personified self-expression](titles/word.md#the-word-with-god) rather than a preexistent divine person.
+2. **John 20:24-29**: Thomas addresses the risen Jesus, whose wounds he has been invited to touch, as “**My Lord and my God**!” The dual-nature reading understands this as an address to an embodied divine person, while another reading understands the title through [representation](john-20-28.md#john-2028-thomass-confession); Jesus also calls the Father “My God” in John 20:17.
+3. **Philippians 2:6-8**: Christ exists “in the **form of God**” and takes “the form of a slave” in “the **likeness of men**,” ultimately dying on a cross. The dual-nature reading infers that he took humanity without ceasing to be divine, while another [interprets the form as status and reads the passage in relation to Adam](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men).
+4. **Colossians 2:9**: In Christ “all the **fullness of Deity dwells bodily**,” placing divine fullness and bodily existence together. The dual-nature reading sees inherent deity in the embodied Christ; another distinguishes [God's indwelling fullness from Christ's personal nature](divine/body-of-god.md#colossians-29-god-in-a-human-body), noting that believers are also filled in Colossians 2:10.
+5. **Hebrews 1:8-9; 2:14-17**: The Son is addressed as “**O God**” on the vocative reading, and he shares “**flesh and blood**.” As corroboration, the two passages can be read together as divine identity and humanity in the same Son, although [the address and its implications are disputed](hebrews-1.draft.md#the-anointed-king) and neither passage alone defines two natures.
+
+### Explicit
+
+No passage listed here expressly defines Jesus as one person with two natures.
+
 ## Jesus is Not Divine
 
-This view consider a genuine human without independant divine powers by his own nature. It also include scriptures that show that Jesus himself served a supreme God.
+This is the Unitarian view that understand that Jesus is a genuine human like us without divine powers by his own nature.
 
 ### Weak
 
@@ -566,90 +650,6 @@ This view consider a genuine human without independant divine powers by his own 
 50. **1 John 4:2** “Jesus Christ has come in the **flesh**” — Confession that Jesus Christ came in the **flesh** is cited for his humanity. Affirming real humanity does not itself deny deity by nature. See [1 John 4:2 Christ Has Come in Flesh](divine/body-of-god.md#1-john-42-christ-has-come-in-flesh).
 51. **Revelation 1:17-18** “I was **dead**, and behold, I am alive forever and ever” — Jesus says he **died** and lives forever, which is cited as corroboration against identifying him as the immortal God. Applying his death to deny deity by nature requires further reasoning, especially alongside his first-and-last title. See [The First and the Last](divine/first-last.md#the-first-and-the-last).
 52. **Revelation 3:12** “the name of **My God**” — The risen Jesus repeatedly calls the Father **my God**, corroborating their distinction. Whether having a God rules out deity by nature requires an additional premise not stated in the verse. See [Risen Jesus Calls God His God](human.md#evidence-risen-jesus-calls-god-his-god).
-
-## Jesus is Both Divine And Human
-
-Nicene and Chalcedonian Christians understand Jesus as one person with two natures, 100% human and 100% divine at the same time. The following passages are considered as arguments for that claim, not as quotations that all expressly define later two-natures terminology.
-
-### Weak
-
-1. **Romans 1:3-4**: Jesus is “born of the seed of David **according to the flesh**” and “designated as the **Son of God in power**” by resurrection. His Davidic descent establishes humanity, but Sonship and resurrection power do not expressly establish an inherently divine nature alongside it.
-
-### Translation
-
-1. **1 Timothy 3:16**: The KJV reading “**God was manifest in the flesh**” is used to join deity and humanity in one subject, but the LSB reads “**He who was manifested in the flesh**.” The God reading depends on a [textual variant](divine/body-of-god.md#1-timothy-316-god-manifested-in-flesh), and even that wording does not itself define two natures.
-
-### Ambiguous
-
-1. **Acts 20:28**: God purchased the church “with **His own blood**,” which can be read as attributing human blood to the divine person Jesus. Another reading understands the [blood as that of God's own one](divine/body-of-god.md#acts-2028-gods-own-blood), and some manuscripts read “Lord” rather than “God”.
-2. **Romans 9:5**: Paul speaks of “the Christ **according to the flesh, who is God over all**,” a reading that connects Christ's humanity and deity. An [alternative punctuation](romans-9-5.md#romans-95) takes the final words as a separate blessing of God rather than a description of Christ.
-
-### Implicit
-
-1. **John 1:1-14**: “the Word was **God**” and “the Word **became flesh**,” and John 1:17 identifies Jesus Christ in the context. The incarnational reading holds that the Word remained divine while becoming human; an alternative understands the Word as [God's personified self-expression](titles/word.md#the-word-with-god) rather than a preexistent divine person.
-2. **John 20:24-29**: Thomas addresses the risen Jesus, whose wounds he has been invited to touch, as “**My Lord and my God**!” The dual-nature reading understands this as an address to an embodied divine person, while another reading understands the title through [representation](john-20-28.md#john-2028-thomass-confession); Jesus also calls the Father “My God” in John 20:17.
-3. **Philippians 2:6-8**: Christ exists “in the **form of God**” and takes “the form of a slave” in “the **likeness of men**,” ultimately dying on a cross. The dual-nature reading infers that he took humanity without ceasing to be divine, while another [interprets the form as status and reads the passage in relation to Adam](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men).
-4. **Colossians 2:9**: In Christ “all the **fullness of Deity dwells bodily**,” placing divine fullness and bodily existence together. The dual-nature reading sees inherent deity in the embodied Christ; another distinguishes [God's indwelling fullness from Christ's personal nature](divine/body-of-god.md#colossians-29-god-in-a-human-body), noting that believers are also filled in Colossians 2:10.
-5. **Hebrews 1:8-9; 2:14-17**: The Son is addressed as “**O God**” on the vocative reading, and he shares “**flesh and blood**.” As corroboration, the two passages can be read together as divine identity and humanity in the same Son, although [the address and its implications are disputed](hebrews-1.draft.md#the-anointed-king) and neither passage alone defines two natures.
-
-### Explicit
-
-No passage listed here expressly defines Jesus as one person with two natures.
-
-## Jesus = God's Human Body
-
-This view understand that Jesus is God's own human embodiment, not merely God's appointed representative or a distinct offering.
-
-### Translation
-
-1. **1 Timothy 3:16** — “He who was **manifested in the flesh**”. The KJV reads “God was manifest in the flesh,” following a [later Greek reading](divine/body-of-god.md#1-timothy-316-god-manifested-in-flesh) of “God” rather than the pronoun rendered “He who” in LSB. Even that reading does not directly identify Jesus as God's own body or establish a distinct will.
-
-### Ambiguous
-
-1. **Isaiah 9:6** — “His name will be called Wonderful Counselor, **Mighty God**”. The child's title is used to argue that God is embodied as the child. The title's application and meaning are disputed, and it specifies neither God's ownership of the child's body nor a distinct will. See [Deity Interpretations](divine/texts.md#deity-interpretations).
-2. **John 1:14** — “the **Word became flesh**, and dwelt among us”. Read with John 1:1, where the Word is called God, and 1:17, where Jesus Christ is named, this is used to argue for God's literal embodiment. Whether the Word is God himself or God's self-expression requires interpretation of the prologue; the passage does not directly state the full claim about body and will. See [John 1:1-18 The Word Becoming Flesh](divine/body-of-god.md#john-11-18-the-word-becoming-flesh).
-3. **John 10:38** — “the **Father is in Me, and I in the Father**”. Mutual indwelling is used to claim that Jesus is God's body. The language can also describe relationship and agency rather than God's ownership of Jesus' body; it does not establish the distinct-will claim. See [Jesus Represents His Father](shema/agency.md#jesus-represents-his-father).
-4. **John 14:9-11** — “He who has **seen Me has seen the Father**”. Seeing Jesus and the Father's indwelling are used to claim Jesus is God's literal body. The context also permits seeing the Father through Jesus' words and works; neither reading directly supplies God's body and a distinct will. See [Jesus Represents His Father](shema/agency.md#jesus-represents-his-father).
-5. **Acts 20:28** — “the church of God which He purchased with **His own blood**”. God's own blood is used to argue that Jesus' body is God's. The Greek genitive also permits the blood of God's own one; neither reading directly establishes both bodily ownership and a distinct will. See [Acts 20:28 God's Own Blood](divine/body-of-god.md#acts-2028-gods-own-blood).
-6. **2 Corinthians 5:19** — “God was **in Christ reconciling** the world to Himself”. God's being in Christ is used to argue for literal embodiment. The phrase can describe God's presence in Christ or the means through which God reconciles; neither reading establishes ownership of Jesus' body or his distinct will. See [Is Jesus God's Body](divine/body-of-god.md#is-jesus-gods-body).
-7. **Philippians 2:6-8** — “existing in the **form of God** ... being made in the **likeness of men**”. The same subject takes human likeness and humbles himself in obedience, which is used to argue that God took a human body while Jesus exercised his own will. The meaning of form and the identity and status of the subject are disputed; obedience alone does not establish God's ownership of the body or a distinct will. See [Philippians 2:6-8 Form of God, Likeness of Men](divine/body-of-god.md#philippians-26-8-form-of-god-likeness-of-men).
-8. **Colossians 1:19-20** — “in Him all the **fullness of God** was pleased to dwell”. All fullness dwelling in Christ is used to argue for God's literal embodiment. Whether fullness identifies Christ as God's body or describes what God causes to dwell in him requires interpretation; the passage does not directly state the distinct-will claim. See [Colossians 2:9 God in a Human Body](divine/body-of-god.md#colossians-29-god-in-a-human-body).
-9. **Colossians 2:9** — “in Him all the **fullness of Deity dwells bodily**”. Bodily dwelling is used to argue that Jesus' body is God's own. It can also describe divine fullness dwelling in Christ without identifying his body as God's own; it does not directly state a distinct will. The NLT paraphrases this as “in a human body,” but that wording does not establish ownership either. See [Colossians 2:9 God in a Human Body](divine/body-of-god.md#colossians-29-god-in-a-human-body).
-
-### Implicit
-
-1. **Hebrews 10:5-10** — “a **body You have prepared for Me**”. The speaker receives a prepared body and comes to do God's will, linking the body and submission in one passage. Identifying that body as [God's own avatar](divine/body-of-god.md#is-jesus-gods-body) requires an additional premise, and submitted obedience alone does not establish a separate will; compare Matthew 26:39. This is limited corroboration, not direct evidence of the whole claim.
-
-## Jesus ≠ God's Human Body
-
-The following passages distinguish God the Father from the human offering He provides. They describe God's nature, Jesus' death and blood, and the need for a human representative. Their combined force supports the conclusion that Jesus is not God's own human body, although no individual passage directly rules on every possible account of divine embodiment.
-
-### Ambiguous
-
-1. **Numbers 23:19:** God is **“not a man, that He should lie”**. The immediate point is God's faithfulness, unlike human unreliability. The contrast is relevant to whether God is human, but readers differ over whether it excludes God taking a human body.
-2. **1 Samuel 15:29:** “He is **not a man** that He should have regret”. Yahweh's constancy in the context of kingship does not by itself settle whether He can take a human body. See [biblical distinctions between God and humanity](human.md#biblical-distinctions-between-god-and-humanity).
-3. **Hosea 11:9:** God the Father says, **“I am God and not man”**, explaining His mercy towards Ephraim. The contrast concerns His response to His people; its application to divine embodiment is disputed.
-
-### Implicit
-
-1. **Leviticus 17:11:** God the Father says, **“the life of the flesh is in the blood”** and **“I have given it to you on the altar”** for atonement. He provides the blood used in sacrifice; the text does not say it is His own blood. See [blood requirement](shema/concerns/price.md#blood-requirement).
-2. **Isaiah 53:3-12:** God's servant is **“A man of sorrows”**, bears iniquities and is cut off from the living. God the Father appoints him in connection with a **“guilt offering”** (verses 10-11). Acts 8:32-35 applies this passage to Jesus. The distinction between God and His suffering servant supports, but does not by itself establish, the conclusion that the servant is not God's human body. See [human servant](shema/concerns/price.md#human-servant).
-3. **Matthew 26:28:** Jesus calls the covenant blood **“My blood of the covenant”**, poured out for forgiveness. The blood is his; God the Father is the covenant-maker (Jeremiah 31:31-34). The distinction supports the argument without stating that Jesus could not be God's human body.
-4. **Mark 10:45:** The Son of Man came **“to give His life a ransom for many”**. Jesus gives his own life voluntarily. This identifies the offering as his life, but does not directly rule on divine embodiment.
-5. **John 1:29:** Jesus is called **“the Lamb of God”** who takes away the world's sin. The image presents him as God's offering, but does not explicitly decide whether he is God's human body.
-6. **John 3:16-17:** God the Father **“gave His only begotten Son”** and sent him so that the world might be saved through him. God provides the Son; the passage does not directly address whether the Son is God's human body.
-7. **John 4:24:** **“God is spirit”**. Alongside Leviticus 17:11, this supports the inference that God the Father has no inherent blood: blood belongs to the life of flesh. Neither text states that conclusion directly. Luke 24:39 corroborates the distinction between spirit and flesh, saying a spirit does not have **“flesh and bones”**; it does not mention blood or rule on every account of embodiment.
-8. **Acts 3:13:** The God of the patriarchs “has glorified His **Servant Jesus**”; Acts 3:15 corroborates that God raised him, and Exodus 3:15 explicitly gives God's covenant name. The servant fits the human offering in Isaiah 53, but this distinction in roles does not by itself prove Jesus is not God's human body. See [apostolic witnesses](human/serve-god.md#apostolic-witnesses).
-9. **Acts 5:30-31:** “The God of our fathers **raised up Jesus**”. Verse 30 says people put Jesus to death. The immortal God of the patriarchs raises the one who died, aligning with the atonement contrast, but this does not by itself deny incarnation. See [God resurrected Jesus](human/distinct.md#god-resurrected-jesus).
-10. **Romans 3:25-26:** God the Father displayed Christ publicly as a propitiation **“in His blood”**. God provides the means of atonement through Christ's blood. The distinction between provider and offering supports the conclusion, but is not itself an explicit denial of incarnation.
-11. **Romans 5:15-19:** Paul contrasts Adam's disobedience with the obedience of **“the one Man, Jesus Christ”**. Jesus acts on behalf of many as the human counterpart to Adam. This representative role supports the need for a human offering, but does not directly exclude a two-natures reading. See [how human sacrifice is sufficient](shema/concerns/price.md#how-human-sacrifice-is-sufficent).
-12. **1 Corinthians 15:3-4,15:** Christ died for sins, was buried and was raised; verse 15 identifies God as the one who raised him. His actual death contrasts with God's immortality. This contrast supports the distinction, though the passage does not directly address divine embodiment. See [resurrection of Jesus Christ](shema/concerns/price.md#resurrection-of-jesus-christ).
-13. **1 Corinthians 15:21-22:** **“by a man came death”** and **“by a man also came the resurrection of the dead”**. Adam and Christ stand as human counterparts in death and resurrection. The passage supports human representation, while the conclusion about God's own body remains an inference.
-14. **Ephesians 5:2:** Christ **“gave Himself up for us”** as **“an offering and a sacrifice to God”**. God provides the offering, and Jesus voluntarily offers himself to God. The distinction between offerer and recipient supports, but does not explicitly establish, the conclusion that Jesus is not God's human body.
-15. **1 Timothy 1:17:** God the Father is described as **“immortal”**. This contrasts with Jesus' actual death, not merely a difference in roles. The further conclusion that Jesus is not God's human body is an inference; classical two-natures teaching also affirms that Jesus truly died. See [Christ's death and God's immortality](human.md#evidence-christs-death-and-gods-immortality).
-16. **1 Timothy 2:5-6:** The mediator between God and humanity is **“the man Christ Jesus”**, who **“gave Himself as a ransom for all”**. The text names a human mediator, rather than saying that God Himself is the human offering. Its exclusion of incarnation remains an inference. See [mediating](shema/concerns/price.md#mediating).
-17. **Hebrews 2:14-17:** Jesus shared **“flesh and blood”** and **“had to be made like His brothers”** to become a faithful high priest in matters concerning God. This corroborates the need for a genuinely human representative who could die, without directly ruling out incarnation.
-18. **Hebrews 9:14:** Christ **“offered Himself without blemish to God”**. This corroborates that Jesus voluntarily offered himself to God the Father, not that Jesus failed to offer his own body. The distinction supports the cumulative argument but does not explicitly settle divine embodiment.
 
 ## Conclusion
 
